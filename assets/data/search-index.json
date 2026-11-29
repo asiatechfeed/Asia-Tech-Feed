@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
+    "summary": "The approval reflects the convergence of a satellite boom, an AI bubble and the Trump administration’s disregard for environmental regulation, says an astronomer.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
+    "summary": "Debate over critical minerals has centered on metals and metalloids such as lithium, cobalt, rare earths, graphite, gallium, and germanium, as if geopolitical rivalry played out only in battery electrodes and chip epitaxial materials. A less visible but equally fragile supply chain sits behind semiconductor manufacturi",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
+    "summary": "The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medical, and telecommunications sectors reporting that surging AI demand is consuming limited capacity. The resulting extended lead times and supply constraints",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Samsung, SK Hynix pursue different DRAM designs",
+    "summary": "Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminates the capacitor altogether.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html"
+  },
+  {
     "date": "2026-11-28",
     "title": "Analog IC shortages persist despite AI uncertainty as supply becomes key concern for 2027",
     "summary": "Market concerns over circular financing in AI remain unresolved following the turmoil surrounding Nvidia CEO Jensen Huang's resignation on November 12 and subsequent return. Supply chain players across AI chips, memory, and power-related sectors could all be affected, fueling uncertainty over the broader AI outlook.",
