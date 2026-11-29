@@ -1,4 +1,49 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-11-28T08:01:24+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - November 28, 2026</title><link href="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - November 28, 2026" /><published>2026-11-28T08:00:51+00:00</published><updated>2026-11-28T08:00:51+00:00</updated><id>https://asiatechfeed.com/2026/11/28/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-11-29T00:09:14+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - November 29, 2026</title><link href="https://asiatechfeed.com/2026/11/29/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - November 29, 2026" /><published>2026-11-29T00:08:45+00:00</published><updated>2026-11-29T00:08:45+00:00</updated><id>https://asiatechfeed.com/2026/11/29/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/11/29/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?</span></td>
+  <td class="col-summary">The approval reflects the convergence of a satellite boom, an AI bubble and the Trump administration’s disregard for environmental regulation, says an astronomer.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production</span></td>
+  <td class="col-summary">Debate over critical minerals has centered on metals and metalloids such as lithium, cobalt, rare earths, graphite, gallium, and germanium, as if geopolitical rivalry played out only in battery electrodes and chip epitaxial materials. A less visible but equally fragile supply chain sits behind semiconductor manufacturi</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth</span></td>
+  <td class="col-summary">The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medical, and telecommunications sectors reporting that surging AI demand is consuming limited capacity. The resulting extended lead times and supply constraints</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Samsung, SK Hynix pursue different DRAM designs</span></td>
+  <td class="col-summary">Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminates the capacitor altogether.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky? The approval reflects the convergence of a satellite boom, an AI bubble and the Trump administration’s disregard for environmental regulation, says an astronomer. AI Read 2 DigiTimes Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production Debate over critical minerals has centered on metals and metalloids such as lithium, cobalt, rare earths, graphite, gallium, and germanium, as if geopolitical rivalry played out only in battery electrodes and chip epitaxial materials. A less visible but equally fragile supply chain sits behind semiconductor manufacturi SemiconductorLogistics Read 3 DigiTimes PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth The Global Electronics Association says shortages across the printed circuit board supply chain are intensifying, with companies in the automotive, industrial, medical, and telecommunications sectors reporting that surging AI demand is consuming limited capacity. The resulting extended lead times and supply constraints ElectronicsAISemiconductor Read 4 DigiTimes Samsung, SK Hynix pursue different DRAM designs Samsung Electronics and SK Hynix are pursuing different approaches to increasing DRAM density as the capacitors used to store data become harder to shrink. Samsung is developing vertically stacked memory cells, while SK Hynix is testing a design that eliminates the capacitor altogether. Electronics Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - November 28, 2026</title><link href="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - November 28, 2026" /><published>2026-11-28T08:00:51+00:00</published><updated>2026-11-28T08:00:51+00:00</updated><id>https://asiatechfeed.com/2026/11/28/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -571,113 +616,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/free-isnt-free-economics-ai-usage" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA GIC, one of Anthropic’s largest investors, to stay invested beyond IPO AI company Anthropic's record-breaking initial public offering saw its shares close 17 per cent higher, giving it a fully diluted valuation of just below US$1.8 trillion. AI Read 2 TechAsia US approved 879,000 Nvidia, AMD AI chips for China The committee said 272,000 approved chips were allocated to Alibaba, Tencent, Baidu, and BYD. AISemiconductor Read 3 TechAsia AI sensors are replacing needles in cardiovascular care Acorai's handheld device uses AI and advanced sensors to measure heart pressure in under five minutes, eliminating the need for invasive procedures. AI Read 4 DigiTimes Rayzher, Messer form JV for semiconductor specialty gases Rayzher Industrial and German industrial gas supplier Messer signed a joint venture and strategic alliance agreement on November 19 to establish Messer Rayzher Electronic Materials Co. The new business will combine Messer's electronic-grade gas products, manufacturing technology and global supply chain with Rayzher's e SemiconductorLogistics Read 5 DigiTimes AAEON targets semiconductors, robotics and defense beyond consumer AI inflation Industrial PC maker AAEON Technology reported third-quarter 2026 revenue of NT$2.873 billion (US$87.46 million), up 24.6% year on year, as AI edge computing and embedded products drove core operations, and investment valuation gains boosted non-operating income. Net income attributable to owners of the parent for the f SemiconductorAIAutomation Read 6 DigiTimes Suregiant targets high-double-digit growth as release film enters advanced packaging AI chips are driving foundries and OSAT providers to expand capacity for advanced packaging technologies such as CoWoS, creating a new wave of localization opportunities for critical materials suppliers. Suregiant Technology's release films have entered mass production for 2.5D, 3D and fan-out panel-level packaging (FO AISemiconductor Read 7 TechAsia When free isn’t free: the new economics of AI usage Every AI interaction carries a cost, changing how businesses price usage and protect margins. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - November 19, 2026</title><link href="https://asiatechfeed.com/2026/11/19/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - November 19, 2026" /><published>2026-11-19T08:00:48+00:00</published><updated>2026-11-19T08:00:48+00:00</updated><id>https://asiatechfeed.com/2026/11/19/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/11/19/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">NETS to join Ant International’s AI agent payment protocol</span></td>
-  <td class="col-summary">NETS will become the first national payment rail to join Ant’s Agentic Mobile Protocol.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/sg-travel-startup-nets-15m-expand-flexible-travel-payments" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">South Korea becomes fourth country globally to hit US$1 trillion exports on AI chip boom</span></td>
-  <td class="col-summary">This surpassed last year's record of US$709 billion, the country's trade ministry said.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/south-korea-fourth-country-1-trillion-exports-ai-chip-boom-6565061" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">SG AI firm Vulcan secures deal to expand across Asia</span></td>
-  <td class="col-summary">Citrix ASEAN will market, sell, and support Vulcan Protect for enterprises, including financial institutions.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/singapores-imda-announces-agentic-ai-testing-kit-safety-push" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Everlight ramps up AI optical communications push, targets double-digit growth in 2027 on robust coupler orders</span></td>
-  <td class="col-summary">Taiwan-based Everlight Electronics is accelerating its entry into the AI optical communications market through overseas technology partnerships, automated packaging investments and strategic upstream supply agreements. With customer validation underway for its chip-on-submount (COS) and chip-on-carrier (COC) processes,</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261119PD218/communications-everlight-2027-growth-packaging.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Qualipoly accelerates shift to electronic chemicals, targeting over 50% revenue contribution</span></td>
-  <td class="col-summary">Growing demand for AI servers and high-speed switches is driving upgrades in high-frequency, high-speed copper-clad laminate (CCL) materials, prompting Qualipoly Chemical to accelerate its transition toward electronic chemicals.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261118PD250/ai-server-ccl-microled-materials-revenue-demand-production.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">UBright eyes semiconductor, passive components and smart acoustics growth</span></td>
-  <td class="col-summary">As competition intensifies in the optical film market, UBright Optronics is accelerating its product and technology transformation. The company is expanding into semiconductor packaging and optical waveguides while investing in passive components and smart acoustics. It expects its new businesses to begin contributing </td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261119PD212/competition-passive-optical-film-market-technology.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Mouser Expands Industrial Automation Inventory for Smart Factory and Robotics Markets</span></td>
-  <td class="col-summary">Mouser is expanding its industrial automation product portfolio, adding suppliers and inventory to serve smart factories, robotics and AI applications. The post Mouser Expands Industrial Automation Inventory for Smart Factory and Robotics Markets appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/mouser-expands-industrial-automation-inventory-for-smart-factory-and-robotics-markets/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">JEDEC DDR6 Targets 12.8GT/s Initial Data Rate, 96-bit Bus</span></td>
-  <td class="col-summary">DDR6 development targets higher bandwidth, greater memory density and improved power efficiency for AI and data-intensive computing. The post JEDEC DDR6 Targets 12.8GT/s Initial Data Rate, 96-bit Bus appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/jedec-ddr6-targets-12-8gt-s-initial-data-rate-96-bit-bus/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Sivers Semiconductors Taps WT Microelectronics to Expand Global Market</span></td>
-  <td class="col-summary">WT will serve as a strong global distribution partner for Sivers' InP lasers and wireless beamformer products and solutions. The post Sivers Semiconductors Taps WT Microelectronics to Expand Global Market appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/sivers-semiconductors-taps-wt-microelectronics-to-expand-global-market/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">OpenAI’s first AI device may be made in China, ship this year</span></td>
-  <td class="col-summary">Luxshare Precision, a China-based electronics manufacturer, is reportedly solely responsible for assembling the device and supplying core components.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/openai-adds-verified-business-profiles-chatgpt" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">South Korea rides AI boom to new height as exports hit $1 trillion</span></td>
-  <td class="col-summary">South Korea rides AI boom to new height as exports hit $1 trillion</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/economy/south-korea-rides-ai-boom-to-new-height-as-exports-hit-1-trillion" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">BlackRock CEO warns tighter AI regulations could lead to US recession</span></td>
-  <td class="col-summary">BlackRock CEO warns tighter AI regulations could lead to US recession</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/editor-s-picks/interview/blackrock-ceo-warns-tighter-ai-regulations-could-lead-to-us-recession" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia NETS to join Ant International’s AI agent payment protocol NETS will become the first national payment rail to join Ant’s Agentic Mobile Protocol. AI Read 2 CNA South Korea becomes fourth country globally to hit US$1 trillion exports on AI chip boom This surpassed last year's record of US$709 billion, the country's trade ministry said. AISemiconductor Read 3 TechAsia SG AI firm Vulcan secures deal to expand across Asia Citrix ASEAN will market, sell, and support Vulcan Protect for enterprises, including financial institutions. AI Read 4 DigiTimes Everlight ramps up AI optical communications push, targets double-digit growth in 2027 on robust coupler orders Taiwan-based Everlight Electronics is accelerating its entry into the AI optical communications market through overseas technology partnerships, automated packaging investments and strategic upstream supply agreements. With customer validation underway for its chip-on-submount (COS) and chip-on-carrier (COC) processes, ElectronicsAISemiconductor Read 5 DigiTimes Qualipoly accelerates shift to electronic chemicals, targeting over 50% revenue contribution Growing demand for AI servers and high-speed switches is driving upgrades in high-frequency, high-speed copper-clad laminate (CCL) materials, prompting Qualipoly Chemical to accelerate its transition toward electronic chemicals. AI Read 6 DigiTimes UBright eyes semiconductor, passive components and smart acoustics growth As competition intensifies in the optical film market, UBright Optronics is accelerating its product and technology transformation. The company is expanding into semiconductor packaging and optical waveguides while investing in passive components and smart acoustics. It expects its new businesses to begin contributing Semiconductor Read 7 EETAsia Mouser Expands Industrial Automation Inventory for Smart Factory and Robotics Markets Mouser is expanding its industrial automation product portfolio, adding suppliers and inventory to serve smart factories, robotics and AI applications. The post Mouser Expands Industrial Automation Inventory for Smart Factory and Robotics Markets appeared first on EE Times Asia . AIAutomation Read 8 EETAsia JEDEC DDR6 Targets 12.8GT/s Initial Data Rate, 96-bit Bus DDR6 development targets higher bandwidth, greater memory density and improved power efficiency for AI and data-intensive computing. The post JEDEC DDR6 Targets 12.8GT/s Initial Data Rate, 96-bit Bus appeared first on EE Times Asia . AI Read 9 EETAsia Sivers Semiconductors Taps WT Microelectronics to Expand Global Market WT will serve as a strong global distribution partner for Sivers' InP lasers and wireless beamformer products and solutions. The post Sivers Semiconductors Taps WT Microelectronics to Expand Global Market appeared first on EE Times Asia . SemiconductorElectronics Read 10 TechAsia OpenAI’s first AI device may be made in China, ship this year Luxshare Precision, a China-based electronics manufacturer, is reportedly solely responsible for assembling the device and supplying core components. ElectronicsAI Read 11 NikkeiAsia South Korea rides AI boom to new height as exports hit $1 trillion South Korea rides AI boom to new height as exports hit $1 trillion AI Read 12 NikkeiAsia BlackRock CEO warns tighter AI regulations could lead to US recession BlackRock CEO warns tighter AI regulations could lead to US recession AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA GIC, one of Anthropic’s largest investors, to stay invested beyond IPO AI company Anthropic's record-breaking initial public offering saw its shares close 17 per cent higher, giving it a fully diluted valuation of just below US$1.8 trillion. AI Read 2 TechAsia US approved 879,000 Nvidia, AMD AI chips for China The committee said 272,000 approved chips were allocated to Alibaba, Tencent, Baidu, and BYD. AISemiconductor Read 3 TechAsia AI sensors are replacing needles in cardiovascular care Acorai's handheld device uses AI and advanced sensors to measure heart pressure in under five minutes, eliminating the need for invasive procedures. AI Read 4 DigiTimes Rayzher, Messer form JV for semiconductor specialty gases Rayzher Industrial and German industrial gas supplier Messer signed a joint venture and strategic alliance agreement on November 19 to establish Messer Rayzher Electronic Materials Co. The new business will combine Messer's electronic-grade gas products, manufacturing technology and global supply chain with Rayzher's e SemiconductorLogistics Read 5 DigiTimes AAEON targets semiconductors, robotics and defense beyond consumer AI inflation Industrial PC maker AAEON Technology reported third-quarter 2026 revenue of NT$2.873 billion (US$87.46 million), up 24.6% year on year, as AI edge computing and embedded products drove core operations, and investment valuation gains boosted non-operating income. Net income attributable to owners of the parent for the f SemiconductorAIAutomation Read 6 DigiTimes Suregiant targets high-double-digit growth as release film enters advanced packaging AI chips are driving foundries and OSAT providers to expand capacity for advanced packaging technologies such as CoWoS, creating a new wave of localization opportunities for critical materials suppliers. Suregiant Technology's release films have entered mass production for 2.5D, 3D and fan-out panel-level packaging (FO AISemiconductor Read 7 TechAsia When free isn’t free: the new economics of AI usage Every AI interaction carries a cost, changing how businesses price usage and protect margins. AI Read]]></summary></entry></feed>
