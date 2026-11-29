@@ -1,38 +1,31 @@
 {
   "date": "2026-11-29",
-  "count": 7,
+  "count": 4,
   "sources": [
-    "CNA",
     "DigiTimes",
-    "KED",
     "TechAsia"
   ],
   "post_file": "2026-11-29-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
+      "title": "China\u2019s UBTech launches Walker S3 industrial humanoid robot",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/chinas-ubtech-shares-jump-after-airbus-orders-humanoid-robots"
     },
     {
-      "title": "'Epidemic': UK victims drugged, raped by husbands and strangers urge reforms",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/uk-victims-drugged-raped-husbands-strangers-epidemic-6590426"
-    },
-    {
-      "title": "WUS Printed Circuit eyes 50% AI revenue share by 2027",
+      "title": "Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html"
+      "url": "https://www.digitimes.com/news/a20261127PD207/silicon-valley-taiwan-california-ipo-fundraising.html"
     },
     {
-      "title": "WinWay says 2027 capacity doubling still won't meet AI demand",
+      "title": "Samsung hesitates to take on Nvidia in robot chips",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html"
+      "url": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html"
     },
     {
-      "title": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China",
+      "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD208/robot-supply-chain-sensor-capacity-materials.html"
+      "url": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html"
     }
   ],
   "source_stats": [
@@ -51,7 +44,7 @@
       "fetched": 20,
       "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -177,7 +170,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
