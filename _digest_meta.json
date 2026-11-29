@@ -1,31 +1,38 @@
 {
   "date": "2026-11-29",
-  "count": 4,
+  "count": 7,
   "sources": [
     "CNA",
-    "DigiTimes"
+    "DigiTimes",
+    "KED",
+    "TechAsia"
   ],
   "post_file": "2026-11-29-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Commentary: Elon Musk has approval to launch 1 million satellites. How will this impact the sky?",
+      "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/commentary/elon-musk-spacex-launch-million-satellites-6587211"
+      "url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496"
     },
     {
-      "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html"
+      "title": "'Epidemic': UK victims drugged, raped by husbands and strangers urge reforms",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/uk-victims-drugged-raped-husbands-strangers-epidemic-6590426"
     },
     {
-      "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
+      "title": "WUS Printed Circuit eyes 50% AI revenue share by 2027",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html"
+      "url": "https://www.digitimes.com/news/a20261127PD219/wus-2027-revenue-hpc-2026.html"
     },
     {
-      "title": "Samsung, SK Hynix pursue different DRAM designs",
+      "title": "WinWay says 2027 capacity doubling still won't meet AI demand",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html"
+      "url": "https://www.digitimes.com/news/a20261127PD222/demand-capacity-2027-supplier-2026.html"
+    },
+    {
+      "title": "Column: Rare-earth magnets, roller screws top the list of robot supply chain bottlenecks outside China",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261127PD208/robot-supply-chain-sensor-capacity-materials.html"
     }
   ],
   "source_stats": [
@@ -42,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -141,7 +148,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 9,
+      "relevant": 4,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -150,7 +157,7 @@
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 26,
+      "relevant": 24,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -159,7 +166,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 5,
+      "relevant": 4,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -170,7 +177,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -186,9 +193,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
