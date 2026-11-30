@@ -1,37 +1,40 @@
 {
   "date": "2026-11-30",
-  "count": 6,
+  "count": 13,
   "sources": [
+    "CNA",
     "DigiTimes",
+    "EETAsia",
+    "KED",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-11-30-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "These are Asia\u2019s most active investors in AI",
+      "title": "Micron's Taoyuan fab faces uncertain future as labor dispute deepens; Tongluo facility ramps up",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130PD201/micron-labor-fab-taiwan-manufacturing.html"
+    },
+    {
+      "title": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/these-are-asias-most-active-investors-in-ai"
+      "url": "https://www.techinasia.com/indian-ai-platform-convozen-expands-into-middle-east"
     },
     {
-      "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html"
+      "title": "Giant AI stock listings undercut key source of support for US stocks",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/giant-ai-stock-listings-undercut-key-source-support-us-stocks-6592156"
     },
     {
-      "title": "Late to the AI boom, TDK turns its 80% grip on TMR sensors into a US$635 million physical AI bet",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD221/tdk-component-physical-ai-demand-sensor.html"
+      "title": "New tool to assess vulnerable youths\u2019 resilience against drug abuse to be piloted in 2027",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/youths-resilience-drug-abuse-pilot-tool-mha-6592096"
     },
     {
-      "title": "DIGITIMES Insight: Robotaxi market to reach US$860M in 2026 as fleet deployment shifts from scaling up to global expansion",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html"
-    },
-    {
-      "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
-      "source": "NikkeiAsia",
-      "url": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings"
+      "title": "US chipmaker Lam Research, SG agency partner on photonics",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/samsung-approval-ship-chip-tools-china-2026"
     }
   ],
   "source_stats": [
@@ -48,9 +51,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 0,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -128,9 +131,9 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
-      "relevant": 1,
-      "sponsored_skipped": 1,
+      "fetched": 0,
+      "relevant": 0,
+      "sponsored_skipped": 0,
       "published": 0,
       "error": null
     },
@@ -147,16 +150,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 23,
+      "relevant": 24,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +170,7 @@
       "fetched": 50,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -176,7 +179,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -192,9 +195,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
