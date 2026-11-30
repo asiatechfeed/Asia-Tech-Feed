@@ -1,40 +1,37 @@
 {
   "date": "2026-11-30",
-  "count": 13,
+  "count": 7,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
-    "KED",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-11-30-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Micron's Taoyuan fab faces uncertain future as labor dispute deepens; Tongluo facility ramps up",
+      "title": "Samsung says AI SSD demand exceeds expectations",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261130PD201/micron-labor-fab-taiwan-manufacturing.html"
+      "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html"
     },
     {
-      "title": "Cars24 unveils 32 AI tools, replaces Salesforce, Zendesk",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/indian-ai-platform-convozen-expands-into-middle-east"
-    },
-    {
-      "title": "Giant AI stock listings undercut key source of support for US stocks",
+      "title": "More Singapore residents polled back death penalty, believe removing it will bring more drugs in: Shanmugam",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/giant-ai-stock-listings-undercut-key-source-support-us-stocks-6592156"
+      "url": "https://www.channelnewsasia.com/singapore/shanmugam-drugs-death-penalty-trafficking-serious-crimes-6591921"
     },
     {
-      "title": "New tool to assess vulnerable youths\u2019 resilience against drug abuse to be piloted in 2027",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/youths-resilience-drug-abuse-pilot-tool-mha-6592096"
+      "title": "Analysis: Toyota Industries' 90% market share makes it an AI expansion bottleneck",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130PD214/expansion-toyota-industries-demand-fiberglass-cloth-price.html"
     },
     {
-      "title": "US chipmaker Lam Research, SG agency partner on photonics",
+      "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130VL207/nvidia-jensen-huang-chips-governance.html"
+    },
+    {
+      "title": "SK Telecom to roll out standalone 5G for robots, factories",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/samsung-approval-ship-chip-tools-china-2026"
+      "url": "https://www.techinasia.com/sk-telecom-advances-chip-factory-digital-twins-with-nvidia"
     }
   ],
   "source_stats": [
@@ -53,7 +50,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -131,7 +128,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -152,7 +149,7 @@
       "fetched": 10,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -170,7 +167,7 @@
       "fetched": 50,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -179,7 +176,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
