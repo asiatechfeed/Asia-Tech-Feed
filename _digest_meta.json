@@ -1,31 +1,37 @@
 {
-  "date": "2026-11-29",
-  "count": 4,
+  "date": "2026-11-30",
+  "count": 6,
   "sources": [
     "DigiTimes",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-11-29-asia-tech-news-digest.md",
+  "post_file": "2026-11-30-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "China\u2019s UBTech launches Walker S3 industrial humanoid robot",
+      "title": "These are Asia\u2019s most active investors in AI",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/chinas-ubtech-shares-jump-after-airbus-orders-humanoid-robots"
+      "url": "https://www.techinasia.com/these-are-asias-most-active-investors-in-ai"
     },
     {
-      "title": "Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind",
+      "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127PD207/silicon-valley-taiwan-california-ipo-fundraising.html"
+      "url": "https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html"
     },
     {
-      "title": "Samsung hesitates to take on Nvidia in robot chips",
+      "title": "Late to the AI boom, TDK turns its 80% grip on TMR sensors into a US$635 million physical AI bet",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html"
+      "url": "https://www.digitimes.com/news/a20261127PD221/tdk-component-physical-ai-demand-sensor.html"
     },
     {
-      "title": "LG AI Research targets data and model bottlenecks in smart manufacturing",
+      "title": "DIGITIMES Insight: Robotaxi market to reach US$860M in 2026 as fleet deployment shifts from scaling up to global expansion",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html"
+      "url": "https://www.digitimes.com/news/a20261127PD218/2026-market-digitimes-robotaxi-expansion.html"
+    },
+    {
+      "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
+      "source": "NikkeiAsia",
+      "url": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings"
     }
   ],
   "source_stats": [
@@ -42,7 +48,7 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -141,7 +147,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 4,
+      "relevant": 3,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -150,7 +156,7 @@
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 24,
+      "relevant": 23,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -159,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 4,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -186,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 12,
+      "relevant": 13,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
