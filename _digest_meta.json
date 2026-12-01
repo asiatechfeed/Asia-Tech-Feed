@@ -1,37 +1,40 @@
 {
-  "date": "2026-11-30",
-  "count": 7,
+  "date": "2026-12-01",
+  "count": 16,
   "sources": [
     "CNA",
     "DigiTimes",
+    "EETAsia",
+    "EW",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-11-30-asia-tech-news-digest.md",
+  "post_file": "2026-12-01-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Samsung says AI SSD demand exceeds expectations",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261130VL205/samsung-ssd-pcie-demand-data.html"
+      "title": "Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/"
     },
     {
-      "title": "More Singapore residents polled back death penalty, believe removing it will bring more drugs in: Shanmugam",
+      "title": "Commentary: TSMC's US build-out widens with Texas filing, Terafab talks; testing cost recovery, Taiwan's edge",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130VL201/tsmc-taiwan-texas-industrial-policy.html"
+    },
+    {
+      "title": "Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html"
+    },
+    {
+      "title": "In-depth: DeepSeek's talent gap is only half the story. Huawei chips set its real limit",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261130VL218/deepseek-talent-huawei-chips-chairman.html"
+    },
+    {
+      "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/shanmugam-drugs-death-penalty-trafficking-serious-crimes-6591921"
-    },
-    {
-      "title": "Analysis: Toyota Industries' 90% market share makes it an AI expansion bottleneck",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261130PD214/expansion-toyota-industries-demand-fiberglass-cloth-price.html"
-    },
-    {
-      "title": "Jensen Huang's comeback didn't close the case: Congress turns to Nvidia's lawyer, Commerce over Megaspeed",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261130VL207/nvidia-jensen-huang-chips-governance.html"
-    },
-    {
-      "title": "SK Telecom to roll out standalone 5G for robots, factories",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/sk-telecom-advances-chip-factory-digital-twins-with-nvidia"
+      "url": "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686"
     }
   ],
   "source_stats": [
@@ -48,9 +51,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 4,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -129,9 +132,9 @@
       "source": "EW",
       "name": "Electronics Weekly",
       "fetched": 10,
-      "relevant": 0,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -147,16 +150,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 2,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 24,
+      "relevant": 30,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +170,7 @@
       "fetched": 50,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -192,7 +195,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 12,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
