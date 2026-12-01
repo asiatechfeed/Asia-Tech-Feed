@@ -1,38 +1,38 @@
 {
   "date": "2026-12-01",
-  "count": 10,
+  "count": 9,
   "sources": [
+    "CNA",
     "DigiTimes",
-    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-01-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "AWS unveils Project C2 to catch code bugs AI models miss",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/aws-pushes-ai-agents-to-move-beyond-pilot-stage"
-    },
-    {
-      "title": "Indian travel startup Away AI raises $1.1m in seed round",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/why-the-smart-money-is-betting-beyond-ai-models"
-    },
-    {
-      "title": "Amazon unveils AI office apps to rival Microsoft Office",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/amazon-arranges-80b-supplier-financing-facility-ai-push"
-    },
-    {
-      "title": "Chitose Technology Frontier to open in 2029, linking Rapidus, High-NA EUV, and advanced packaging",
+      "title": "Nvidia CEO Jensen Huang defends export record, warns curbs could help Huawei",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261201PD222/packaging-high-na-euv-rapidus-manufacturing-investment.html"
+      "url": "https://www.digitimes.com/news/a20261201VL225/nvidia-ceo-jensen-huang-huawei-security.html"
     },
     {
-      "title": "South Korea's KIMM pursues next-gen liquid cooling to catch up to the US and Taiwan",
+      "title": "SG AI startup Featherless offers per-second AMD GPU cloud",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/paths-goal-ai-fever-grips-seas-vcs"
+    },
+    {
+      "title": "Ex-VW chief Diess says robots key to reviving German industry",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/ex-vw-chief-diess-says-robots-key-reviving-german-industry-6596381"
+    },
+    {
+      "title": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-6596321"
+    },
+    {
+      "title": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261130PD224/south-korea-data-center-cooling-liquid-cooling-technology.html"
+      "url": "https://www.digitimes.com/news/a20261201VL223/market-2026-wsts-sales-forecast.html"
     }
   ],
   "source_stats": [
@@ -49,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 0,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -150,14 +150,14 @@
       "fetched": 10,
       "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 55,
-      "relevant": 47,
+      "fetched": 72,
+      "relevant": 58,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,7 +168,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
