@@ -1,185 +1,118 @@
 [
   {
     "date": "2026-12-01",
-    "title": "Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific",
-    "summary": "Asia-Pacific's semiconductor leadership faces geopolitical, supply chain and sustainability pressures, making manufacturing efficiency increasingly critical. The post Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "AWS unveils Project C2 to catch code bugs AI models miss",
+    "summary": "AWS said the service can spot rare defects that advanced models can miss.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/aws-pushes-ai-agents-to-move-beyond-pilot-stage"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Indian travel startup Away AI raises $1.1m in seed round",
+    "summary": "Away AI said its Android and iOS app connects travelers with online and offline sellers.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/why-the-smart-money-is-betting-beyond-ai-models"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Amazon unveils AI office apps to rival Microsoft Office",
+    "summary": "Amazon said it still uses Microsoft tools, including Outlook, despite launching rival apps.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/amazon-arranges-80b-supplier-financing-facility-ai-push"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Chitose Technology Frontier to open in 2029, linking Rapidus, High-NA EUV, and advanced packaging",
+    "summary": "Japan's semiconductor revival is expanding beyond investment in individual fabs to integrate advanced processes, advanced packaging, lithography, research institutions and talent supply chains. Ryuichi Yokota, mayor of Chitose, Hokkaido, outlined the \"Chitose Technology Frontier\" plan on November 30, 2026, positioning ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "Semiconductor",
       "Logistics"
     ],
-    "url": "https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/"
+    "url": "https://www.digitimes.com/news/a20261201PD222/packaging-high-na-euv-rapidus-manufacturing-investment.html"
   },
   {
     "date": "2026-12-01",
-    "title": "Commentary: TSMC's US build-out widens with Texas filing, Terafab talks; testing cost recovery, Taiwan's edge",
-    "summary": "Washington's industrial policy now shapes TSMC's expansion map as much as customer demand does. The foundry's planned US investment has reached US$265 billion, a Texas tax-break filing points to a second US hub, and talks over Elon Musk's Terafab continue, even as TSMC keeps adding leading-edge capacity at home. The re",
+    "title": "South Korea's KIMM pursues next-gen liquid cooling to catch up to the US and Taiwan",
+    "summary": "As rising power density in AI data centers drives a shift from air cooling to liquid cooling, the Korea Institute of Machinery and Materials (KIMM) is developing next-generation technologies including two-phase direct liquid cooling and chip microchannels. It is also extending its work to waste-heat recovery and indust",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261130VL201/tsmc-taiwan-texas-industrial-policy.html"
+    "url": "https://www.digitimes.com/news/a20261130PD224/south-korea-data-center-cooling-liquid-cooling-technology.html"
   },
   {
     "date": "2026-12-01",
-    "title": "Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny",
-    "summary": "The fallout from Nvidia CEO Jensen Huang's affair and dramatic return to the helm of the company has escalated into a political controversy extending well beyond questions of his personal conduct.",
+    "title": "LG sees growing demand for robotics chips",
+    "summary": "LG Electronics expects growing demand for chips used in computing, sensing, motor control and connectivity as it expands its physical AI efforts through robotics platforms, AI models and factory-floor applications. South Korean AI developer Maum AI said competition in robotics chips will depend not only on computing pe",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI",
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "In-depth: DeepSeek's talent gap is only half the story. Huawei chips set its real limit",
-    "summary": "Kai-Fu Lee, chairman of Sinovation Ventures and founder of 01.AI, gave DeepSeek a mixed review in a recent podcast conversation with Nicholas Thompson, CEO of The Atlantic . He praised the Chinese AI lab's engineering, saying it impressed Nvidia enough that Jensen Huang visited personally. He then made three claims: De",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
+      "Electronics",
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261130VL218/deepseek-talent-huawei-chips-chairman.html"
+    "url": "https://www.digitimes.com/news/a20261201PD210/chips-demand-lg-electronics-bandwidth-data.html"
   },
   {
     "date": "2026-12-01",
-    "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
-    "summary": "Nvidia and others unveil plans for AI factory build-out in Israel",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/world/nvidia-ai-factory-israel-chips-6593686"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
-    "summary": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-    "summary": "Wall Street ends up, led by rebounding Alphabet, other AI stocks",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/world/wall-street-ends-up-led-rebounding-alphabet-other-ai-stocks-6593946"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "A Chummy Old World",
-    "summary": "When Elon Musk got permission to launch a million orbiting datacentres last week, he said he had already pre-sold compute capacity from the constellation, called Starmind, to Anthropic and Google […] The post A Chummy Old World appeared first on Electronics Weekly .",
-    "source": "Electronics Weekly",
-    "short": "EW",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.electronicsweekly.com/blogs/mannerisms/markets/a-chummy-old-world-2026-11/"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "OpenAI says Indian copyright law cannot cover overseas AI training",
-    "summary": "A July ruling deemed OpenAI's use of ANI content to train ChatGPT fair dealing for research.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/openai-launches-free-tool-detect-child-abuse-images"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Breaking AI’s “Memory Wall”: KV Cache Server Cuts Time to First Token by Up to 17x",
-    "summary": "More inference, more efficiently: here how to raise GPU utilization and optimize your AI infrastructure investment. The post Breaking AI’s “Memory Wall”: KV Cache Server Cuts Time to First Token by Up to 17x appeared first on EE Times Asia .",
+    "title": "Why a Board’s Performance is Only Half the Supplier Story",
+    "summary": "For complex AI and data-center builds, supplier evaluation also means looking at delivery consistency and production readiness. The post Why a Board’s Performance is Only Half the Supplier Story appeared first on EE Times Asia .",
     "source": "EE Times Asia",
     "short": "EETAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.eetasia.com/breaking-ais-memory-wall-kv-cache-server-cuts-time-to-first-token-by-up-to-17x/"
+    "url": "https://www.eetasia.com/why-a-boards-performance-is-only-half-the-supplier-story/"
   },
   {
     "date": "2026-12-01",
-    "title": "Xpeng aims to lead humanoid robot sales in 2027, plans AI fees",
-    "summary": "Xpeng wants a few thousand Iron robots working at its own sites before a wider rollout. It's also planning a monthly subscription with robot upgrades.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI",
-      "Automation"
-    ],
-    "url": "https://www.techinasia.com/xpeng-aims-lead-humanoid-robot-sales-2027-plans-ai-fees"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Ambarella, Sigma Connectivity Collaborate on Edge AI Product Development",
-    "summary": "Collaboration combines Ambarella's edge AI silicon and software with Sigma Connectivity's engineering and industrialization capabilities. The post Ambarella, Sigma Connectivity Collaborate on Edge AI Product Development appeared first on EE Times Asia .",
+    "title": "Silicon Motion Adds Boot SSDs to NVIDIA MGX AI Infrastructure",
+    "summary": "Silicon Motion will supply enterprise PCIe NVMe boot drives for NVIDIA MGX platforms, supporting system reliability and secure infrastructure deployment. The post Silicon Motion Adds Boot SSDs to NVIDIA MGX AI Infrastructure appeared first on EE Times Asia .",
     "source": "EE Times Asia",
     "short": "EETAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.eetasia.com/embeddednews-ambarella-sigma-connectivity-collaborate-on-edge-ai-product-development/"
+    "url": "https://www.eetasia.com/silicon-motion-adds-boot-ssds-to-nvidia-mgx-ai-infrastructure/"
   },
   {
     "date": "2026-12-01",
-    "title": "Accel-backed Indian AI app builder Rocket to shut down",
-    "summary": "Founded in 2021, Rocket began as developer automation platform DhiWise.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI",
-      "Automation"
-    ],
-    "url": "https://www.techinasia.com/indian-startup-rocketlane-raises-60m-series-c"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Suzuki to launch robotic cart business early next year",
-    "summary": "Suzuki to launch robotic cart business early next year",
+    "title": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
+    "summary": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
+      "Semiconductor",
       "Automation"
     ],
-    "url": "https://asia.nikkei.com/business/automobiles/suzuki-to-launch-robotic-cart-business-early-next-year"
+    "url": "https://asia.nikkei.com/business/automobiles/vietnam-s-geleximco-pushes-into-cars-chips-and-robots-with-chery"
   },
   {
     "date": "2026-12-01",
-    "title": "Japan to extend autonomous vehicle recalls to AI developers",
-    "summary": "Japan to extend autonomous vehicle recalls to AI developers",
+    "title": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+    "summary": "Nvidia chief faces Congress over Alice Huang and China chip flows",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "AI"
+      "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "China to impose export controls on certain robots",
-    "summary": "China to impose export controls on certain robots",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Automation"
-    ],
-    "url": "https://asia.nikkei.com/spotlight/supply-chain/china-to-impose-export-controls-on-certain-robots"
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chief-faces-congress-over-alice-huang-and-china-chip-flows"
   },
   {
     "date": "2026-11-30",
