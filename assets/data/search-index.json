@@ -1,118 +1,103 @@
 [
   {
     "date": "2026-12-01",
-    "title": "AWS unveils Project C2 to catch code bugs AI models miss",
-    "summary": "AWS said the service can spot rare defects that advanced models can miss.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/aws-pushes-ai-agents-to-move-beyond-pilot-stage"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Indian travel startup Away AI raises $1.1m in seed round",
-    "summary": "Away AI said its Android and iOS app connects travelers with online and offline sellers.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/why-the-smart-money-is-betting-beyond-ai-models"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Amazon unveils AI office apps to rival Microsoft Office",
-    "summary": "Amazon said it still uses Microsoft tools, including Outlook, despite launching rival apps.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/amazon-arranges-80b-supplier-financing-facility-ai-push"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Chitose Technology Frontier to open in 2029, linking Rapidus, High-NA EUV, and advanced packaging",
-    "summary": "Japan's semiconductor revival is expanding beyond investment in individual fabs to integrate advanced processes, advanced packaging, lithography, research institutions and talent supply chains. Ryuichi Yokota, mayor of Chitose, Hokkaido, outlined the \"Chitose Technology Frontier\" plan on November 30, 2026, positioning ",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261201PD222/packaging-high-na-euv-rapidus-manufacturing-investment.html"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "South Korea's KIMM pursues next-gen liquid cooling to catch up to the US and Taiwan",
-    "summary": "As rising power density in AI data centers drives a shift from air cooling to liquid cooling, the Korea Institute of Machinery and Materials (KIMM) is developing next-generation technologies including two-phase direct liquid cooling and chip microchannels. It is also extending its work to waste-heat recovery and indust",
+    "title": "Nvidia CEO Jensen Huang defends export record, warns curbs could help Huawei",
+    "summary": "Nvidia CEO Jensen Huang told US lawmakers on December 1 that the company's obligation to follow export control and national security rules is unconditional. He also defended Nvidia's view that US chipmakers should be allowed to compete in overseas AI infrastructure markets.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261130PD224/south-korea-data-center-cooling-liquid-cooling-technology.html"
+    "url": "https://www.digitimes.com/news/a20261201VL225/nvidia-ceo-jensen-huang-huawei-security.html"
   },
   {
     "date": "2026-12-01",
-    "title": "LG sees growing demand for robotics chips",
-    "summary": "LG Electronics expects growing demand for chips used in computing, sensing, motor control and connectivity as it expands its physical AI efforts through robotics platforms, AI models and factory-floor applications. South Korean AI developer Maum AI said competition in robotics chips will depend not only on computing pe",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics",
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261201PD210/chips-demand-lg-electronics-bandwidth-data.html"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Why a Board’s Performance is Only Half the Supplier Story",
-    "summary": "For complex AI and data-center builds, supplier evaluation also means looking at delivery consistency and production readiness. The post Why a Board’s Performance is Only Half the Supplier Story appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "SG AI startup Featherless offers per-second AMD GPU cloud",
+    "summary": "Featherless says it won't bill users while they are queueing or downloading software.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.eetasia.com/why-a-boards-performance-is-only-half-the-supplier-story/"
+    "url": "https://www.techinasia.com/paths-goal-ai-fever-grips-seas-vcs"
   },
   {
     "date": "2026-12-01",
-    "title": "Silicon Motion Adds Boot SSDs to NVIDIA MGX AI Infrastructure",
-    "summary": "Silicon Motion will supply enterprise PCIe NVMe boot drives for NVIDIA MGX platforms, supporting system reliability and secure infrastructure deployment. The post Silicon Motion Adds Boot SSDs to NVIDIA MGX AI Infrastructure appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Ex-VW chief Diess says robots key to reviving German industry",
+    "summary": "Ex-VW chief Diess says robots key to reviving German industry",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
     "tags": [
-      "AI"
-    ],
-    "url": "https://www.eetasia.com/silicon-motion-adds-boot-ssds-to-nvidia-mgx-ai-infrastructure/"
-  },
-  {
-    "date": "2026-12-01",
-    "title": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
-    "summary": "Vietnam's Geleximco pushes into cars, chips and robots with Chery",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Semiconductor",
       "Automation"
     ],
-    "url": "https://asia.nikkei.com/business/automobiles/vietnam-s-geleximco-pushes-into-cars-chips-and-robots-with-chery"
+    "url": "https://www.channelnewsasia.com/business/ex-vw-chief-diess-says-robots-key-reviving-german-industry-6596381"
   },
   {
     "date": "2026-12-01",
-    "title": "Nvidia chief faces Congress over Alice Huang and China chip flows",
-    "summary": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+    "title": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+    "summary": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-6596321"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar",
+    "summary": "The global semiconductor market is projected to grow 127% to US$1.8 trillion in 2026, driven by a surge in memory sales, according to the Autumn 2026 forecast from World Semiconductor Trade Statistics (WSTS). The industry group expects the market to grow a further 44.1% to about US$2.6 trillion in 2027.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261201VL223/market-2026-wsts-sales-forecast.html"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Indonesia, Singapore rank among top AI shopping markets: report",
+    "summary": "Indonesia made up 1.21%, Singapore 1.07%, and Vietnam 0.47%, followed by Malaysia, Thailand, and the Philippines.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/cloudflare-launches-wallets-ai-agent-payments"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "US-China tensions drive European auto supply-chain assets into new ownership",
+    "summary": "AKIPIA, an investment firm backed by Czech investors, agreed to acquire the assets of bankrupt German auto-parts maker Kiekert AG and stakes in its operating subsidiaries at an undisclosed price, highlighting how US-China tensions are reshaping ownership across Europe's automotive supply chain. The transaction gives AK",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261201PD237/investment-subsidiary-automotive-supply-chain-automotive-supplier.html"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Datadog rolls out AI tools to fix incidents, monitor agents",
+    "summary": "Datadog added that its Scout 1.0 model has cut average investigation costs to one-tenth of the level at the product’s initial release last year.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/lightspeed-said-to-lead-series-a-of-us-ai-startup-at-1b-valuation"
+  },
+  {
+    "date": "2026-12-01",
+    "title": "Malaysia backs US chip controls but rejects investment restrictions",
+    "summary": "Malaysia backs US chip controls but rejects investment restrictions",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chief-faces-congress-over-alice-huang-and-china-chip-flows"
+    "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/malaysia-backs-us-chip-controls-but-rejects-investment-restrictions"
   },
   {
     "date": "2026-11-30",
