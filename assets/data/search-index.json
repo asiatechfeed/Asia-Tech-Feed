@@ -1,140 +1,126 @@
 [
   {
     "date": "2026-12-02",
-    "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-    "summary": "Parents sue Google to bar Gemini AI tools from classrooms",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "Recreating the changing sky with AI and optics",
+    "summary": "After four years of R&D, Sunrooof is installing artificial skylights in homes, hospitals, and offices across India and the UAE.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-6597506"
+    "url": "https://www.techinasia.com/recreating-changing-sky-ai-optics"
   },
   {
     "date": "2026-12-02",
-    "title": "Macron says AI liability should fall first on companies, not CEOs",
-    "summary": "Macron says AI liability should fall first on companies, not CEOs",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/macron-says-ai-liability-should-fall-first-companies-not-ceos-6597491"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
-    "summary": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/world/nvidia-and-other-ai-stocks-recover-more-their-losses-wall-streets-winning-streak-hits-3-days-6597466"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
-    "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) advanced packaging are giving Intel, ASE, and other suppliers an ",
+    "title": "Amazon commits up to US$100 million to AI-driven materials research with Lila Sciences",
+    "summary": "Amazon has launched Amazon Discovery Labs, a program committing up to US$100 million to speed up research across the company by pairing its research teams with AI and robotics labs from startup Lila Sciences, powered by AWS. The company announced the program at AWS re:Invent.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "Semiconductor",
-      "AI"
+      "AI",
+      "Automation"
     ],
-    "url": "https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html"
+    "url": "https://www.digitimes.com/news/a20261202PR200/amazon-materials-aws-data-packaging.html"
   },
   {
     "date": "2026-12-02",
-    "title": "HBM4 prices could nearly double in 2027, pushing AI chipmakers to rethink memory",
-    "summary": "The price of HBM4, the latest generation of high-bandwidth memory for AI accelerators, could nearly double to US$31 per gigabyte in 2027, up from an estimated US$16 in 2026, according to a DIGITIMES forecast. The increase would make it more expensive for cloud providers to deploy AI hardware just as newer models need m",
+    "title": "Huang concedes Nvidia chips did reach China as lawmakers accuse him of 'willful blindness'",
+    "summary": "Nvidia CEO Jensen Huang's first appearance before Congress since his brief ouster has shifted the company's China exposure from denial to accountability. In a closed-door session under oath on December 1, Huang for the first time acknowledged that some Nvidia chips had been diverted to China, while lawmakers said his a",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261202VL225/nvidia-chips-jensen-huang-security.html"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+    "summary": "Thales Alenia Space, Cisco announce orbit AI partnership",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Lutnick to attend Senate hearing on AI chip exports amid Nvidia smuggling controversy",
+    "summary": "Amid the controversy over Nvidia chip smuggling, Commerce Secretary Howard Lutnick will attend a Senate Banking Committee hearing on December 10 to explain the Commerce Department's oversight of AI chip exports.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html"
+    "url": "https://www.digitimes.com/news/a20261202PD227/nvidia-ai-chip-chips-chairman-bloomberg.html"
   },
   {
     "date": "2026-12-02",
-    "title": "Tech Forum 2027: Smartphones lose their grip as AI rewrites the mobile industry's growth equation",
-    "summary": "The mobile industry is entering 2027 with two seemingly contradictory prospects: global smartphone shipments are forecast to fall below one billion units, yet a new generation of users — AI agents rather than humans — could emerge as a major source of demand for computing and connectivity.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261201VL220/mobile-2027-growth-revenue-forecast.html"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "Xpeng sees humanoid robots overtaking cars in profits by 2030",
-    "summary": "About 98% of Xpeng's IRON robots will go to external commercial partners, not its own operations.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
+    "title": "China imposes export controls on certain robots, Unitree shares plunge",
+    "summary": "Shares in Unitree and other major robot makers plunged sharply lower on Tuesday (Dec 1).",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
     "tags": [
       "Automation"
     ],
-    "url": "https://www.techinasia.com/xpeng-launch-humanoid-robots-globally-year"
+    "url": "https://www.channelnewsasia.com/east-asia/china-imposes-export-controls-robots-unitree-shares-plunge-6598526"
   },
   {
     "date": "2026-12-02",
-    "title": "The Singapore chip startup looking to crack edge compute",
-    "summary": "Can smaller chipmakers find an edge where Nvidia and Qualcomm don't? Acrab is betting on specialized AI workloads to build its niche.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.techinasia.com/singapore-chip-startup-crack-market-edge-compute"
-  },
-  {
-    "date": "2026-12-02",
-    "title": "DeepSeek expands development of AI agents for office work",
-    "summary": "DeepSeek was founded by Liang Wenfeng and is tied to quantitative trading firm High-Flyer.",
+    "title": "Building an AI strategist for in-house social teams",
+    "summary": "Klar.ai evaluates cultural trends and brand identity to generate ready-to-execute TikTok creative briefs.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/deepseek-rolls-v41flash-update-faster-outputs"
+    "url": "https://www.techinasia.com/building-an-ai-strategist-for-in-house-social-teams"
   },
   {
     "date": "2026-12-02",
-    "title": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
-    "summary": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "Akamai unveils tool to secure AI agents, out in Q1 2027",
+    "summary": "Akamai said the tool can map each agent’s access to company resources, flag overly broad permissions, and detect attacks, with an option to block them.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/humans-act-agentic-ai-changing-cyberattacks"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Asahi Kasei Partners with JNC to Expand Photosensitive Polyimide Capacity",
+    "summary": "The companies will use JNC manufacturing facilities in Japan to increase Pimel supply for advanced semiconductor packaging applications. The post Asahi Kasei Partners with JNC to Expand Photosensitive Polyimide Capacity appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-ngk-to-spend-over-1.2bn-on-expanding-output-of-chip-equipment-parts"
+    "url": "https://www.eetasia.com/asahi-kasei-partners-with-jnc-to-expand-photosensitive-polyimide-capacity/"
   },
   {
     "date": "2026-12-02",
-    "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
-    "summary": "Nvidia's AI supply chain stretched to limit by latest US export controls",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "AI Reshapes Memory R&D as Development Costs and Risks Rise",
+    "summary": "AI is expanding memory research demands, prompting manufacturers to invest in long-term technologies and collaborative development. The post AI Reshapes Memory R&D as Development Costs and Risks Rise appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
-      "AI",
-      "Logistics"
+      "AI"
     ],
-    "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls"
+    "url": "https://www.eetasia.com/ai-reshapes-memory-rd-as-development-costs-and-risks-rise/"
   },
   {
     "date": "2026-12-02",
-    "title": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
-    "summary": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
+    "title": "Japan is 'positively changing' for drugmakers, industry chief says",
+    "summary": "Japan is 'positively changing' for drugmakers, industry chief says",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "AI",
-      "Semiconductor"
+      "Pharmaceutical"
     ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts"
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says"
   },
   {
     "date": "2026-12-01",
