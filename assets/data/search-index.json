@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+    "summary": "Parents sue Google to bar Gemini AI tools from classrooms",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-6597506"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Macron says AI liability should fall first on companies, not CEOs",
+    "summary": "Macron says AI liability should fall first on companies, not CEOs",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/macron-says-ai-liability-should-fall-first-companies-not-ceos-6597491"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+    "summary": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/world/nvidia-and-other-ai-stocks-recover-more-their-losses-wall-streets-winning-streak-hits-3-days-6597466"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
+    "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) could capture 71.3% of global chip foundry revenue in 2027, according to a DIGITIMES forecast. Yet even as TSMC extends its lead in chip manufacturing, tight supplies of its Chip-on-Wafer-on-Substrate (CoWoS) advanced packaging are giving Intel, ASE, and other suppliers an ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "HBM4 prices could nearly double in 2027, pushing AI chipmakers to rethink memory",
+    "summary": "The price of HBM4, the latest generation of high-bandwidth memory for AI accelerators, could nearly double to US$31 per gigabyte in 2027, up from an estimated US$16 in 2026, according to a DIGITIMES forecast. The increase would make it more expensive for cloud providers to deploy AI hardware just as newer models need m",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Tech Forum 2027: Smartphones lose their grip as AI rewrites the mobile industry's growth equation",
+    "summary": "The mobile industry is entering 2027 with two seemingly contradictory prospects: global smartphone shipments are forecast to fall below one billion units, yet a new generation of users — AI agents rather than humans — could emerge as a major source of demand for computing and connectivity.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261201VL220/mobile-2027-growth-revenue-forecast.html"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Xpeng sees humanoid robots overtaking cars in profits by 2030",
+    "summary": "About 98% of Xpeng's IRON robots will go to external commercial partners, not its own operations.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://www.techinasia.com/xpeng-launch-humanoid-robots-globally-year"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "The Singapore chip startup looking to crack edge compute",
+    "summary": "Can smaller chipmakers find an edge where Nvidia and Qualcomm don't? Acrab is betting on specialized AI workloads to build its niche.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/singapore-chip-startup-crack-market-edge-compute"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "DeepSeek expands development of AI agents for office work",
+    "summary": "DeepSeek was founded by Liang Wenfeng and is tied to quantitative trading firm High-Flyer.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/deepseek-rolls-v41flash-update-faster-outputs"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
+    "summary": "Japan's NGK to spend over $1.2bn on expanding output of chip equipment parts",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-ngk-to-spend-over-1.2bn-on-expanding-output-of-chip-equipment-parts"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+    "summary": "Nvidia's AI supply chain stretched to limit by latest US export controls",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/tech-asia/nvidia-s-ai-supply-chain-stretched-to-limit-by-latest-us-export-controls"
+  },
+  {
+    "date": "2026-12-02",
+    "title": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
+    "summary": "Global chip market to grow 44% to $2.6tn next year on AI demand: WSTS",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts"
+  },
+  {
     "date": "2026-12-01",
     "title": "Nvidia CEO Jensen Huang defends export record, warns curbs could help Huawei",
     "summary": "Nvidia CEO Jensen Huang told US lawmakers on December 1 that the company's obligation to follow export control and national security rules is unconditional. He also defended Nvidia's view that US chipmakers should be allowed to compete in overseas AI infrastructure markets.",

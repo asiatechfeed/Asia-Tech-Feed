@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-01",
-  "count": 9,
+  "date": "2026-12-02",
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-01-asia-tech-news-digest.md",
+  "post_file": "2026-12-02-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Nvidia CEO Jensen Huang defends export record, warns curbs could help Huawei",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261201VL225/nvidia-ceo-jensen-huang-huawei-security.html"
-    },
-    {
-      "title": "SG AI startup Featherless offers per-second AMD GPU cloud",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/paths-goal-ai-fever-grips-seas-vcs"
-    },
-    {
-      "title": "Ex-VW chief Diess says robots key to reviving German industry",
+      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/ex-vw-chief-diess-says-robots-key-reviving-german-industry-6596381"
+      "url": "https://www.channelnewsasia.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-6597506"
     },
     {
-      "title": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
+      "title": "Macron says AI liability should fall first on companies, not CEOs",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/cerebras-shares-jump-nvidia-tie-up-speed-up-ai-agents-6596321"
+      "url": "https://www.channelnewsasia.com/business/macron-says-ai-liability-should-fall-first-companies-not-ceos-6597491"
     },
     {
-      "title": "WSTS sees chip market more than doubling to US$1.8 trillion in 2026 as memory sales soar",
+      "title": "Nvidia and other AI stocks recover more of their losses as Wall Street's winning streak hits 3 days",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/nvidia-and-other-ai-stocks-recover-more-their-losses-wall-streets-winning-streak-hits-3-days-6597466"
+    },
+    {
+      "title": "TSMC's foundry share could top 70% in 2027 as AI chipmakers seek packaging alternatives",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261201VL223/market-2026-wsts-sales-forecast.html"
+      "url": "https://www.digitimes.com/news/a20261201VL217/tsmc-taiwan-2027-packaging-chipmakers.html"
+    },
+    {
+      "title": "HBM4 prices could nearly double in 2027, pushing AI chipmakers to rethink memory",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261201VL219/hbm4-2027-price-chipmakers-data.html"
     }
   ],
   "source_stats": [
@@ -49,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -129,9 +129,9 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
-      "sponsored_skipped": 0,
+      "sponsored_skipped": 1,
       "published": 0,
       "error": null
     },
@@ -156,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 72,
-      "relevant": 58,
+      "fetched": 35,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 17,
+      "relevant": 16,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
