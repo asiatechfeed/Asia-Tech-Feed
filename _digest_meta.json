@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-02",
-  "count": 11,
+  "date": "2026-12-03",
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
-    "NikkeiAsia",
+    "EW",
     "TechAsia"
   ],
-  "post_file": "2026-12-02-asia-tech-news-digest.md",
+  "post_file": "2026-12-03-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Recreating the changing sky with AI and optics",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/recreating-changing-sky-ai-optics"
-    },
-    {
-      "title": "Amazon commits up to US$100 million to AI-driven materials research with Lila Sciences",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202PR200/amazon-materials-aws-data-packaging.html"
-    },
-    {
-      "title": "Huang concedes Nvidia chips did reach China as lawmakers accuse him of 'willful blindness'",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202VL225/nvidia-chips-jensen-huang-security.html"
-    },
-    {
-      "title": "Thales Alenia Space, Cisco announce orbit AI partnership",
+      "title": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/thales-alenia-space-cisco-announce-orbit-ai-partnership-6598641"
+      "url": "https://www.channelnewsasia.com/business/naacp-eyes-lawsuits-against-least-three-ai-companies-urges-investment-in-diverse-talent-6600181"
     },
     {
-      "title": "Lutnick to attend Senate hearing on AI chip exports amid Nvidia smuggling controversy",
+      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-6600076"
+    },
+    {
+      "title": "Buffett's TSMC puzzle: out of the stock, not out of Arizona",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202PD227/nvidia-ai-chip-chips-chairman-bloomberg.html"
+      "url": "https://www.digitimes.com/news/a20261202VL238/tsmc-arizona-2023-byd-taiwan.html"
+    },
+    {
+      "title": "Rapidtek completes $9.1m capital increase to boost RF testing development",
+      "source": "EW",
+      "url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/"
+    },
+    {
+      "title": "Tech Forum 2027: Telecos turn to AI to unlock revenue growth ahead of 6G investment cycle",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261202PD207/5g-commercial-telecom-6g-revenue.html"
     }
   ],
   "source_stats": [
@@ -130,10 +129,10 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
-      "relevant": 0,
+      "fetched": 10,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -151,14 +150,14 @@
       "fetched": 10,
       "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 54,
-      "relevant": 44,
+      "fetched": 35,
+      "relevant": 29,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
