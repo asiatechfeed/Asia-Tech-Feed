@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 03, 2026"
-date: 2026-12-03 08:02:43 +0800
-articles_count: 13
+date: 2026-12-03 16:00:57 +0800
+articles_count: 11
 sources_count: 5
-sources: ["CNA", "DigiTimes", "EETAsia", "NikkeiAsia", "TechAsia"]
+sources: ["CNA", "DigiTimes", "EW", "NikkeiAsia", "TechAsia"]
 csv_file: /assets/data/news-2026-12-03.tsv
-featured_title: "Azim Premji puts $1.5b into new AI, chips, robotics fund"
-featured_url: "https://www.techinasia.com/tiger-global-joins-200m-series-a-for-us-ai-networking-startup"
-featured_source: "TechAsia"
-featured_summary: "Premji Invest has made 165 investments and about 33 exits through initial public offerings or sales."
-featured_image: ""
+featured_title: "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI"
+featured_url: "https://www.channelnewsasia.com/business/stmicro-buy-portugals-picadvanced-bolster-silicon-photonics-ai-6601746"
+featured_source: "CNA"
+featured_summary: "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI"
+featured_image: "https://dam.mediacorp.sg/image/upload/s--_OmONUR3--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-03T072310Z_2_LYNXMPEMB20I6_RTROPTP_3_PICADVANCED-M-A-STMICROELECTRONICS.JPG?itok=ZMkWL0DQ"
 ---
 
 <table class="news-table">
@@ -27,107 +27,91 @@ featured_image: ""
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Azim Premji puts $1.5b into new AI, chips, robotics fund</span></td>
-  <td class="col-summary">Premji Invest has made 165 investments and about 33 exits through initial public offerings or sales.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/tiger-global-joins-200m-series-a-for-us-ai-networking-startup" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI</span></td>
+  <td class="col-summary">STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/stmicro-buy-portugals-picadvanced-bolster-silicon-photonics-ai-6601746" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Accenture, Jio Platforms plan $480m autonomous AI venture</span></td>
-  <td class="col-summary">The venture will first develop products with Reliance group companies for their operations, then adapt them for other customers.</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Man jailed after using AI to generate image of crocodile, sparking search at Pandan Reservoir</span></td>
+  <td class="col-summary">He said he created the image for his own amusement and did not know it would cause so much trouble.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/accenture-anthropic-team-up-to-scale-enterprise-genai" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Pine Labs to expand campus hiring as AI reshapes coding</span></td>
-  <td class="col-summary">Chief executive Amrish Rau said engineers two or three years out of school are quicker to adopt AI tools.</td>
+  <td class="col-title"><span class="article-title">97% of SG firms face AI infrastructure challenges: report</span></td>
+  <td class="col-summary">Among 102 respondents in Singapore, 97% said AI had created at least one infrastructure challenge.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/openai-pine-labs-partner-to-bring-ai-to-payments" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung eyes AI market for 430-layer NAND</span></td>
-  <td class="col-summary">Samsung Electronics plans to use its latest 430-layer-class NAND flash memory in a new product for on-device artificial intelligence (AI). Industry sources say high manufacturing costs and yield challenges have limited the chip's adoption in conventional storage products.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Japan's Rapidus delays production start for some cutting-edge chips</span></td>
+  <td class="col-summary">Japan's Rapidus delays production start for some cutting-edge chips</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-6601681" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">JCET's US$54M suit against Xinde shows know-how, not scale, now decides China's advanced packaging race</span></td>
-  <td class="col-summary">A patent fight between two Chinese chip packagers shows how much the back end of the chip industry has changed. JCET Advanced Packaging, a subsidiary of JCET, the world's third-largest outsourced semiconductor assembly and test (OSAT) firm, has sued newly listed rival Jiangsu Xinde Semiconductor for CNY360 million (app</td>
+  <td class="col-title"><span class="article-title">China's chip tool boom hits a component wall</span></td>
+  <td class="col-summary">China's chip equipment makers have more orders than they can ship. The constraint is not export controls on finished tools but cheap components they still largely import: mass flow controllers (MFCs), piezoelectric ceramics, specialty steel, sensors, and capacitors.</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261202VL215/jcet-packaging-patent-2025-subsidiary.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203VL213/component-equipment-amec-capacity-revenue.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">DRAM prices rise for 10 months as server demand eyes 66% in 2027</span></td>
-  <td class="col-summary">DRAM prices continue to climb to new highs. Nikkei reported that DRAM prices have more than doubled since the end of 2025, as rapidly expanding memory demand from AI data centers drives memory giants to prioritize capacity for the high-margin segment, leaving standard DRAM products in persistent short supply.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261202PD243/dram-demand-2027-growth-nikkei.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Intel says server CPU demand will outstrip supply in 2027</span></td>
+  <td class="col-summary">Intel expects to fall short of server CPU demand in 2027 despite plans to more than double production capacity for its Granite Rapids processors, as limited wafer capacity and substrate supplies constrain output.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203VL220/intel-cpu-2027-demand-capacity.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Dan Sundheim's hedge fund D1 defies AI selloff, up 26.3% on the year</span></td>
-  <td class="col-summary">Dan Sundheim's hedge fund D1 defies AI selloff, up 26.3% on the year</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/dan-sundheims-hedge-fund-d1-defies-ai-selloff-up-263-year-6600421" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Analysis: How Washington's chip crackdown is fueling the Chinese semiconductor ecosystem it seeks to contain</span></td>
+  <td class="col-summary">Since Nvidia's controversial executive shake-up unfolded, the repercussions have spilled well beyond the company itself, intensifying Washington's push for increasingly stringent export controls extending beyond physical chip supplies.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203VL210/nvidia-technology.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">UMC Earns CDP Double A Rating for Fifth Consecutive Year</span></td>
-  <td class="col-summary">The foundry reports lower emissions, increased renewable electricity use and higher water savings across its operations. The post UMC Earns CDP Double A Rating for Fifth Consecutive Year appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/umc-earns-cdp-double-a-rating-for-fifth-consecutive-year/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Airwallex names former Google X executive as chief AI officer</span></td>
+  <td class="col-summary">Airwallex was valued at US$11 billion after its series H funding round.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/airwallex-hires-senior-vice-president-for-global-communications" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">RECIF Doubles Production Capacity at Aussonne Cleanroom Site</span></td>
-  <td class="col-summary">The wafer-handling equipment maker has expanded assembly and testing operations as demand grows for its automation systems. The post RECIF Doubles Production Capacity at Aussonne Cleanroom Site appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag auto">Automation</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/recif-doubles-production-capacity-at-aussonne-cleanroom-site/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Tencent Cloud taps IT firm Beyondsoft for enterprise AI</span></td>
+  <td class="col-summary">Beyondsoft is a global information technology services company with international headquarters in Singapore.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/tencent-cloud-morningstar-plan-ai-wealth-tools-asia" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership</span></td>
-  <td class="col-summary">The agreement gives Japanese semiconductor manufacturers local access to Trymax’s plasma processing and UV curing equipment. The post Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">EW</span></td>
+  <td class="col-title"><span class="article-title">Where Tourism Is Becoming Better Value</span></td>
+  <td class="col-summary">Albania, Vietnam and Laos made the largest improvement in tourism competitiveness of any country between 2024 and 2026, according to the World Economic Forum’s Travel & Tourism Development Index […] The post Where Tourism Is Becoming Better Value appeared first on Electronics Weekly .</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.electronicsweekly.com/blogs/mannerisms/consumer/where-tourism-is-becoming-better-value-2026-12/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">11</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Nissan Chemical to make materials in China for local chip production</span></td>
-  <td class="col-summary">Nissan Chemical to make materials in China for local chip production</td>
+  <td class="col-title"><span class="article-title">MediaTek-Denso car chip project stalls as Toyota holds back</span></td>
+  <td class="col-summary">MediaTek-Denso car chip project stalls as Toyota holds back</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/nissan-chemical-to-make-materials-in-china-for-local-chip-production" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan's Rapidus to postpone mass production of high-end AI chips</span></td>
-  <td class="col-summary">Japan's Rapidus to postpone mass production of high-end AI chips</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-to-postpone-mass-production-of-high-end-ai-chips" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">13</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan blue chips lost in translation as 10% make English reporting errors</span></td>
-  <td class="col-summary">Japan blue chips lost in translation as 10% make English reporting errors</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/equities/japan-blue-chips-lost-in-translation-as-10-make-english-reporting-errors" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/automobiles/mediatek-denso-car-chip-project-stalls-as-toyota-holds-back" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>

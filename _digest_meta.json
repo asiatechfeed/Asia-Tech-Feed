@@ -1,39 +1,39 @@
 {
   "date": "2026-12-03",
-  "count": 13,
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
+    "EW",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-03-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Azim Premji puts $1.5b into new AI, chips, robotics fund",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/tiger-global-joins-200m-series-a-for-us-ai-networking-startup"
+      "title": "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/stmicro-buy-portugals-picadvanced-bolster-silicon-photonics-ai-6601746"
     },
     {
-      "title": "Accenture, Jio Platforms plan $480m autonomous AI venture",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/accenture-anthropic-team-up-to-scale-enterprise-genai"
+      "title": "Man jailed after using AI to generate image of crocodile, sparking search at Pandan Reservoir",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716"
     },
     {
-      "title": "Pine Labs to expand campus hiring as AI reshapes coding",
+      "title": "97% of SG firms face AI infrastructure challenges: report",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/openai-pine-labs-partner-to-bring-ai-to-payments"
+      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
     },
     {
-      "title": "Samsung eyes AI market for 430-layer NAND",
+      "title": "Japan's Rapidus delays production start for some cutting-edge chips",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-6601681"
+    },
+    {
+      "title": "China's chip tool boom hits a component wall",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html"
-    },
-    {
-      "title": "JCET's US$54M suit against Xinde shows know-how, not scale, now decides China's advanced packaging race",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202VL215/jcet-packaging-patent-2025-subsidiary.html"
+      "url": "https://www.digitimes.com/news/a20261203VL213/component-equipment-amec-capacity-revenue.html"
     }
   ],
   "source_stats": [
@@ -50,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -133,7 +133,7 @@
       "fetched": 10,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -151,14 +151,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 29,
+      "fetched": 45,
+      "relevant": 34,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -169,7 +169,7 @@
       "fetched": 50,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -194,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 20,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
