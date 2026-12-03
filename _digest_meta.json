@@ -1,38 +1,39 @@
 {
   "date": "2026-12-03",
-  "count": 10,
+  "count": 13,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EW",
+    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-03-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/naacp-eyes-lawsuits-against-least-three-ai-companies-urges-investment-in-diverse-talent-6600181"
+      "title": "Azim Premji puts $1.5b into new AI, chips, robotics fund",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/tiger-global-joins-200m-series-a-for-us-ai-networking-startup"
     },
     {
-      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-in-seed-round-6600076"
+      "title": "Accenture, Jio Platforms plan $480m autonomous AI venture",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/accenture-anthropic-team-up-to-scale-enterprise-genai"
     },
     {
-      "title": "Buffett's TSMC puzzle: out of the stock, not out of Arizona",
+      "title": "Pine Labs to expand campus hiring as AI reshapes coding",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/openai-pine-labs-partner-to-bring-ai-to-payments"
+    },
+    {
+      "title": "Samsung eyes AI market for 430-layer NAND",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202VL238/tsmc-arizona-2023-byd-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html"
     },
     {
-      "title": "Rapidtek completes $9.1m capital increase to boost RF testing development",
-      "source": "EW",
-      "url": "https://www.electronicsweekly.com/news/business/finance/rapidtek-completes-9-1m-capital-increase-to-boost-rf-testing-development-2026-12/"
-    },
-    {
-      "title": "Tech Forum 2027: Telecos turn to AI to unlock revenue growth ahead of 6G investment cycle",
+      "title": "JCET's US$54M suit against Xinde shows know-how, not scale, now decides China's advanced packaging race",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202PD207/5g-commercial-telecom-6g-revenue.html"
+      "url": "https://www.digitimes.com/news/a20261202VL215/jcet-packaging-patent-2025-subsidiary.html"
     }
   ],
   "source_stats": [
@@ -49,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -132,7 +133,7 @@
       "fetched": 10,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -148,9 +149,9 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -166,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 5,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -193,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 19,
+      "relevant": 20,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
