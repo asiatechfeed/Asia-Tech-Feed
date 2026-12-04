@@ -1,115 +1,139 @@
 [
   {
     "date": "2026-12-04",
-    "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
-    "summary": "From smuggled Nvidia chips and suspected Chinese espionage to Donald Trump and an admission of a geopolitical blind spot, here are five takeaways from Jensen Huang’s bruising Senate hearing.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Google releases MedGemma 2, open AI model for clinical apps",
-    "summary": "Google said MedGemma has been downloaded more than 10 million times since its 2025 debut.",
+    "title": "This startup builds AI characters that remember your life",
+    "summary": "With 18,000 users in eight months, Murmur is testing whether AI-generated voice companions can address modern loneliness.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/googleorg-grants-23m-indian-ai-diseasescreening-app"
+    "url": "https://www.techinasia.com/startup-builds-ai-characters-remember-life"
   },
   {
     "date": "2026-12-04",
-    "title": "Jensen Huang says Nvidia halted chip supplies to Megaspeed",
-    "summary": "Megaspeed is central to an investigation into whether Huang knew about chip diversion to China.",
+    "title": "IPC vendors transition into full solution providers to target AI robot market",
+    "summary": "Physical AI applications—including AMR/AGV and other robots for various settings—have rapidly advanced with developments in AI technology. In turn, they have driven increasing demand for AI computing and motion control. With the increasing diversification of robotics applications, DIGITIMES has found that industrial PC",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261203PD225/ipc-physical-ai-robot-software-industrial.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "ATEN AI racks target enterprise-built compute as volume ramp awaits new plant",
+    "summary": "Driven by growing demand for enterprise IT architecture management and expanding project-based business, global smart control solutions provider ATEN International reported self-calculated consolidated revenue of NT$4.558 billion (US$138.2 million) for January-October 2026, up NT$557 million, or 13.9%, year-over-year, ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261203PD241/demand-growth-plant-2026-management.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "EMS, ODM revenue to top US$2 trillion by 2030",
+    "summary": "Global revenue at electronics manufacturing services (EMS) providers and original design manufacturers (ODMs) is projected to exceed US$2 trillion by 2030, driven largely by the expansion of cloud and artificial intelligence (AI) infrastructure.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261204PD214/revenue-2030-ems-electronics-market.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
+    "summary": "EE Awards Asia 2026 recognizes electronics innovation, bringing industry leaders together to celebrate technological achievements and collaboration. The post EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.eetasia.com/ee-awards-asia-2026-celebrates-excellence-in-electronics-innovation/"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "How the Nvidia scandal exposes Chinese access to US chips",
+    "summary": "Washington bans the export of Nvidia's most powerful GPUs to China, citing national security concerns, as advanced AI has military applications.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/nvidia-scandal-exposes-china-access-us-chips-6604111"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform",
+    "summary": "Jointly developed optical engines support multiple OCI-MSA generations and 200Gbps wavelengths for next-generation AI interconnects. The post Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/ayar-labs-mediatek-tape-out-optical-engines-on-tsmcs-coupe-platform/"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Taiwan’s LOT Alliance Extends Patent Protection Through Global Network",
+    "summary": "Partnership with LOT Network gives Taiwanese semiconductor and electronics companies broader protection against patent litigation by non-practicing entities. The post Taiwan’s LOT Alliance Extends Patent Protection Through Global Network appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor",
+      "Electronics"
+    ],
+    "url": "https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "How US chip curbs turn Asia’s pain into America’s gain",
+    "summary": "Chips restrictions, wary lenders, and US rivals are moving in. Can Asia's homegrown neoclouds survive Washington's new chip rules?",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/nvidia-halts-server-shipments-sea-curbs"
+    "url": "https://www.techinasia.com/chip-curbs-turn-asias-pain-americas-gain"
   },
   {
     "date": "2026-12-04",
-    "title": "Intel to release faster Arc Pro B65 Super GPU for AI",
-    "summary": "Intel said tests showed the graphics processing unit delivered up to 91% of the Arc Pro B70’s AI inference performance.",
+    "title": "Meta expands AI disclosure rules to realistic images",
+    "summary": "Creators must disclose content that could reasonably be mistaken for a real photo, video, or audio recording.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/intel-sees-168b-q3-revenue-ai-demand-grows"
+    "url": "https://www.techinasia.com/meta-openai-nvidia-may-face-tougher-us-oversight"
   },
   {
     "date": "2026-12-04",
-    "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
-    "summary": "Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the US emerging as its primary overseas growth engines, MA-tek is ",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Ma-tek's Japan revenue surges 30% YoY as capacity tightens; new Kanto lab to launch in 2027",
-    "summary": "Surging semiconductor investments across Japan, spanning wafer fabs, advanced processes, and equipment and materials supply chains, are fueling strong demand for materials analysis, failure analysis, and reliability testing. Materials Analysis Technology (Ma-tek) has steadily expanded its Japanese footprint from Nagoya",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261202PD231/2027-revenue-launch-capacity-equipment.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "China mineral curbs hit semiconductor equipment supply chain",
-    "summary": "China's restrictions on critical mineral exports are reportedly directly disrupting the semiconductor materials, components, and equipment supply chain. With Japanese component makers facing limited supplies of key raw materials including germanium, gallium, and yttrium, delivery times for components used by South Kore",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
-    "summary": "The S&P 500 and Nasdaq edged higher, while the Dow fell, with chipmakers AMD and Micron gaining over 5 per cent.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Chinese robots miss Humanoids Summit, Jensen grilled",
-    "summary": "Chinese robots miss Humanoids Summit, Jensen grilled",
+    "title": "Chinese tech giants pitch AI surveillance tools to global police",
+    "summary": "Chinese tech giants pitch AI surveillance tools to global police",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "Automation"
+      "AI"
     ],
-    "url": "https://asia.nikkei.com/techasia/chinese-robots-miss-humanoids-summit-jensen-grilled"
+    "url": "https://asia.nikkei.com/business/china-tech/chinese-tech-giants-pitch-ai-surveillance-tools-to-global-police"
   },
   {
     "date": "2026-12-04",
-    "title": "Go master Shin cracks AI barrier with win over KataGo, sets up series decider",
-    "summary": "Shin Jin-seo finally broke through against artificial intelligence on Sunday, defeating KataGo by four and a half points to become the first professio",
-    "source": "KED Global",
-    "short": "KED",
+    "title": "Japan's Terumo takes on medtech giants with blood vessel imaging",
+    "summary": "Japan's Terumo takes on medtech giants with blood vessel imaging",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
-      "AI"
+      "Pharmaceutical"
     ],
-    "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607190001"
+    "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-takes-on-medtech-giants-with-blood-vessel-imaging"
   },
   {
     "date": "2026-12-03",

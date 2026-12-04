@@ -1,39 +1,39 @@
 {
   "date": "2026-12-04",
-  "count": 10,
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
-    "KED",
+    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-04-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
-    },
-    {
-      "title": "Google releases MedGemma 2, open AI model for clinical apps",
+      "title": "This startup builds AI characters that remember your life",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/googleorg-grants-23m-indian-ai-diseasescreening-app"
+      "url": "https://www.techinasia.com/startup-builds-ai-characters-remember-life"
     },
     {
-      "title": "Jensen Huang says Nvidia halted chip supplies to Megaspeed",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/nvidia-halts-server-shipments-sea-curbs"
-    },
-    {
-      "title": "Intel to release faster Arc Pro B65 Super GPU for AI",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/intel-sees-168b-q3-revenue-ai-demand-grows"
-    },
-    {
-      "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+      "title": "IPC vendors transition into full solution providers to target AI robot market",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
+      "url": "https://www.digitimes.com/news/a20261203PD225/ipc-physical-ai-robot-software-industrial.html"
+    },
+    {
+      "title": "ATEN AI racks target enterprise-built compute as volume ramp awaits new plant",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261203PD241/demand-growth-plant-2026-management.html"
+    },
+    {
+      "title": "EMS, ODM revenue to top US$2 trillion by 2030",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261204PD214/revenue-2030-ems-electronics-market.html"
+    },
+    {
+      "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/ee-awards-asia-2026-celebrates-excellence-in-electronics-innovation/"
     }
   ],
   "source_stats": [
@@ -50,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 5,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -149,16 +149,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 7,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 25,
+      "fetched": 64,
+      "relevant": 51,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 9,
+      "relevant": 10,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -178,7 +178,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 13,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
