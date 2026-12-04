@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-03",
-  "count": 11,
+  "date": "2026-12-04",
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EW",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-03-asia-tech-news-digest.md",
+  "post_file": "2026-12-04-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "STMicro to buy Portugal's PICadvanced to bolster silicon photonics for AI",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/stmicro-buy-portugals-picadvanced-bolster-silicon-photonics-ai-6601746"
-    },
-    {
-      "title": "Man jailed after using AI to generate image of crocodile, sparking search at Pandan Reservoir",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/man-jail-ai-generate-crocodile-6601716"
-    },
-    {
-      "title": "97% of SG firms face AI infrastructure challenges: report",
+      "title": "Vietnam\u2019s VNG weighs US IPO to raise at least $300m",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
+      "url": "https://www.techinasia.com/vngs-financial-health-5-charts"
     },
     {
-      "title": "Japan's Rapidus delays production start for some cutting-edge chips",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-6601681"
-    },
-    {
-      "title": "China's chip tool boom hits a component wall",
+      "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203VL213/component-equipment-amec-capacity-revenue.html"
+      "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html"
+    },
+    {
+      "title": "Anthropic plans India AI lab for public services in 2027",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/anthropics-afterparty-sea-invited"
+    },
+    {
+      "title": "Japan, South Korea battery giants target AI data centers",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html"
+    },
+    {
+      "title": "AI servers to drive over 60% of electronics assembly growth through 2030",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261203VL231/ai-server-electronics-growth-manufacturing-market-2030.html"
     }
   ],
   "source_stats": [
@@ -50,7 +49,7 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 4,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -131,9 +130,9 @@
       "source": "EW",
       "name": "Electronics Weekly",
       "fetched": 10,
-      "relevant": 2,
+      "relevant": 0,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -157,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 45,
-      "relevant": 34,
+      "fetched": 35,
+      "relevant": 25,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 8,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
