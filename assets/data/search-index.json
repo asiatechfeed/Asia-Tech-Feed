@@ -1,137 +1,115 @@
 [
   {
     "date": "2026-12-04",
-    "title": "Vietnam’s VNG weighs US IPO to raise at least $300m",
-    "summary": "Founded in 2004, VNG develops online games and also operates messaging, social media, digital payments, cloud, and AI services.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/vngs-financial-health-5-charts"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
-    "summary": "Nvidia CEO Jensen Huang, in his first public testimony since his reinstatement, conceded that computers carrying the company's chips are being smuggled, while insisting that Nvidia never knowingly sold to anyone diverting them to China. That defense failed to satisfy a Senate Banking Committee, where Republicans and De",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Anthropic plans India AI lab for public services in 2027",
-    "summary": "Anthropic said the lab will initially use its existing models.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/anthropics-afterparty-sea-invited"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Japan, South Korea battery giants target AI data centers",
-    "summary": "The global battery industry is entering a new round of capacity reconfiguration. As electric vehicle (EV) demand growth slows, demand for backup power and high-power batteries from AI data centers is rising rapidly, prompting Japan's Panasonic Energy and South Korea's Samsung SDI and LG Energy Solution (LGES) to repurp",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "AI servers to drive over 60% of electronics assembly growth through 2030",
-    "summary": "The global electronics assembly market is set to almost double, from US$2.1 trillion in 2025 to US$4.0 trillion in 2030, with AI servers and storage contributing about 62% of the growth, according to the Global Electronics Association.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics",
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261203VL231/ai-server-electronics-growth-manufacturing-market-2030.html"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Florida court seeks investigation into prison AI use over inmate's filings",
-    "summary": "Florida court seeks investigation into prison AI use over inmate's filings",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/florida-court-seeks-investigation-prison-ai-use-over-inmates-filings-6603616"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "News Corp, Brave end US copyright dispute over news article scraping for AI",
-    "summary": "News Corp, Brave end US copyright dispute over news article scraping for AI",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/news-corp-brave-end-us-copyright-dispute-over-news-article-scraping-ai-6603601"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Commentary: Forget tariffs. New US chip rules are the bigger concern for US-Singapore ties",
-    "summary": "Washington is increasingly willing to take unilateral actions to safeguard its security interests over high-end chips, even at the expense of allies and partners, says RSIS’ Kevin Chen.",
+    "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
+    "summary": "From smuggled Nvidia chips and suspected Chinese espionage to Donald Trump and an admission of a geopolitical blind spot, here are five takeaways from Jensen Huang’s bruising Senate hearing.",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/commentary/us-chip-export-rules-impact-singapore-ties-6602021"
+    "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
   },
   {
     "date": "2026-12-04",
-    "title": "RTP Global leads $3.5m seed in AI agent startup Isomorph",
-    "summary": "Isomorph runs employee-built apps and AI agents inside customers’ own clouds and describes itself as “one secure foundation for AI-built software.”",
+    "title": "Google releases MedGemma 2, open AI model for clinical apps",
+    "summary": "Google said MedGemma has been downloaded more than 10 million times since its 2025 debut.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/google-ceo-ai-investment-key-growth"
+    "url": "https://www.techinasia.com/googleorg-grants-23m-indian-ai-diseasescreening-app"
   },
   {
     "date": "2026-12-04",
-    "title": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
-    "summary": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers"
-  },
-  {
-    "date": "2026-12-04",
-    "title": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
-    "summary": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "Jensen Huang says Nvidia halted chip supplies to Megaspeed",
+    "summary": "Megaspeed is central to an investigation into whether Huang knew about chip diversion to China.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing"
+    "url": "https://www.techinasia.com/nvidia-halts-server-shipments-sea-curbs"
   },
   {
     "date": "2026-12-04",
-    "title": "Japan pushes AI in state-backed construction to ease labor crunch",
-    "summary": "Japan pushes AI in state-backed construction to ease labor crunch",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "Intel to release faster Arc Pro B65 Super GPU for AI",
+    "summary": "Intel said tests showed the graphics processing unit delivered up to 91% of the Arc Pro B70’s AI inference performance.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-pushes-ai-in-state-backed-construction-to-ease-labor-crunch"
+    "url": "https://www.techinasia.com/intel-sees-168b-q3-revenue-ai-demand-grows"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
+    "summary": "Semiconductor testing and analysis provider Materials Analysis Technology (MA-tek) entered a pivotal transformation phase in 2026, posting simultaneous growth in revenue, gross profit, and operating profit during the first three quarters. With Japan and the US emerging as its primary overseas growth engines, MA-tek is ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Ma-tek's Japan revenue surges 30% YoY as capacity tightens; new Kanto lab to launch in 2027",
+    "summary": "Surging semiconductor investments across Japan, spanning wafer fabs, advanced processes, and equipment and materials supply chains, are fueling strong demand for materials analysis, failure analysis, and reliability testing. Materials Analysis Technology (Ma-tek) has steadily expanded its Japanese footprint from Nagoya",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261202PD231/2027-revenue-launch-capacity-equipment.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "China mineral curbs hit semiconductor equipment supply chain",
+    "summary": "China's restrictions on critical mineral exports are reportedly directly disrupting the semiconductor materials, components, and equipment supply chain. With Japanese component makers facing limited supplies of key raw materials including germanium, gallium, and yttrium, delivery times for components used by South Kore",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+    "summary": "The S&P 500 and Nasdaq edged higher, while the Dow fell, with chipmakers AMD and Micron gaining over 5 per cent.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-nvidia-huang-6603466"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Chinese robots miss Humanoids Summit, Jensen grilled",
+    "summary": "Chinese robots miss Humanoids Summit, Jensen grilled",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://asia.nikkei.com/techasia/chinese-robots-miss-humanoids-summit-jensen-grilled"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Go master Shin cracks AI barrier with win over KataGo, sets up series decider",
+    "summary": "Shin Jin-seo finally broke through against artificial intelligence on Sunday, defeating KataGo by four and a half points to become the first professio",
+    "source": "KED Global",
+    "short": "KED",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607190001"
   },
   {
     "date": "2026-12-03",

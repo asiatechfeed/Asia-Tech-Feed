@@ -1,38 +1,39 @@
 {
   "date": "2026-12-04",
-  "count": 12,
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
+    "KED",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-04-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Vietnam\u2019s VNG weighs US IPO to raise at least $300m",
+      "title": "Five takeaways from Nvidia chief's bruising US Senate hearing",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/five-takeaways-nvidia-jensen-huang-us-senate-hearing-6603681"
+    },
+    {
+      "title": "Google releases MedGemma 2, open AI model for clinical apps",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/vngs-financial-health-5-charts"
+      "url": "https://www.techinasia.com/googleorg-grants-23m-indian-ai-diseasescreening-app"
     },
     {
-      "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html"
-    },
-    {
-      "title": "Anthropic plans India AI lab for public services in 2027",
+      "title": "Jensen Huang says Nvidia halted chip supplies to Megaspeed",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/anthropics-afterparty-sea-invited"
+      "url": "https://www.techinasia.com/nvidia-halts-server-shipments-sea-curbs"
     },
     {
-      "title": "Japan, South Korea battery giants target AI data centers",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203PD224/data-production-capacity-panasonic-growth.html"
+      "title": "Intel to release faster Arc Pro B65 Super GPU for AI",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/intel-sees-168b-q3-revenue-ai-demand-grows"
     },
     {
-      "title": "AI servers to drive over 60% of electronics assembly growth through 2030",
+      "title": "MA-tek shifts growth engine toward silicon photonics as Japan and US revenues surge",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203VL231/ai-server-electronics-growth-manufacturing-market-2030.html"
+      "url": "https://www.digitimes.com/news/a20261202PD238/ma-tek-siph-cpo-revenue-growth-2026.html"
     }
   ],
   "source_stats": [
@@ -49,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 4,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -168,7 +169,7 @@
       "fetched": 50,
       "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -177,7 +178,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
