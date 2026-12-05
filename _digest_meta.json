@@ -1,37 +1,25 @@
 {
   "date": "2026-12-05",
-  "count": 7,
+  "count": 3,
   "sources": [
-    "CNA",
-    "DigiTimes",
-    "TechAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-05-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Case for Johor-Singapore SEZ 'more compelling' in uncertain global trade environment: PM Wong",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/malaysia-singapore-sez-tariffs-ai-chips-lawrence-wong-anwar-6604511"
-    },
-    {
-      "title": "Advanced crystal materials become strategic assets as Taiwan academia targets TRL 4-7",
+      "title": "SiPearl, Axelera AI unveil European-designed AI server",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD203/crystal-growth-materials-academia-nstc-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261204VL240/axelera-france-europe-cpu-partnership.html"
     },
     {
-      "title": "TSMC's Arizona release keeps Jensen Huang close, even as he stays away",
+      "title": "Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261205VL203/tsmc-arizona-jensen-huang-nvidia-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261202PD242/data-center-sic-gan-2027-efficiency.html"
     },
     {
-      "title": "OpenAI, Anthropic face EU scrutiny over AI testing incidents",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/openai-scientist-proposes-limits-advanced-ai-capabilities"
-    },
-    {
-      "title": "Trump praises TSMC's C.C. Wei at Arizona groundbreaking, blames past US leaders, not Taiwan, for chip decline",
+      "title": "DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261205VL201.html"
+      "url": "https://www.digitimes.com/news/a20261201PD228/2027-digitimes-2024-amazon-market.html"
     }
   ],
   "source_stats": [
@@ -50,7 +38,7 @@
       "fetched": 20,
       "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +182,7 @@
       "fetched": 36,
       "relevant": 15,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
