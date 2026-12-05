@@ -1,5 +1,142 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Trump, tech giants turn out for TSMC's Arizona expansion",
+    "summary": "America's biggest chip designers showed up in force Friday (Dec. 4) as TSMC kicked off the next phase of its Arizona expansion. President Donald Trump was there too, giving the ceremony a clear message: leading-edge chips are going to be made on U.S. soil.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+    "summary": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Tech Forum 2027: The edge AI chip race is becoming a fight over who owns the system",
+    "summary": "For semiconductor suppliers pursuing opportunities beyond the data center, developing a more powerful AI processor may no longer be enough. The emerging battleground is increasingly the system through which that computing power reaches customers, blurring the traditional boundaries between chipmakers, module suppliers ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
+    "summary": "JCET Group, China's largest outsourced semiconductor assembly and test (OSAT) firm, unveiled XDIPE (X-Dimensional Integration of Photonics and Electronics), a photonics-electronics packaging platform for AI optical interconnects, at the 2026 Advanced Packaging Developers Conference (APDC), alongside updates to its XDFO",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Electronics",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+    "summary": "Astrobase Space Technologies, the Indian space launch company, has raised $75 million in Series A to develop its Everest engine. The funding round was led by Peak XV Partners. And […] The post Astrobase Space raises $75 million Series A for Indian launch capacity appeared first on Electronics Weekly .",
+    "source": "Electronics Weekly",
+    "short": "EW",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Salesforce sees ASEAN firms shifting focus to AI returns in 2027",
+    "summary": "Salesforce said its study found fewer than a quarter of ASEAN workers reported that their leaders use AI agents.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/salesforce-introduces-enterprise-ai-harness-foundation"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Chip Industry Week In Review",
+    "summary": "Mr. Nvidia goes to Washington; high-NA EUV advances; Rapidus delays; Intel's HBM validation; fab and materials capacity expansions; new AI inference architectures; optical interconnects; training small language models for analog design; MATCH Act opposition; PQC research; WSTS forecasts record chip market growth. The p",
+    "source": "Semiconductor Engineering",
+    "short": "SemiEng",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://semiengineering.com/chip-industry-week-in-review-166/"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026",
+    "summary": "Global semiconductor equipment billings increased by 45% year-over-year to $48.84 billion in the third quarter of 2026. The post SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026 appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Huawei Develops Custom HBM to Circumvent China’s AI Memory Constraints",
+    "summary": "Huawei's hybrid-bonded HBM design targets higher bandwidth, but mass production remains a significant challenge. The post Huawei Develops Custom HBM to Circumvent China’s AI Memory Constraints appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/huawei-develops-custom-hbm-to-circumvent-chinas-ai-memory-constraints/"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "China AI companies scramble for domestic chips as US clamps down",
+    "summary": "China AI companies scramble for domestic chips as US clamps down",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Ask the chatbot: How AI is taking over China's education",
+    "summary": "Ask the chatbot: How AI is taking over China's education",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education"
+  },
+  {
+    "date": "2026-12-05",
+    "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+    "summary": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall"
+  },
+  {
     "date": "2026-12-04",
     "title": "This startup builds AI characters that remember your life",
     "summary": "With 18,000 users in eight months, Murmur is testing whether AI-generated voice companions can address modern loneliness.",
