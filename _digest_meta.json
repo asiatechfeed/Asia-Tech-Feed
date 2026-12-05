@@ -1,39 +1,41 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
+    "EW",
     "NikkeiAsia",
+    "SemiEng",
     "TechAsia"
   ],
-  "post_file": "2026-12-04-asia-tech-news-digest.md",
+  "post_file": "2026-12-05-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "This startup builds AI characters that remember your life",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/startup-builds-ai-characters-remember-life"
-    },
-    {
-      "title": "IPC vendors transition into full solution providers to target AI robot market",
+      "title": "Trump, tech giants turn out for TSMC's Arizona expansion",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203PD225/ipc-physical-ai-robot-software-industrial.html"
+      "url": "https://www.digitimes.com/news/a20261205VL200/tsmc-arizona-expansion-chips-ceo.html"
     },
     {
-      "title": "ATEN AI racks target enterprise-built compute as volume ramp awaits new plant",
+      "title": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/wall-street-us-stocks-jobs-nvidia-ai-6606081"
+    },
+    {
+      "title": "Tech Forum 2027: The edge AI chip race is becoming a fight over who owns the system",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203PD241/demand-growth-plant-2026-management.html"
+      "url": "https://www.digitimes.com/news/a20261202VL229/2027-industrial-processor-hardware-chipmakers.html"
     },
     {
-      "title": "EMS, ODM revenue to top US$2 trillion by 2030",
+      "title": "JCET takes on TSMC's COUPE with XDIPE, shipping 3.2T CPO optical engines",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD214/revenue-2030-ems-electronics-market.html"
+      "url": "https://www.digitimes.com/news/a20261204PD217/jcet-osat-cpo-tsmc-packaging.html"
     },
     {
-      "title": "EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/ee-awards-asia-2026-celebrates-excellence-in-electronics-innovation/"
+      "title": "Astrobase Space raises $75 million Series A for Indian launch capacity",
+      "source": "EW",
+      "url": "https://www.electronicsweekly.com/news/business/finance/astrobase-space-raises-75-million-series-a-for-indian-launch-capacity-2026-12/"
     }
   ],
   "source_stats": [
@@ -131,9 +133,9 @@
       "source": "EW",
       "name": "Electronics Weekly",
       "fetched": 10,
-      "relevant": 0,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -151,14 +153,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 64,
-      "relevant": 51,
+      "fetched": 35,
+      "relevant": 30,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +169,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 10,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -196,7 +198,7 @@
       "fetched": 36,
       "relevant": 13,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -212,9 +214,9 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 0,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     }
   ]
