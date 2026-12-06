@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-06T07:03:45+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 06, 2026</title><link href="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 06, 2026" /><published>2026-12-06T07:03:09+00:00</published><updated>2026-12-06T07:03:09+00:00</updated><id>https://asiatechfeed.com/2026/12/06/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-06T08:01:15+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 06, 2026</title><link href="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 06, 2026" /><published>2026-12-06T08:00:47+00:00</published><updated>2026-12-06T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/06/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -12,54 +12,30 @@
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions</span></td>
-  <td class="col-summary">Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Tech Forum 2027: Laser shortages for AI optics could last until 2029</span></td>
+  <td class="col-summary">Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">TSMC commits another $100b to US chip operations</span></td>
-  <td class="col-summary">TSMC's Phoenix campus is planned to include 12 fabrication and packaging facilities.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/tsmc-doubles-tool-spending-forecast-ai" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Tech Forum 2027: AI server CPU volumes set to double</span></td>
+  <td class="col-summary">The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan</span></td>
-  <td class="col-summary">AI computing is driving up power per rack, and existing data centre buildings are hard to retrofit. To deal with both problems, Google, Meta, Nvidia and AMD have for the first time jointly released a specification through the Open Compute Project (OCP): version 0.7 of the Open Data Center Specification (ODCS), publishe</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost</span></td>
-  <td class="col-summary">For much of 2026, an unusual measure of employee productivity took hold across the technology industry: how many AI tokens an employee could consume.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">TiMotion opens Vietnam plant, targets 2Q27 mass production</span></td>
-  <td class="col-summary">TiMotion Technology has opened a new production base in Ho Chi Minh City, Vietnam, and plans to begin Phase 1 mass production in the second quarter of 2027. The expansion is expected to increase the group's total capacity by more than 20% while strengthening supply chain resilience and regional production flexibility.</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261204PD221/production-plant-capacity-manufacturing-supply-chain.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">KED</span></td>
-  <td class="col-title"><span class="article-title">AI payoffs, green transition shape France-Korea Tech Summit 2026</span></td>
-  <td class="col-summary">Artificial intelligence and industrial sustainability dominated talks among South Korean and French business and policy leaders in Seoul last week, wi</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/artificial-intelligence/newsView/ked202610190009" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Nvidia's H200 China bids named two 'fake' OEMs</span></td>
+  <td class="col-summary">Nvidia's applications to sell H200 chips to Alibaba, Tencent, Baidu and BYD listed two little-known Chinese firms as the server makers that would handle the chips, firms a senior US lawmaker described as "effectively fake companies."</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry. Semiconductor Read 2 TechAsia TSMC commits another $100b to US chip operations TSMC's Phoenix campus is planned to include 12 fabrication and packaging facilities. Semiconductor Read 3 DigiTimes DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan AI computing is driving up power per rack, and existing data centre buildings are hard to retrofit. To deal with both problems, Google, Meta, Nvidia and AMD have for the first time jointly released a specification through the Open Compute Project (OCP): version 0.7 of the Open Data Center Specification (ODCS), publishe AI Read 4 DigiTimes Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost For much of 2026, an unusual measure of employee productivity took hold across the technology industry: how many AI tokens an employee could consume. AI Read 5 DigiTimes TiMotion opens Vietnam plant, targets 2Q27 mass production TiMotion Technology has opened a new production base in Ho Chi Minh City, Vietnam, and plans to begin Phase 1 mass production in the second quarter of 2027. The expansion is expected to increase the group's total capacity by more than 20% while strengthening supply chain resilience and regional production flexibility. Logistics Read 6 KED AI payoffs, green transition shape France-Korea Tech Summit 2026 Artificial intelligence and industrial sustainability dominated talks among South Korean and French business and policy leaders in Seoul last week, wi AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 05, 2026</title><link href="https://asiatechfeed.com/2026/12/05/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 05, 2026" /><published>2026-12-05T08:00:52+00:00</published><updated>2026-12-05T08:00:52+00:00</updated><id>https://asiatechfeed.com/2026/12/05/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/05/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Tech Forum 2027: Laser shortages for AI optics could last until 2029 Laser shortages are expected to be the main constraint on optical transceiver shipments in 2027, with supply unlikely to ease significantly before 2029 as chipmakers step up efforts to secure key components for AI data centers. AISemiconductor Read 2 DigiTimes Tech Forum 2027: AI server CPU volumes set to double The number of CPUs built into high-end AI servers is expected to more than double in 2027, outpacing growth in GPUs and custom AI accelerators as server shipments surge and system designs change. AI Read 3 DigiTimes Nvidia's H200 China bids named two 'fake' OEMs Nvidia's applications to sell H200 chips to Alibaba, Tencent, Baidu and BYD listed two little-known Chinese firms as the server makers that would handle the chips, firms a senior US lawmaker described as "effectively fake companies." Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 05, 2026</title><link href="https://asiatechfeed.com/2026/12/05/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 05, 2026" /><published>2026-12-05T08:00:52+00:00</published><updated>2026-12-05T08:00:52+00:00</updated><id>https://asiatechfeed.com/2026/12/05/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/05/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
