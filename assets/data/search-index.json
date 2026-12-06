@@ -1,50 +1,69 @@
 [
   {
     "date": "2026-12-06",
-    "title": "South Korea's record chip exports mask growing risks in China",
-    "summary": "South Korea's semiconductor exports and shipments to China both hit record highs in November, but growing competition from Chinese memory chipmakers and signs of weakening commodity memory prices could slow growth at Samsung Electronics and SK Hynix in 2027.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261204VL238/exports-shipments-nand-chipmakers-market.html"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "DeepSeek, MiniMax prove Huawei's Ascend works; China now has to build enough of them",
-    "summary": "China's AI labs have shown that Huawei's Ascend chips can run frontier models in production. What they have not settled is whether the domestic supply chain can build enough of them and make money doing it.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI",
-      "Semiconductor",
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261204VL212/huawei-ascend-chips-deepseek-revenue.html"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Quantum computers could break RSA by 2035; the bigger threat is a \"trust apocalypse\"",
-    "summary": "Quantum computing will drive constructive innovation in four areas: manufacturing, materials, quantum finance, and big data. It will also bring disruptive innovation, and the hardest hit will be digital financial encryption, according to Ching-ray Chang, director of the Quantum Information Center, Chung Yuan Christian ",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261204PD218/quantum-data-manufacturing-materials-finance.html"
-  },
-  {
-    "date": "2026-12-06",
-    "title": "Meet Christopher Lee, the architect behind some of Singapore’s most familiar public spaces",
-    "summary": "From living in an HDB block as a student to designing Oasis Terraces, Sentosa Sensoryscape and the State Courts Towers, the Malaysian-born architect draws inspiration from the everyday fabric of Singapore.",
+    "title": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions",
+    "summary": "Investment, Trade and Industry Minister Johari Abdul Ghani and Finance Minister II Ameer Hamzah have been instructed to ascertain the impact of United States chip export restrictions on Malaysia’s semiconductor industry.",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/luxury/people/christopher-lee-architect-singapore-6580201"
+    "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "TSMC commits another $100b to US chip operations",
+    "summary": "TSMC's Phoenix campus is planned to include 12 fabrication and packaging facilities.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/tsmc-doubles-tool-spending-forecast-ai"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
+    "summary": "AI computing is driving up power per rack, and existing data centre buildings are hard to retrofit. To deal with both problems, Google, Meta, Nvidia and AMD have for the first time jointly released a specification through the Open Compute Project (OCP): version 0.7 of the Open Data Center Specification (ODCS), publishe",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Tech Forum 2027: AI industry's inconvenient truth — one company's revenue is another's cost",
+    "summary": "For much of 2026, an unusual measure of employee productivity took hold across the technology industry: how many AI tokens an employee could consume.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "TiMotion opens Vietnam plant, targets 2Q27 mass production",
+    "summary": "TiMotion Technology has opened a new production base in Ho Chi Minh City, Vietnam, and plans to begin Phase 1 mass production in the second quarter of 2027. The expansion is expected to increase the group's total capacity by more than 20% while strengthening supply chain resilience and regional production flexibility.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261204PD221/production-plant-capacity-manufacturing-supply-chain.html"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "AI payoffs, green transition shape France-Korea Tech Summit 2026",
+    "summary": "Artificial intelligence and industrial sustainability dominated talks among South Korean and French business and policy leaders in Seoul last week, wi",
+    "source": "KED Global",
+    "short": "KED",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202610190009"
   },
   {
     "date": "2026-12-05",
