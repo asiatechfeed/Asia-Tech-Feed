@@ -1,38 +1,25 @@
 {
   "date": "2026-12-06",
-  "count": 6,
+  "count": 3,
   "sources": [
-    "CNA",
-    "DigiTimes",
-    "KED",
-    "TechAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-06-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Malaysia PM Anwar chooses ministers to assess impact of US chip restrictions",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-pm-anwar-chooses-ministers-assess-impact-us-chip-restrictions-6607561"
-    },
-    {
-      "title": "TSMC commits another $100b to US chip operations",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/tsmc-doubles-tool-spending-forecast-ai"
-    },
-    {
-      "title": "DIGITIMES Insight: OCP's new AI data center spec opens an 800VDC and liquid-cooling window for Taiwan",
+      "title": "Tech Forum 2027: Laser shortages for AI optics could last until 2029",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203PD228/data-center-taiwan-digitimes-data-2027.html"
+      "url": "https://www.digitimes.com/news/a20261202VL235/laser-optics-cpo-production-shipments-2027.html"
     },
     {
-      "title": "Tech Forum 2027: AI industry's inconvenient truth \u2014 one company's revenue is another's cost",
+      "title": "Tech Forum 2027: AI server CPU volumes set to double",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261203VL219/2026-cost-revenue-2027-demand.html"
+      "url": "https://www.digitimes.com/news/a20261202VL237/2027-cpu-high-end-digitimes-forecast.html"
     },
     {
-      "title": "TiMotion opens Vietnam plant, targets 2Q27 mass production",
+      "title": "Nvidia's H200 China bids named two 'fake' OEMs",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD221/production-plant-capacity-manufacturing-supply-chain.html"
+      "url": "https://www.digitimes.com/news/a20261206VL200/nvidia-chips-quanta-oem-alibaba.html"
     }
   ],
   "source_stats": [
@@ -51,7 +38,7 @@
       "fetched": 20,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -177,7 +164,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -195,7 +182,7 @@
       "fetched": 36,
       "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
