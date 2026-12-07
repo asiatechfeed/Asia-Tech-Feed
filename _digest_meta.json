@@ -1,37 +1,40 @@
 {
   "date": "2026-12-07",
-  "count": 6,
+  "count": 13,
   "sources": [
+    "CNA",
     "DigiTimes",
     "EETAsia",
-    "NikkeiAsia"
+    "KED",
+    "NikkeiAsia",
+    "TechAsia"
   ],
   "post_file": "2026-12-07-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/"
-    },
-    {
-      "title": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
+      "title": "DIGITIMES Insight: Brainwave monitoring devices enter wearables, opening path for Taiwan's hardware and AI medical device makers",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html"
+      "url": "https://www.digitimes.com/news/a20261207PD214/wearable-medical-hardware-hospital-taiwan-digitimes.html"
     },
     {
-      "title": "Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread",
+      "title": "Taiwan reviews chip export controls after Nvidia scandal",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616"
+    },
+    {
+      "title": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD209/equipment-sanan-optoelectronics-subsidies-government-production.html"
+      "url": "https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html"
     },
     {
-      "title": "SK Hynix faces hurdles in bringing HBF to market",
+      "title": "MicroLED shipments keep falling as supply chain pivots to AR, optical links",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html"
+      "url": "https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html"
     },
     {
-      "title": "Nikon's new chipmaking tools to feature patterning tech from US company",
-      "source": "NikkeiAsia",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company"
+      "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-zhuhai-airshow-stealth-fighters-drone-6608691"
     }
   ],
   "source_stats": [
@@ -48,9 +51,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 0,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -147,16 +150,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 30,
+      "fetched": 59,
+      "relevant": 50,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -176,7 +179,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -192,9 +195,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 10,
+      "relevant": 14,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
