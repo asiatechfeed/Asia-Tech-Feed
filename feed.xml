@@ -1,4 +1,65 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-06T08:01:15+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 06, 2026</title><link href="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 06, 2026" /><published>2026-12-06T08:00:47+00:00</published><updated>2026-12-06T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/06/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-07T00:02:27+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 07, 2026</title><link href="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 07, 2026" /><published>2026-12-07T00:01:33+00:00</published><updated>2026-12-07T00:01:33+00:00</updated><id>https://asiatechfeed.com/2026/12/07/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI</span></td>
+  <td class="col-summary">Avnet supports Physical AI development by connecting components, engineering expertise and supply-chain capabilities to accelerate real-world deployment. The post Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says</span></td>
+  <td class="col-summary">A senior US lawmaker told Nvidia CEO Jensen Huang that the company's push to sell H200 chips to China has given allies grounds to resist aligning their export controls with Washington's, as Congress seeks to bring companies such as ASML and TSMC in line.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread</span></td>
+  <td class="col-summary">China's LED leader Sanan Optoelectronics has faced a series of investigations this year and is now undergoing a painful power reshuffle. Industry sources recently said idle equipment believed to belong to Sanan, including upstream metal organic chemical vapor deposition (MOCVD) systems and various precision instruments</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261204PD209/equipment-sanan-optoelectronics-subsidies-government-production.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">SK Hynix faces hurdles in bringing HBF to market</span></td>
+  <td class="col-summary">SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computing chips remain key hurdles to commercialization.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261204PD208/sk-hynix-nand-development-flash-data.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Nikon's new chipmaking tools to feature patterning tech from US company</span></td>
+  <td class="col-summary">Nikon's new chipmaking tools to feature patterning tech from US company</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/nikon-s-new-chipmaking-tools-to-feature-patterning-tech-from-us-company" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Asia's AI dependent markets move to defend stock prices</span></td>
+  <td class="col-summary">Asia's AI dependent markets move to defend stock prices</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 EETAsia Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI Avnet supports Physical AI development by connecting components, engineering expertise and supply-chain capabilities to accelerate real-world deployment. The post Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI appeared first on EE Times Asia . AI Read 2 DigiTimes Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says A senior US lawmaker told Nvidia CEO Jensen Huang that the company's push to sell H200 chips to China has given allies grounds to resist aligning their export controls with Washington's, as Congress seeks to bring companies such as ASML and TSMC in line. Semiconductor Read 3 DigiTimes Sanan Optoelectronics faces power reshuffle as equipment sale rumors spread China's LED leader Sanan Optoelectronics has faced a series of investigations this year and is now undergoing a painful power reshuffle. Industry sources recently said idle equipment believed to belong to Sanan, including upstream metal organic chemical vapor deposition (MOCVD) systems and various precision instruments Electronics Read 4 DigiTimes SK Hynix faces hurdles in bringing HBF to market SK Hynix is stepping up development of high-bandwidth flash (HBF) to meet demand for high-capacity, high-bandwidth memory for artificial intelligence (AI) inference. However, NAND access latency, write endurance, stacked packaging and integration with computing chips remain key hurdles to commercialization. AISemiconductor Read 5 NikkeiAsia Nikon's new chipmaking tools to feature patterning tech from US company Nikon's new chipmaking tools to feature patterning tech from US company Semiconductor Read 6 NikkeiAsia Asia's AI dependent markets move to defend stock prices Asia's AI dependent markets move to defend stock prices AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 06, 2026</title><link href="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 06, 2026" /><published>2026-12-06T08:00:47+00:00</published><updated>2026-12-06T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/06/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/06/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -596,65 +657,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261126PD233/data-lg-adoption-manufacturing-materials.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia China’s UBTech launches Walker S3 industrial humanoid robot Walker S3 features a redesigned hip joint and a modular engineering architecture. Automation Read 2 DigiTimes Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind California's Silicon Valley and the San Francisco Bay Area command a distinct structural advantage, having incubated or anchored the headquarters of the world's premier technology enterprises. This dominance is sustained by an ecosystem rich in risk-tolerant venture capital, elite artificial intelligence (AI) and semic SemiconductorAI Read 3 DigiTimes Samsung hesitates to take on Nvidia in robot chips South Korea asked Samsung Electronics in October to develop a domestic alternative to Nvidia's Jetson Thor robotics computing platform, but the chipmaker expressed reservations over market demand, South Korean broadcaster MTN reported, citing a government official. ElectronicsSemiconductorAutomation Read 4 DigiTimes LG AI Research targets data and model bottlenecks in smart manufacturing LG AI Research is automating data preparation, building expert foundation models, and setting up an autonomous laboratory to ease the burden on companies that want to deploy AI and keep using it, particularly in manufacturing. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - November 28, 2026</title><link href="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - November 28, 2026" /><published>2026-11-28T08:00:51+00:00</published><updated>2026-11-28T08:00:51+00:00</updated><id>https://asiatechfeed.com/2026/11/28/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/11/28/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Analog IC shortages persist despite AI uncertainty as supply becomes key concern for 2027</span></td>
-  <td class="col-summary">Market concerns over circular financing in AI remain unresolved following the turmoil surrounding Nvidia CEO Jensen Huang's resignation on November 12 and subsequent return. Supply chain players across AI chips, memory, and power-related sectors could all be affected, fueling uncertainty over the broader AI outlook.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261126PD208/analog-ic-capacity-financing-2027.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">US chip rules, anti-distillation efforts force delays on China's flagship AI models</span></td>
-  <td class="col-summary">A coordinated push by Washington and leading American artificial intelligence labs is beginning to bottleneck China's rapid AI progress. By tightening access to offshore computing clusters and erecting technical barriers against unauthorized model training, US policymakers and tech giants have forced major Chinese deve</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261127VL208/flagship-moonshot-training-data-claude.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung chip fabs could deploy over 10,000 robots by 2030</span></td>
-  <td class="col-summary">The number of robots operating in Samsung Electronics' semiconductor facilities could rise from about 100 in 2026 to more than 10,000 by 2030 as the South Korean chipmaker seeks to automate tasks that still require human labor.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261127VL209/samsung-2030-equipment-2026-manufacturing.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Jensen Huang’s back, but the chips are still down for SEA</span></td>
-  <td class="col-summary">The Nvidia chief’s return calmed markets, but US chip licenses and tighter financing leave Southeast Asia's neoclouds and AI founders exposed.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/jensen-huangs-chips-sea" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Nvidia chip sellers block neocloud sales tied to China</span></td>
-  <td class="col-summary">Sellers sent that message after a new US rule was announced on November 16.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-scrutiny-curbs-put-3b-china-ai-projects-risk" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">SAP prepares to cut at least 10,000 jobs in AI overhaul</span></td>
-  <td class="col-summary">SAP’s German works council negotiated an employment guarantee through 2028.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/how-europe-wins-the-ai-race-in-sap-ceos-view" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Analog IC shortages persist despite AI uncertainty as supply becomes key concern for 2027 Market concerns over circular financing in AI remain unresolved following the turmoil surrounding Nvidia CEO Jensen Huang's resignation on November 12 and subsequent return. Supply chain players across AI chips, memory, and power-related sectors could all be affected, fueling uncertainty over the broader AI outlook. AISemiconductorLogistics Read 2 DigiTimes US chip rules, anti-distillation efforts force delays on China's flagship AI models A coordinated push by Washington and leading American artificial intelligence labs is beginning to bottleneck China's rapid AI progress. By tightening access to offshore computing clusters and erecting technical barriers against unauthorized model training, US policymakers and tech giants have forced major Chinese deve AISemiconductor Read 3 DigiTimes Samsung chip fabs could deploy over 10,000 robots by 2030 The number of robots operating in Samsung Electronics' semiconductor facilities could rise from about 100 in 2026 to more than 10,000 by 2030 as the South Korean chipmaker seeks to automate tasks that still require human labor. SemiconductorElectronicsAutomation Read 4 TechAsia Jensen Huang’s back, but the chips are still down for SEA The Nvidia chief’s return calmed markets, but US chip licenses and tighter financing leave Southeast Asia's neoclouds and AI founders exposed. AISemiconductor Read 5 TechAsia Nvidia chip sellers block neocloud sales tied to China Sellers sent that message after a new US rule was announced on November 16. Semiconductor Read 6 TechAsia SAP prepares to cut at least 10,000 jobs in AI overhaul SAP’s German works council negotiated an employment guarantee through 2028. AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia China’s UBTech launches Walker S3 industrial humanoid robot Walker S3 features a redesigned hip joint and a modular engineering architecture. Automation Read 2 DigiTimes Silicon Valley's capital-tech mix holds an edge, leaving Taiwan startups behind California's Silicon Valley and the San Francisco Bay Area command a distinct structural advantage, having incubated or anchored the headquarters of the world's premier technology enterprises. This dominance is sustained by an ecosystem rich in risk-tolerant venture capital, elite artificial intelligence (AI) and semic SemiconductorAI Read 3 DigiTimes Samsung hesitates to take on Nvidia in robot chips South Korea asked Samsung Electronics in October to develop a domestic alternative to Nvidia's Jetson Thor robotics computing platform, but the chipmaker expressed reservations over market demand, South Korean broadcaster MTN reported, citing a government official. ElectronicsSemiconductorAutomation Read 4 DigiTimes LG AI Research targets data and model bottlenecks in smart manufacturing LG AI Research is automating data preparation, building expert foundation models, and setting up an autonomous laboratory to ease the burden on companies that want to deploy AI and keep using it, particularly in manufacturing. AI Read]]></summary></entry></feed>
