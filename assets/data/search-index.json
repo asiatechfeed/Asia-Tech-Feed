@@ -1,152 +1,70 @@
 [
   {
     "date": "2026-12-07",
-    "title": "DIGITIMES Insight: Brainwave monitoring devices enter wearables, opening path for Taiwan's hardware and AI medical device makers",
-    "summary": "Electroencephalography (EEG) is moving out of the hospital examination room. Head-worn, patch-based and in-ear EEG devices have received marketing authorization from the US Food and Drug Administration (FDA) in recent years, and the products are becoming smaller, gel-free and suitable for extended wear, with design req",
+    "title": "Samsung to pay 15% more for DDR5 substrates",
+    "summary": "Samsung Electronics has agreed to pay major suppliers about 15% more for DDR5 package substrates used in PCs and servers in the second half of 2026, South Korea's ETNews reported, citing industry sources. SK Hynix is still negotiating the size of its own price increase as both memory makers seek to secure supplies.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI",
-      "Pharmaceutical"
+      "Electronics"
     ],
-    "url": "https://www.digitimes.com/news/a20261207PD214/wearable-medical-hardware-hospital-taiwan-digitimes.html"
+    "url": "https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html"
   },
   {
     "date": "2026-12-07",
-    "title": "Taiwan reviews chip export controls after Nvidia scandal",
-    "summary": "Taiwan is where Nvidia's industry-leading AI semiconductors are manufactured and assembled into servers destined for global data centres.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "Semiconductor",
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
-    "summary": "Japan's semiconductor revival strategy is expanding beyond its existing strengths in equipment and materials, with the government and industry extending investments from foundries to advanced packaging, chiplets, 3D ICs, high-end IC substrates, and optical interconnects. The efforts aim to leverage Japan's materials, e",
+    "title": "Stepfun, Infinigence said to delay IPOs amid investigation into Shanghai party secretary",
+    "summary": "China's StepFun and Infinigence have reportedly delayed their Hong Kong IPOs following the launch of investigations into Shanghai Party Secretary Jining Chen. The corruption probe could expose companies affiliated with Chen to greater scrutiny, leading to caution among players in one of China's main AI hubs.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "Semiconductor",
       "AI"
     ],
-    "url": "https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html"
+    "url": "https://www.digitimes.com/news/a20261207VL221/shanghai-investigation-investment-launch-probe.html"
   },
   {
     "date": "2026-12-07",
-    "title": "MicroLED shipments keep falling as supply chain pivots to AR, optical links",
-    "summary": "MicroLED market development remains constrained by costs and mass-production difficulties. With adoption in large-size TVs, smartwatches, and automotive displays delayed, the supply chain is expanding into augmented reality (AR) glasses and areas such as co-packaged optics (CPO). Cost reduction and end-customer adoptio",
+    "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
+    "summary": "Samsung Electronics is in advanced talks to buy Modexus Solutions, a US maker of data center cooling equipment, for about US$15 billion in cash, Bloomberg reported, citing people familiar with the matter.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "Logistics"
+      "Electronics"
     ],
-    "url": "https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html"
+    "url": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html"
   },
   {
     "date": "2026-12-07",
-    "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
-    "summary": "Stealth fighters, drones and AI weapons take centre stage as China opens its biggest air show in Zhuhai amid sharper US rivalry.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "US NSA weighs security clearances for AI cryptography research",
+    "summary": "Google paused its AI cryptography research in November, while Anthropic did so in October.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/east-asia/china-zhuhai-airshow-stealth-fighters-drone-6608691"
+    "url": "https://www.techinasia.com/us-agency-launches-military-ai-tools-powered-by-google"
   },
   {
     "date": "2026-12-07",
-    "title": "TrendForce Cuts 2027 AI Server Growth Forecast to 30% on Export Controls",
-    "summary": "US chip export restrictions, data center delays and shifting cloud spending could slow AI infrastructure investment, TrendForce says. The post TrendForce Cuts 2027 AI Server Growth Forecast to 30% on Export Controls appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/trendforce-cuts-2027-ai-server-growth-forecast-to-30-on-export-controls/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "S Korean AI chip startup Panmnesia names new product chief",
-    "summary": "Kim received a commendation from South Korea's Science and ICT minister in 2022 for AI chip work.",
+    "title": "Huawei could be SEA’s bargaining chip",
+    "summary": "Everyone is watching Washington, but a Huawei breakthrough could determine whether advanced AI chips flow freely into Southeast Asia again.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/intel-korea-teams-chip-startup-panmnesia-ai-memory"
+    "url": "https://www.techinasia.com/huawei-seas-bargaining-chip"
   },
   {
     "date": "2026-12-07",
-    "title": "Ex-BCG consultants automate internal staff feedback",
-    "summary": "Sona8 uses AI voice agents to interview thousands of employees in their native languages, replacing traditional surveys with actual dialogue.",
+    "title": "SentinelOne’s AI security ARR surges after startup buy",
+    "summary": "Prompt Security, an Israeli startup founded in 2023, tracks how employees use AI apps.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/exbcg-consultants-automate-internal-staff-feedback"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "US robotics startup Contoro expands into South Korea, Asia",
-    "summary": "Founded in 2022, Contoro develops truck-unloading robots that pair AI with remote human support.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI",
-      "Automation"
-    ],
-    "url": "https://www.techinasia.com/coupang-invests-84m-in-ai-startups-robotics"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-    "summary": "From low-power control to development efficiency, addressing the real-world demands of embedded systems The post Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Malaysia stays open to US and Chinese AI despite tech rivalry",
-    "summary": "Malaysia stays open to US and Chinese AI despite tech rivalry",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/business/technology/malaysia-stays-open-to-us-and-chinese-ai-despite-tech-rivalry"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "Poland draws Shein and other Asian logistics investors seeking EU access",
-    "summary": "Poland draws Shein and other Asian logistics investors seeking EU access",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Logistics"
-    ],
-    "url": "https://asia.nikkei.com/business/transportation/poland-draws-shein-and-other-asian-logistics-investors-seeking-eu-access"
-  },
-  {
-    "date": "2026-12-07",
-    "title": "US stocks in dot-com-style bubble; AI faces reality check",
-    "summary": "US stocks are showing signs of a speculative bubble comparable to the dot-com boom of 1999 and 2000, although that does not necessarily mean the marke",
-    "source": "KED Global",
-    "short": "KED",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.kedglobal.com/cio-roundtable/newsView/ked202611120004"
+    "url": "https://www.techinasia.com/lenovo-expands-ai-security-offering-singapore-apac"
   },
   {
     "date": "2026-12-06",
