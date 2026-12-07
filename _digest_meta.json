@@ -1,40 +1,36 @@
 {
   "date": "2026-12-07",
-  "count": 13,
+  "count": 6,
   "sources": [
-    "CNA",
     "DigiTimes",
-    "EETAsia",
-    "KED",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-07-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "DIGITIMES Insight: Brainwave monitoring devices enter wearables, opening path for Taiwan's hardware and AI medical device makers",
+      "title": "Samsung to pay 15% more for DDR5 substrates",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207PD214/wearable-medical-hardware-hospital-taiwan-digitimes.html"
+      "url": "https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html"
     },
     {
-      "title": "Taiwan reviews chip export controls after Nvidia scandal",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/taiwan-reviews-chip-export-controls-nvidia-scandal-6609616"
-    },
-    {
-      "title": "Japan expands semiconductor push beyond 2nm to advanced packaging and optical interconnects",
+      "title": "Stepfun, Infinigence said to delay IPOs amid investigation into Shanghai party secretary",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261204PD225/japan-2nm-packaging-equipment-materials-technology.html"
+      "url": "https://www.digitimes.com/news/a20261207VL221/shanghai-investigation-investment-launch-probe.html"
     },
     {
-      "title": "MicroLED shipments keep falling as supply chain pivots to AR, optical links",
+      "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207PD210/ar-shipments-market-development-large-size.html"
+      "url": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html"
     },
     {
-      "title": "China showcases stealth fighters, drones at biggest air show as US officers look on",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/china-zhuhai-airshow-stealth-fighters-drone-6608691"
+      "title": "US NSA weighs security clearances for AI cryptography research",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/us-agency-launches-military-ai-tools-powered-by-google"
+    },
+    {
+      "title": "Huawei could be SEA\u2019s bargaining chip",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/huawei-seas-bargaining-chip"
     }
   ],
   "source_stats": [
@@ -53,7 +49,7 @@
       "fetched": 20,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -152,7 +148,7 @@
       "fetched": 10,
       "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -170,7 +166,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -179,7 +175,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
