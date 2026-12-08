@@ -1,36 +1,39 @@
 {
-  "date": "2026-12-07",
-  "count": 6,
+  "date": "2026-12-08",
+  "count": 14,
   "sources": [
+    "CNA",
     "DigiTimes",
+    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-07-asia-tech-news-digest.md",
+  "post_file": "2026-12-08-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Samsung to pay 15% more for DDR5 substrates",
+      "title": "Advanced Packaging, AI Chip Development Driving Merck\u2019s Materials Innovation",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/"
+    },
+    {
+      "title": "Exclusive: NTU metalens breakthrough shatters resolution limits, targeting endoscopy, industrial inspection",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207VL219/samsung-ddr5-price-substrate-demand.html"
+      "url": "https://www.digitimes.com/news/a20261207PD233/ntu-industrial-inspection-optics-gan.html"
     },
     {
-      "title": "Stepfun, Infinigence said to delay IPOs amid investigation into Shanghai party secretary",
+      "title": "East Tender Optoelectronics raises Yilan plant utilization to 70%, adds advanced coating equipment in 1Q27",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207VL221/shanghai-investigation-investment-launch-probe.html"
+      "url": "https://www.digitimes.com/news/a20261207PD227/demand-coating-equipment-plant-data.html"
     },
     {
-      "title": "Samsung reportedly nears US$15 billion deal for cooling equipment maker Modexus",
+      "title": "Memory shortages weigh on networking shipments as LinkCom samples LEO products",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207VL217/samsung-equipment-cooling-data-center-production.html"
+      "url": "https://www.digitimes.com/news/a20261207PD224/leo-shipments-equipment-electronic-components-transmission.html"
     },
     {
-      "title": "US NSA weighs security clearances for AI cryptography research",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/us-agency-launches-military-ai-tools-powered-by-google"
-    },
-    {
-      "title": "Huawei could be SEA\u2019s bargaining chip",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/huawei-seas-bargaining-chip"
+      "title": "Commentary: In an AI age, the class that switches AI off will still be valuable",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/commentary/chatgpt-ai-impact-learning-university-education-6614061"
     }
   ],
   "source_stats": [
@@ -47,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -128,7 +131,7 @@
       "source": "EW",
       "name": "Electronics Weekly",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -146,16 +149,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 3,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 59,
-      "relevant": 50,
+      "fetched": 35,
+      "relevant": 24,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,7 +169,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -191,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 14,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -209,7 +212,7 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
