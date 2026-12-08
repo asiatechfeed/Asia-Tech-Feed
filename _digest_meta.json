@@ -5,35 +5,36 @@
     "CNA",
     "DigiTimes",
     "EETAsia",
+    "KED",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-08-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Advanced Packaging, AI Chip Development Driving Merck\u2019s Materials Innovation",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/"
-    },
-    {
-      "title": "Exclusive: NTU metalens breakthrough shatters resolution limits, targeting endoscopy, industrial inspection",
+      "title": "Astera Labs to expand Taiwan operations with new Hsinchu site",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207PD233/ntu-industrial-inspection-optics-gan.html"
+      "url": "https://www.digitimes.com/news/a20261208PD219/astera-labs-design-taipei-taiwan.html"
     },
     {
-      "title": "East Tender Optoelectronics raises Yilan plant utilization to 70%, adds advanced coating equipment in 1Q27",
+      "title": "JD Vance clears Jensen, but the Justice Department hasn't",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207PD227/demand-coating-equipment-plant-data.html"
+      "url": "https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html"
     },
     {
-      "title": "Memory shortages weigh on networking shipments as LinkCom samples LEO products",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261207PD224/leo-shipments-equipment-electronic-components-transmission.html"
-    },
-    {
-      "title": "Commentary: In an AI age, the class that switches AI off will still be valuable",
+      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/commentary/chatgpt-ai-impact-learning-university-education-6614061"
+      "url": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
+    },
+    {
+      "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html"
+    },
+    {
+      "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441"
     }
   ],
   "source_stats": [
@@ -50,9 +51,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -149,7 +150,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 5,
+      "relevant": 7,
       "sponsored_skipped": 0,
       "published": 2,
       "error": null
@@ -157,8 +158,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 24,
+      "fetched": 58,
+      "relevant": 41,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +168,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 9,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -178,7 +179,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -194,7 +195,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 13,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
