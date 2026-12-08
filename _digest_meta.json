@@ -1,40 +1,38 @@
 {
   "date": "2026-12-08",
-  "count": 14,
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "KED",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-08-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Astera Labs to expand Taiwan operations with new Hsinchu site",
+      "title": "Chinese smugglers turn to Europe for Nvidia chips",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208PD219/astera-labs-design-taipei-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html"
     },
     {
-      "title": "JD Vance clears Jensen, but the Justice Department hasn't",
+      "title": "Broadcom-Toppan venture to expand Singapore plant for AI chip substrates",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html"
+      "url": "https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html"
     },
     {
-      "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
+      "title": "Kakao delays split into AI, investment units to March 2027",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/kakao-nears-record-chatgpt-push"
     },
     {
-      "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
+      "title": "Samsung, SK Hynix step up chipmaking tool orders",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html"
+      "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html"
     },
     {
-      "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441"
+      "title": "Emergent unveils AI marketing tools for small businesses",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/accelbacked-indian-ai-app-builder-rocket-shut"
     }
   ],
   "source_stats": [
@@ -51,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -152,14 +150,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 58,
-      "relevant": 41,
+      "fetched": 63,
+      "relevant": 46,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -170,7 +168,7 @@
       "fetched": 50,
       "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
@@ -179,7 +177,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -195,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null

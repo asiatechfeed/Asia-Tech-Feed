@@ -1,159 +1,94 @@
 [
   {
     "date": "2026-12-08",
-    "title": "Astera Labs to expand Taiwan operations with new Hsinchu site",
-    "summary": "Astera Labs plans to open a second site in Taiwan, expand its local engineering teams from three to five, and substantially increase its laboratory capacity, with the goal of moving all chip-to-system validation work to Taiwan.",
+    "title": "Chinese smugglers turn to Europe for Nvidia chips",
+    "summary": "Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261208PD219/astera-labs-design-taipei-taiwan.html"
+    "url": "https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html"
   },
   {
     "date": "2026-12-08",
-    "title": "JD Vance clears Jensen, but the Justice Department hasn't",
-    "summary": "US Vice President JD Vance on December 7 defended his role in returning Jensen Huang to the helm of Nvidia, insisting the chief executive \"is not under an investigation, and he hasn't been\", while urging Congress to tighten export controls. The administration is now personally vouching for the head of the world's most ",
+    "title": "Broadcom-Toppan venture to expand Singapore plant for AI chip substrates",
+    "summary": "Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom. The line is scheduled to start operating in fiscal 2028 and will make large, multilayer substrates for AI processors and high-end network switches.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
+      "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html"
+    "url": "https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html"
   },
   {
     "date": "2026-12-08",
-    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-    "summary": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "title": "Kakao delays split into AI, investment units to March 2027",
+    "summary": "Kakao will add 263.6 billion won in cash so Kakao AI can buy the assets it needs after launch.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/kakao-nears-record-chatgpt-push"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Samsung, SK Hynix step up chipmaking tool orders",
+    "summary": "Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for artificial intelligence (AI) memory continues to outpace supply.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Emergent unveils AI marketing tools for small businesses",
+    "summary": "Emergent also announced AI Video Fest, a global contest featuring Richard Rawlings with a US$25,000 prize pool.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/accelbacked-indian-ai-app-builder-rocket-shut"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "China says supports global framework to ensure AI safety",
+    "summary": "China says supports global framework to ensure AI safety",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
+    "url": "https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766"
   },
   {
     "date": "2026-12-08",
-    "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
-    "summary": "Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercialization as it prepares to provide customer samples in early 2027. The company is completing the required procedures and worki",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
-    "summary": "Nvidia top lawyer Tim Teter's remarks could deepen concerns in Washington about whether the company does enough to police shipments of its coveted chips to ensure they stay out of China.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "AI route planning for enterprise delivery",
-    "summary": "Adiona Tech applies machine learning to delivery data to help logistics operators cut down on empty trucks, wasted fuel, and carbon emissions.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "Logistics"
-    ],
-    "url": "https://www.techinasia.com/ai-route-planning-enterprise-delivery"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "SK hynix explores in-memory computing for next-gen HBM",
-    "summary": "SK Hynix debuted a GDDR6-AiM accelerator card prototype for generative AI in 2023.",
+    "title": "Apple weighs app store for AI agents as Siri expands",
+    "summary": "Siri upgrade delays reportedly led to a US$250 million class-action settlement in May 2026.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks"
+    "url": "https://www.techinasia.com/apple-tighten-mac-data-access-meta-muse-backlash"
   },
   {
     "date": "2026-12-08",
-    "title": "STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio",
-    "summary": "ST's compact fourth-generation ToF sensor combines extended ranging, lower power consumption and simplified integration. The post STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio appeared first on EE Times Asia .",
+    "title": "How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing",
+    "summary": "Exploring AI-driven market demand, advanced InP processing and the transition towards scalable, commercial photonics manufacturing. The post How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing appeared first on EE Times Asia .",
     "source": "EE Times Asia",
     "short": "EETAsia",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.eetasia.com/stmicroelectronics-adds-8-meter-ranging-sensor-to-flightsense-portfolio/"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "DoorDash, Instinct team up to enable AI-led ordering",
-    "summary": "Uber said AI agents handled just 504 orders and rides, versus 320 million weekly transactions.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/founder-mistake-brian-chesky-thinks-kills-great-companies"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
-    "summary": "Ambiq's CEO discusses SPOT platform, edge AI, foundry partnerships, and the company's next growth markets. The post Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Korean won strengthens against dollar, yen on rising chip exports",
-    "summary": "Korean won strengthens against dollar, yen on rising chip exports",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Japan's robots don't need to dance",
-    "summary": "Japan's robots don't need to dance",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Automation"
-    ],
-    "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/japan-s-robots-don-t-need-to-dance"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
-    "summary": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-to-adopt-us-chip-patterning-tech-for-advanced-semiconductors"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "AI trade isn’t just about tech stocks but also power, TCW says",
-    "summary": "The artificial intelligence boom has sent investors racing into chipmakers, cloud providers and megacap technology stocks, but a more durable opportun",
-    "source": "KED Global",
-    "short": "KED",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.kedglobal.com/asset-management/newsView/ked202606010002"
+    "url": "https://www.eetasia.com/how-ai-is-accelerating-silicon-photonics-and-next-generation-optical-manufacturing/"
   },
   {
     "date": "2026-12-07",
