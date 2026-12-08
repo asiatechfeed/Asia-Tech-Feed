@@ -1,160 +1,159 @@
 [
   {
     "date": "2026-12-08",
-    "title": "Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation",
-    "summary": "AI chip demand, advanced packaging and faster materials development are reshaping Merck's semiconductor technology strategy. The post Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor",
-      "AI"
-    ],
-    "url": "https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Exclusive: NTU metalens breakthrough shatters resolution limits, targeting endoscopy, industrial inspection",
-    "summary": "A research team at National Taiwan University (NTU) has combined gallium nitride (GaN) semiconductor processing, metalens technology, and computational optics to develop a next-generation miniature optical imaging system. The breakthrough shrinks bulky, curved conventional lenses into flat optical elements roughly 1 mi",
+    "title": "Astera Labs to expand Taiwan operations with new Hsinchu site",
+    "summary": "Astera Labs plans to open a second site in Taiwan, expand its local engineering teams from three to five, and substantially increase its laboratory capacity, with the goal of moving all chip-to-system validation work to Taiwan.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261207PD233/ntu-industrial-inspection-optics-gan.html"
+    "url": "https://www.digitimes.com/news/a20261208PD219/astera-labs-design-taipei-taiwan.html"
   },
   {
     "date": "2026-12-08",
-    "title": "East Tender Optoelectronics raises Yilan plant utilization to 70%, adds advanced coating equipment in 1Q27",
-    "summary": "Strong demand from AI data centers and data center interconnect (DCI) construction helped East Tender Optoelectronics (EOC) surpass its full-year 2025 consolidated revenue within the first three quarters of 2026. Earnings per share reached NT$0.61 (US$0.02), a nearly six-year high, as the company turned profitable.",
+    "title": "JD Vance clears Jensen, but the Justice Department hasn't",
+    "summary": "US Vice President JD Vance on December 7 defended his role in returning Jensen Huang to the helm of Nvidia, insisting the chief executive \"is not under an investigation, and he hasn't been\", while urging Congress to tighten export controls. The administration is now personally vouching for the head of the world's most ",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "Electronics",
-      "AI"
+      "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261207PD227/demand-coating-equipment-plant-data.html"
+    "url": "https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html"
   },
   {
     "date": "2026-12-08",
-    "title": "Memory shortages weigh on networking shipments as LinkCom samples LEO products",
-    "summary": "LinkCom said shortages of memory and other key electronic components among networking customers continue to delay some order shipments in the short term. However, the company has recently secured progress in expanding its magnetic component business and remains optimistic over medium- to long-term demand for high-end m",
+    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "summary": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling",
+    "summary": "Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercialization as it prepares to provide customer samples in early 2027. The company is completing the required procedures and worki",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI"
+      "Electronics"
     ],
-    "url": "https://www.digitimes.com/news/a20261207PD224/leo-shipments-equipment-electronic-components-transmission.html"
+    "url": "https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html"
   },
   {
     "date": "2026-12-08",
-    "title": "Commentary: In an AI age, the class that switches AI off will still be valuable",
-    "summary": "At Harvard, students are competing for places in a “brutal” device-free humanities course. This reveals a paradox about learning in the AI age, say NIE’s Looi Chee Kit and Wong Lung Hsiang.",
+    "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
+    "summary": "Nvidia top lawyer Tim Teter's remarks could deepen concerns in Washington about whether the company does enough to police shipments of its coveted chips to ensure they stay out of China.",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
-      "AI"
+      "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/commentary/chatgpt-ai-impact-learning-university-education-6614061"
+    "url": "https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441"
   },
   {
     "date": "2026-12-08",
-    "title": "Commentary: Does the AI panic mean it’s time to stash cash under the mattress?",
-    "summary": "UK government advice to open a second bank account sees the prepper mentality move to our personal finances, says Claer Barrett for the Financial Times.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "AI route planning for enterprise delivery",
+    "summary": "Adiona Tech applies machine learning to delivery data to help logistics operators cut down on empty trucks, wasted fuel, and carbon emissions.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://www.techinasia.com/ai-route-planning-enterprise-delivery"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "SK hynix explores in-memory computing for next-gen HBM",
+    "summary": "SK Hynix debuted a GDDR6-AiM accelerator card prototype for generative AI in 2023.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/commentary/ai-cyberattack-banks-consumer-protection-6610986"
+    "url": "https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks"
   },
   {
     "date": "2026-12-08",
-    "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
-    "summary": "\"Today we're getting certainly a double whammy,\" said one analyst, pointing to the selloff in Tesla as well as Nvidia, which has provided financing to many companies in the AI space.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/wall-street-us-stocks-nvidia-ai-tesla-6618636"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Pico Technology Opens Early Access to PicoBridge",
-    "summary": "PicoBridge lets engineers create custom applications for PicoScope oscilloscopes by describing the task to their own AI tool with no coding required. The post Pico Technology Opens Early Access to PicoBridge appeared first on EE Times Asia .",
+    "title": "STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio",
+    "summary": "ST's compact fourth-generation ToF sensor combines extended ranging, lower power consumption and simplified integration. The post STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio appeared first on EE Times Asia .",
     "source": "EE Times Asia",
     "short": "EETAsia",
     "tags": [
-      "AI"
+      "Electronics"
     ],
-    "url": "https://www.eetasia.com/pico-technology-opens-early-access-to-picobridge/"
+    "url": "https://www.eetasia.com/stmicroelectronics-adds-8-meter-ranging-sensor-to-flightsense-portfolio/"
   },
   {
     "date": "2026-12-08",
-    "title": "SG software firm AI Account launches AI Bookkeeping in 2 markets",
-    "summary": "Businesses can also connect ChatGPT, Claude, or Gemini through AI Account's API.",
+    "title": "DoorDash, Instinct team up to enable AI-led ordering",
+    "summary": "Uber said AI agents handled just 504 orders and rides, versus 320 million weekly transactions.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/ledgerowls-seed-funding-fuels-deeper-push-australia"
+    "url": "https://www.techinasia.com/founder-mistake-brian-chesky-thinks-kills-great-companies"
   },
   {
     "date": "2026-12-08",
-    "title": "Indian health VC HealthKois secure $80m first close",
-    "summary": "It plans to invest across healthtech, medtech, life sciences, healthcare delivery, and climate health, with AI and deeptech as cross-cutting themes.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
+    "title": "Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency",
+    "summary": "Ambiq's CEO discusses SPOT platform, edge AI, foundry partnerships, and the company's next growth markets. The post Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
       "AI",
-      "Pharmaceutical"
+      "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/bcg-india-pharma-pe-vc-funding-rose-21x-5-years"
+    "url": "https://www.eetasia.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/"
   },
   {
     "date": "2026-12-08",
-    "title": "Vietnamese startup AI Hay raises new funding, surpasses $26m",
-    "summary": "The expansion comes as Vietnam regulates AI systems under a new law that also addresses privacy and human rights.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/a16z-leads-16m-series-a-for-ex-spotify-execs-startup-oboe"
-  },
-  {
-    "date": "2026-12-08",
-    "title": "Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger",
-    "summary": "Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger",
+    "title": "Korean won strengthens against dollar, yen on rising chip exports",
+    "summary": "Korean won strengthens against dollar, yen on rising chip exports",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/technology/musk-s-tesla-spacex-end-merger-talks-as-china-terafab-questions-linger"
+    "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports"
   },
   {
     "date": "2026-12-08",
-    "title": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan",
-    "summary": "Chat app Line debuts AI agent as Meta's Muse arrives in Japan",
+    "title": "Japan's robots don't need to dance",
+    "summary": "Japan's robots don't need to dance",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "AI"
+      "Automation"
     ],
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/chat-app-line-debuts-ai-agent-as-meta-s-muse-arrives-in-japan"
+    "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/japan-s-robots-don-t-need-to-dance"
   },
   {
     "date": "2026-12-08",
-    "title": "NEC, US startup QuEra team on quantum tech for drug, materials discovery",
-    "summary": "NEC, US startup QuEra team on quantum tech for drug, materials discovery",
+    "title": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
+    "summary": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "Pharmaceutical"
+      "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/technology/nec-us-startup-quera-team-on-quantum-tech-for-drug-materials-discovery"
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-to-adopt-us-chip-patterning-tech-for-advanced-semiconductors"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "AI trade isn’t just about tech stocks but also power, TCW says",
+    "summary": "The artificial intelligence boom has sent investors racing into chipmakers, cloud providers and megacap technology stocks, but a more durable opportun",
+    "source": "KED Global",
+    "short": "KED",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.kedglobal.com/asset-management/newsView/ked202606010002"
   },
   {
     "date": "2026-12-07",
