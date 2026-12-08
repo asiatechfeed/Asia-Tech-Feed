@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-08T08:02:26+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 08, 2026</title><link href="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 08, 2026" /><published>2026-12-08T08:00:57+00:00</published><updated>2026-12-08T08:00:57+00:00</updated><id>https://asiatechfeed.com/2026/12/08/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-08T10:42:20+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 08, 2026</title><link href="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 08, 2026" /><published>2026-12-08T10:41:34+00:00</published><updated>2026-12-08T10:41:34+00:00</updated><id>https://asiatechfeed.com/2026/12/08/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -13,117 +13,69 @@
 <tr>
   <td class="col-num">1</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Astera Labs to expand Taiwan operations with new Hsinchu site</span></td>
-  <td class="col-summary">Astera Labs plans to open a second site in Taiwan, expand its local engineering teams from three to five, and substantially increase its laboratory capacity, with the goal of moving all chip-to-system validation work to Taiwan.</td>
+  <td class="col-title"><span class="article-title">Chinese smugglers turn to Europe for Nvidia chips</span></td>
+  <td class="col-summary">Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find.</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208PD219/astera-labs-design-taipei-taiwan.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">JD Vance clears Jensen, but the Justice Department hasn't</span></td>
-  <td class="col-summary">US Vice President JD Vance on December 7 defended his role in returning Jensen Huang to the helm of Nvidia, insisting the chief executive "is not under an investigation, and he hasn't been", while urging Congress to tighten export controls. The administration is now personally vouching for the head of the world's most </td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL214/nvidia-security-jensen-huang.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Broadcom-Toppan venture to expand Singapore plant for AI chip substrates</span></td>
+  <td class="col-summary">Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom. The line is scheduled to start operating in fiscal 2028 and will make large, multilayer substrates for AI processors and high-end network switches.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">New York Times sues Musk's SpaceXSI for copyright infringement over AI training</span></td>
-  <td class="col-summary">New York Times sues Musk's SpaceXSI for copyright infringement over AI training</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Kakao delays split into AI, investment units to March 2027</span></td>
+  <td class="col-summary">Kakao will add 263.6 billion won in cash so Kakao AI can buy the assets it needs after launch.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-6630101" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/kakao-nears-record-chatgpt-push" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling</span></td>
-  <td class="col-summary">Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercialization as it prepares to provide customer samples in early 2027. The company is completing the required procedures and worki</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208PD206/samsung-cxl-2027-dram-2026.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Samsung, SK Hynix step up chipmaking tool orders</span></td>
+  <td class="col-summary">Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for artificial intelligence (AI) memory continues to outpace supply.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Nvidia lawyer says Megaspeed raised no 'red flags' during customer review</span></td>
-  <td class="col-summary">Nvidia top lawyer Tim Teter's remarks could deepen concerns in Washington about whether the company does enough to police shipments of its coveted chips to ensure they stay out of China.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/nvidia-lawyer-megaspeed-no-red-flags-customer-review-6625441" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Emergent unveils AI marketing tools for small businesses</span></td>
+  <td class="col-summary">Emergent also announced AI Video Fest, a global contest featuring Richard Rawlings with a US$25,000 prize pool.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/accelbacked-indian-ai-app-builder-rocket-shut" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">AI route planning for enterprise delivery</span></td>
-  <td class="col-summary">Adiona Tech applies machine learning to delivery data to help logistics operators cut down on empty trucks, wasted fuel, and carbon emissions.</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/ai-route-planning-enterprise-delivery" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">China says supports global framework to ensure AI safety</span></td>
+  <td class="col-summary">China says supports global framework to ensure AI safety</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">SK hynix explores in-memory computing for next-gen HBM</span></td>
-  <td class="col-summary">SK Hynix debuted a GDDR6-AiM accelerator card prototype for generative AI in 2023.</td>
+  <td class="col-title"><span class="article-title">Apple weighs app store for AI agents as Siri expands</span></td>
+  <td class="col-summary">Siri upgrade delays reportedly led to a US$250 million class-action settlement in May 2026.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/apple-tighten-mac-data-access-meta-muse-backlash" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
   <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio</span></td>
-  <td class="col-summary">ST's compact fourth-generation ToF sensor combines extended ranging, lower power consumption and simplified integration. The post STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/stmicroelectronics-adds-8-meter-ranging-sensor-to-flightsense-portfolio/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">DoorDash, Instinct team up to enable AI-led ordering</span></td>
-  <td class="col-summary">Uber said AI agents handled just 504 orders and rides, versus 320 million weekly transactions.</td>
+  <td class="col-title"><span class="article-title">How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing</span></td>
+  <td class="col-summary">Exploring AI-driven market demand, advanced InP processing and the transition towards scalable, commercial photonics manufacturing. The post How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing appeared first on EE Times Asia .</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/founder-mistake-brian-chesky-thinks-kills-great-companies" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency</span></td>
-  <td class="col-summary">Ambiq's CEO discusses SPOT platform, edge AI, foundry partnerships, and the company's next growth markets. The post Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Korean won strengthens against dollar, yen on rising chip exports</span></td>
-  <td class="col-summary">Korean won strengthens against dollar, yen on rising chip exports</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan's robots don't need to dance</span></td>
-  <td class="col-summary">Japan's robots don't need to dance</td>
-  <td class="col-tags"><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/japan-s-robots-don-t-need-to-dance" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">13</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Nikon to adopt US chip-patterning tech for advanced semiconductors</span></td>
-  <td class="col-summary">Nikon to adopt US chip-patterning tech for advanced semiconductors</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/nikon-to-adopt-us-chip-patterning-tech-for-advanced-semiconductors" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">14</td>
-  <td class="col-source"><span class="source-badge">KED</span></td>
-  <td class="col-title"><span class="article-title">AI trade isn’t just about tech stocks but also power, TCW says</span></td>
-  <td class="col-summary">The artificial intelligence boom has sent investors racing into chipmakers, cloud providers and megacap technology stocks, but a more durable opportun</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/asset-management/newsView/ked202606010002" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/how-ai-is-accelerating-silicon-photonics-and-next-generation-optical-manufacturing/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Astera Labs to expand Taiwan operations with new Hsinchu site Astera Labs plans to open a second site in Taiwan, expand its local engineering teams from three to five, and substantially increase its laboratory capacity, with the goal of moving all chip-to-system validation work to Taiwan. Semiconductor Read 2 DigiTimes JD Vance clears Jensen, but the Justice Department hasn't US Vice President JD Vance on December 7 defended his role in returning Jensen Huang to the helm of Nvidia, insisting the chief executive "is not under an investigation, and he hasn't been", while urging Congress to tighten export controls. The administration is now personally vouching for the head of the world's most Semiconductor Read 3 CNA New York Times sues Musk's SpaceXSI for copyright infringement over AI training New York Times sues Musk's SpaceXSI for copyright infringement over AI training AI Read 4 DigiTimes Samsung clears regulatory milestone for MD310 CXL memory ahead of 2027 sampling Samsung Electronics completed South Korea's radio-wave conformity registration for its MD310 Compute Express Link (CXL) memory module on November 26, 2026, moving the product closer to commercialization as it prepares to provide customer samples in early 2027. The company is completing the required procedures and worki Electronics Read 5 CNA Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Nvidia top lawyer Tim Teter's remarks could deepen concerns in Washington about whether the company does enough to police shipments of its coveted chips to ensure they stay out of China. Semiconductor Read 6 TechAsia AI route planning for enterprise delivery Adiona Tech applies machine learning to delivery data to help logistics operators cut down on empty trucks, wasted fuel, and carbon emissions. Logistics Read 7 TechAsia SK hynix explores in-memory computing for next-gen HBM SK Hynix debuted a GDDR6-AiM accelerator card prototype for generative AI in 2023. AI Read 8 EETAsia STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio ST's compact fourth-generation ToF sensor combines extended ranging, lower power consumption and simplified integration. The post STMicroelectronics Adds 8-meter Ranging Sensor to FlightSense Portfolio appeared first on EE Times Asia . Electronics Read 9 TechAsia DoorDash, Instinct team up to enable AI-led ordering Uber said AI agents handled just 504 orders and rides, versus 320 million weekly transactions. AI Read 10 EETAsia Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency Ambiq's CEO discusses SPOT platform, edge AI, foundry partnerships, and the company's next growth markets. The post Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency appeared first on EE Times Asia . AISemiconductor Read 11 NikkeiAsia Korean won strengthens against dollar, yen on rising chip exports Korean won strengthens against dollar, yen on rising chip exports Semiconductor Read 12 NikkeiAsia Japan's robots don't need to dance Japan's robots don't need to dance Automation Read 13 NikkeiAsia Nikon to adopt US chip-patterning tech for advanced semiconductors Nikon to adopt US chip-patterning tech for advanced semiconductors Semiconductor Read 14 KED AI trade isn’t just about tech stocks but also power, TCW says The artificial intelligence boom has sent investors racing into chipmakers, cloud providers and megacap technology stocks, but a more durable opportun AISemiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 07, 2026</title><link href="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 07, 2026" /><published>2026-12-07T08:01:00+00:00</published><updated>2026-12-07T08:01:00+00:00</updated><id>https://asiatechfeed.com/2026/12/07/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Chinese smugglers turn to Europe for Nvidia chips Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find. Semiconductor Read 2 DigiTimes Broadcom-Toppan venture to expand Singapore plant for AI chip substrates Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom. The line is scheduled to start operating in fiscal 2028 and will make large, multilayer substrates for AI processors and high-end network switches. AISemiconductor Read 3 TechAsia Kakao delays split into AI, investment units to March 2027 Kakao will add 263.6 billion won in cash so Kakao AI can buy the assets it needs after launch. AI Read 4 DigiTimes Samsung, SK Hynix step up chipmaking tool orders Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for artificial intelligence (AI) memory continues to outpace supply. ElectronicsAISemiconductor Read 5 TechAsia Emergent unveils AI marketing tools for small businesses Emergent also announced AI Video Fest, a global contest featuring Richard Rawlings with a US$25,000 prize pool. AI Read 6 CNA China says supports global framework to ensure AI safety China says supports global framework to ensure AI safety AI Read 7 TechAsia Apple weighs app store for AI agents as Siri expands Siri upgrade delays reportedly led to a US$250 million class-action settlement in May 2026. AI Read 8 EETAsia How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing Exploring AI-driven market demand, advanced InP processing and the transition towards scalable, commercial photonics manufacturing. The post How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing appeared first on EE Times Asia . AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 07, 2026</title><link href="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 07, 2026" /><published>2026-12-07T08:01:00+00:00</published><updated>2026-12-07T08:01:00+00:00</updated><id>https://asiatechfeed.com/2026/12/07/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/07/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
