@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 09, 2026"
-date: 2026-12-09 08:01:00 +0800
-articles_count: 9
-sources_count: 4
-sources: ["CNA", "DigiTimes", "NikkeiAsia", "TechAsia"]
+date: 2026-12-09 16:01:00 +0800
+articles_count: 14
+sources_count: 5
+sources: ["CNA", "DigiTimes", "EETAsia", "NikkeiAsia", "TechAsia"]
 csv_file: /assets/data/news-2026-12-09.tsv
-featured_title: "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition"
-featured_url: "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-in-its-biggest-acquisition-6642016"
+featured_title: "UK launches cybersecurity plan as AI risks grow"
+featured_url: "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531"
 featured_source: "CNA"
-featured_summary: "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition"
-featured_image: "https://dam.mediacorp.sg/image/upload/s--yBxJfSJv--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-08T234559Z_1_LYNXMPEMB71Z3_RTROPTP_3_CHINA-TRADE-EXPO.JPG?itok=NdD1GT8L"
+featured_summary: "A spate of ransomware attacks on businesses and public services in recent years has seen the British Library and Royal Mail targeted, with many others believed to have gone unreported."
+featured_image: "https://dam.mediacorp.sg/image/upload/s--x9jgtTLN--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-08T191559Z_1_LYNXMPEMB71PU_RTROPTP_3_FRANCE-TECH-ORBITAL-DATA-CENTER.JPG?itok=0n2S-lx4"
 ---
 
 <table class="news-table">
@@ -28,74 +28,114 @@ featured_image: "https://dam.mediacorp.sg/image/upload/s--yBxJfSJv--/c_fill,g_au
 <tr>
   <td class="col-num">1</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition</span></td>
-  <td class="col-summary">Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-in-its-biggest-acquisition-6642016" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">UK launches cybersecurity plan as AI risks grow</span></td>
+  <td class="col-summary">A spate of ransomware attacks on businesses and public services in recent years has seen the British Library and Royal Mail targeted, with many others believed to have gone unreported.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed</span></td>
-  <td class="col-summary">Shuwei "Sam" Shao has been accused of coordinating the shipment of Nvidia GPUs to China and using his companies as a front to conceal that server orders he placed were on behalf of Megaspeed and customers in China.</td>
+  <td class="col-title"><span class="article-title">RWS casino employee among 3 charged in money laundering probe; more than S$11 million seized</span></td>
+  <td class="col-summary">The police said that cryptocurrency was converted into S$1.27 million in cash, which was then exchanged for casino chips.</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/resorts-world-sentosa-casino-money-laundering-cryptocurrency-6645141" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Taiwan's AI cooling makers hit record revenue and bet on ASICs to keep 2027 running hot</span></td>
-  <td class="col-summary">Taiwan's AI thermal suppliers Asia Vital Components (AVC), Jentech Precision Industrial, Auras Technology, and Fositek all reported record revenue for November 2026, and all are positive about 2027. Beyond Nvidia's transition to a new platform, they point to strong shipments of ASIC servers and of Advanced Micro Device</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Only half of euro zone workers find AI useful, ECB poll shows</span></td>
+  <td class="col-summary">Only half of euro zone workers find AI useful, ECB poll shows</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2027-fositek.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Canva launches Cora AI assistant for its Visual Suite</span></td>
-  <td class="col-summary">Canva said creators will be paid when users choose their templates as starting points.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/canva-app-marketplace-adds-livewire-ingame-ads" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Nvidia smuggling suspect 'Sam Shao' appears to be Lettall chairman, whose group makes missile parts</span></td>
+  <td class="col-summary">Federal prosecutors in Manhattan have charged a Chinese businessman with helping Singapore cloud company Megaspeed obtain servers equipped with Nvidia chips and ship them to China, widening a case that began in March with charges against a Super Micro Computer co-founder.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL222/nvidia-chairman-2025-chips.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027</span></td>
-  <td class="col-summary">The US has announced new chip export controls to prevent Chinese companies from accessing advanced computing power through data centers in Southeast Asia, reigniting concerns over AI server transshipment risks. New rules for US importers take effect on January 5, while tariff exclusions for China expire on January 9, m</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Booming demand, geopolitical chokepoints: How the global AI server supply chain is reshaping Asia</span></td>
+  <td class="col-summary">Soaring capital expenditure from the world's largest cloud service providers (CSPs) is triggering a wave of factory investments across Asia. Even as suppliers pour billions into new manufacturing hubs, escalating US-China tech restrictions and shifting trade policies are forcing the AI server supply chain to constantly</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL212/asia-supply-chain-demand-manufacturing-pcb.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">WinWay Technology' November revenue rises 87.89% YoY</span></td>
-  <td class="col-summary">WinWay Technology said continued orders for its final test (FT), system-level test (SLT), and chip probing (CP) product lines, driven by AI, high-performance computing (HPC), and networking applications, lifted November revenue year-over-year and month-over-month despite recent fluctuations caused by customer ordering </td>
+  <td class="col-title"><span class="article-title">Japan widens overseas tech-transfer reporting rule to battery and chip-tool know-how</span></td>
+  <td class="col-summary">Japanese manufacturers that shift production of battery materials, chipmaking-equipment components or precision machine-tool parts to countries outside a group of 27 exempted nations will have to notify the government before signing contracts, starting January 30, 2027. The change widens a technology-leakage prevention</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208PD237/revenue-2026-testing-chips-packaging.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL217/production-technology-materials-government-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Cohere launches Transcribe 2 speech AI with on-device model</span></td>
-  <td class="col-summary">Cohere first launched its transcription model in March, with support for 14 languages.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-backed-ai-startup-cohere-plans-eu-expansion-deal" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Waveforge Develops AI Software to Accelerate RF and Analog Chip Design</span></td>
+  <td class="col-summary">University of Glasgow spin-out applies predictive AI to automate design exploration, potentially reducing development time by up to 100 times. The post Waveforge Develops AI Software to Accelerate RF and Analog Chip Design appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/waveforge-develops-ai-software-to-accelerate-rf-and-analog-chip-design/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Nvidia shareholder sues board over Jensen Huang’s reinstatement</span></td>
-  <td class="col-summary">Singapore, where Megaspeed is based, has drawn attention as an AI-chip transshipment risk.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-reinstates-ceo-huang-sees-national-security-risk" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Osome’s revenue rises 14% in FY 26, but losses mount</span></td>
+  <td class="col-summary">Despite the widening losses, its CEO says gross margins are expected to increase from 25% to over 50% this year as it uses more AI for operations.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/osomes-revenue-rises-14-fy-26-losses-mount" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">SEMI: Global Chip Equipment Sales Forecast to Hit Record $279B in 2028</span></td>
+  <td class="col-summary">Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing by 35.1% year-on-year from the prior record of $134.7 billion, according to SEMI’s Year-End Total Semiconductor Equipment Forecast – OEM Perspective</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Israeli VC firm Team8 closes fintech unit to focus on AI</span></td>
+  <td class="col-summary">The fintech division's first company, Spott, was later acquired by Payoneer.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/york-aipowered-cybersecurity-startup-nets-35m" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">The internet’s locks need changing</span></td>
+  <td class="col-summary">Making sense of the encryption scare. Plus, Google’s quiet AI comeback and why Nadella’s latest take matters.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/the-internets-locks-need-changing" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">12</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Samsung, Panasonic expand AI server supply chains in Southeast Asia</span></td>
-  <td class="col-summary">Samsung, Panasonic expand AI server supply chains in Southeast Asia</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Japan's Rapidus taps Nvidia to speed up chipmaking</span></td>
+  <td class="col-summary">Japan's Rapidus taps Nvidia to speed up chipmaking</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">13</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Malaysia's US-backed AI cloud raises tech sovereignty concerns</span></td>
+  <td class="col-summary">Malaysia's US-backed AI cloud raises tech sovereignty concerns</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">14</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Samsung makes its biggest AI bet with data center cooling deal</span></td>
+  <td class="col-summary">Samsung makes its biggest AI bet with data center cooling deal</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
