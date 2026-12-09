@@ -1,159 +1,127 @@
 [
   {
     "date": "2026-12-09",
-    "title": "UK launches cybersecurity plan as AI risks grow",
-    "summary": "A spate of ransomware attacks on businesses and public services in recent years has seen the British Library and Royal Mail targeted, with many others believed to have gone unreported.",
+    "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+    "summary": "UN human rights chief urges AI regulation amid growing risk concerns",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/world/uk-cybersecurity-plan-ai-risks-6647531"
+    "url": "https://www.channelnewsasia.com/business/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-6650846"
   },
   {
     "date": "2026-12-09",
-    "title": "RWS casino employee among 3 charged in money laundering probe; more than S$11 million seized",
-    "summary": "The police said that cryptocurrency was converted into S$1.27 million in cash, which was then exchanged for casino chips.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "SK Hynix shelves sale of stake in China packaging plant",
+    "summary": "SK Hynix has shelved the possible sale of a stake in its NAND flash packaging and testing plant in Chongqing, China, after four months of speculation over the facility's ownership. The South Korean memory chipmaker said it has no plans to sell a stake in the subsidiary but is still reviewing ways to make its packaging ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/singapore/resorts-world-sentosa-casino-money-laundering-cryptocurrency-6645141"
+    "url": "https://www.digitimes.com/news/a20261209VL233/sk-hynix-packaging-plant-nand-testing.html"
   },
   {
     "date": "2026-12-09",
-    "title": "Only half of euro zone workers find AI useful, ECB poll shows",
-    "summary": "Only half of euro zone workers find AI useful, ECB poll shows",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "Optical trio hit by triple pressure in November, eyes AI optical communications in 2027",
+    "summary": "November revenue at Genius Electronic Optical, Largan Precision, and Kinko Optical all declined from the same month in 2025, but each company faced different pressures. Largan and Genius saw seasonal pullbacks after the peak period for new smartphone orders, with Largan also affected by shrinking VR demand and delayed ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451"
+    "url": "https://www.digitimes.com/news/a20261209PD218/revenue-2027-2025-communications-gseo.html"
   },
   {
     "date": "2026-12-09",
-    "title": "Nvidia smuggling suspect 'Sam Shao' appears to be Lettall chairman, whose group makes missile parts",
-    "summary": "Federal prosecutors in Manhattan have charged a Chinese businessman with helping Singapore cloud company Megaspeed obtain servers equipped with Nvidia chips and ship them to China, widening a case that began in March with charges against a Super Micro Computer co-founder.",
+    "title": "Alibaba folds DingTalk, Qwen Office into new enterprise AI unit",
+    "summary": "Alibaba has set up an Enterprise AI business unit that brings DingTalk, Qwen Office, Qoder and Lingyang under one leader, Yusen Chen, as the company tries to turn its separate workplace software products into a single AI offering for corporate customers.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "Semiconductor"
+      "AI"
     ],
-    "url": "https://www.digitimes.com/news/a20261209VL222/nvidia-chairman-2025-chips.html"
+    "url": "https://www.digitimes.com/news/a20261209VL232/alibaba-qwen-business-software-tencent.html"
   },
   {
     "date": "2026-12-09",
-    "title": "Booming demand, geopolitical chokepoints: How the global AI server supply chain is reshaping Asia",
-    "summary": "Soaring capital expenditure from the world's largest cloud service providers (CSPs) is triggering a wave of factory investments across Asia. Even as suppliers pour billions into new manufacturing hubs, escalating US-China tech restrictions and shifting trade policies are forcing the AI server supply chain to constantly",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
+    "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+    "summary": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .",
+    "source": "Semiconductor Engineering",
+    "short": "SemiEng",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance",
+    "summary": "How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .",
+    "source": "Semiconductor Engineering",
+    "short": "SemiEng",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Anthropic restricts Claude use to protect cryptography standards",
+    "summary": "The restrictions apply to Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and cover all users.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/anthropic-launches-ai-tools-review-approve-github-code"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Microsoft president urges mandatory safety tests for advanced AI",
+    "summary": "Smith likened his proposed AI safety oversight to the FDA's oversight of drugs.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI",
-      "Logistics"
+      "Pharmaceutical"
     ],
-    "url": "https://www.digitimes.com/news/a20261209VL212/asia-supply-chain-demand-manufacturing-pcb.html"
+    "url": "https://www.techinasia.com/microsoft-tightens-oversight-ai-cloud-partner-projects"
   },
   {
     "date": "2026-12-09",
-    "title": "Japan widens overseas tech-transfer reporting rule to battery and chip-tool know-how",
-    "summary": "Japanese manufacturers that shift production of battery materials, chipmaking-equipment components or precision machine-tool parts to countries outside a group of 27 exempted nations will have to notify the government before signing contracts, starting January 30, 2027. The change widens a technology-leakage prevention",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261209VL217/production-technology-materials-government-2026.html"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Waveforge Develops AI Software to Accelerate RF and Analog Chip Design",
-    "summary": "University of Glasgow spin-out applies predictive AI to automate design exploration, potentially reducing development time by up to 100 times. The post Waveforge Develops AI Software to Accelerate RF and Analog Chip Design appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/waveforge-develops-ai-software-to-accelerate-rf-and-analog-chip-design/"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Osome’s revenue rises 14% in FY 26, but losses mount",
-    "summary": "Despite the widening losses, its CEO says gross margins are expected to increase from 25% to over 50% this year as it uses more AI for operations.",
+    "title": "Google rolls out Gemini AI image tools with Nano Banana 3",
+    "summary": "Google said Gemini’s editor can change selected objects without altering the rest of an image.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/osomes-revenue-rises-14-fy-26-losses-mount"
+    "url": "https://www.techinasia.com/google-rolls-faster-gemini-4-hydrogen-coding-agents"
   },
   {
     "date": "2026-12-09",
-    "title": "SEMI: Global Chip Equipment Sales Forecast to Hit Record $279B in 2028",
-    "summary": "Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing by 35.1% year-on-year from the prior record of $134.7 billion, according to SEMI’s Year-End Total Semiconductor Equipment Forecast – OEM Perspective",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Israeli VC firm Team8 closes fintech unit to focus on AI",
-    "summary": "The fintech division's first company, Spott, was later acquired by Payoneer.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
+    "title": "Indian schools, training companies rush to meet demand for AI skills",
+    "summary": "Indian schools, training companies rush to meet demand for AI skills",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/york-aipowered-cybersecurity-startup-nets-35m"
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/indian-schools-training-companies-rush-to-meet-demand-for-ai-skills"
   },
   {
     "date": "2026-12-09",
-    "title": "The internet’s locks need changing",
-    "summary": "Making sense of the encryption scare. Plus, Google’s quiet AI comeback and why Nadella’s latest take matters.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/the-internets-locks-need-changing"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Japan's Rapidus taps Nvidia to speed up chipmaking",
-    "summary": "Japan's Rapidus taps Nvidia to speed up chipmaking",
+    "title": "South Korea calls Trump's chip policy 'contradictory'",
+    "summary": "South Korea calls Trump's chip policy 'contradictory'",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Malaysia's US-backed AI cloud raises tech sovereignty concerns",
-    "summary": "Malaysia's US-backed AI cloud raises tech sovereignty concerns",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/malaysia-s-us-backed-ai-cloud-raises-tech-sovereignty-concerns2"
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Samsung makes its biggest AI bet with data center cooling deal",
-    "summary": "Samsung makes its biggest AI bet with data center cooling deal",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/business/business-deals/samsung-makes-its-biggest-ai-bet-with-data-center-cooling-deal"
+    "url": "https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory"
   },
   {
     "date": "2026-12-08",
