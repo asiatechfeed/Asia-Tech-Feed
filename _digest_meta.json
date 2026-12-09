@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-08",
-  "count": 8,
+  "date": "2026-12-09",
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-08-asia-tech-news-digest.md",
+  "post_file": "2026-12-09-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Chinese smugglers turn to Europe for Nvidia chips",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html"
+      "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/samsung-electronics-buy-modexus-solutions-145-billion-in-its-biggest-acquisition-6642016"
     },
     {
-      "title": "Broadcom-Toppan venture to expand Singapore plant for AI chip substrates",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html"
+      "title": "Chinese national faces charges in US over illegal Nvidia chip shipments to China involving Megaspeed",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/us-megaspeed-china-nvidia-indiction-6642001"
     },
     {
-      "title": "Kakao delays split into AI, investment units to March 2027",
+      "title": "Taiwan's AI cooling makers hit record revenue and bet on ASICs to keep 2027 running hot",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261208PD230/revenue-taiwan-cooling-2027-fositek.html"
+    },
+    {
+      "title": "Canva launches Cora AI assistant for its Visual Suite",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/kakao-nears-record-chatgpt-push"
+      "url": "https://www.techinasia.com/canva-app-marketplace-adds-livewire-ingame-ads"
     },
     {
-      "title": "Samsung, SK Hynix step up chipmaking tool orders",
+      "title": "US tightens AI chip export controls, pressuring Southeast Asia air freight in 2027",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html"
-    },
-    {
-      "title": "Emergent unveils AI marketing tools for small businesses",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/accelbacked-indian-ai-app-builder-rocket-shut"
+      "url": "https://www.digitimes.com/news/a20261208PD229/2027-asia-ai-chip-data-supply-chain.html"
     }
   ],
   "source_stats": [
@@ -49,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -129,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -150,14 +150,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 63,
-      "relevant": 46,
+      "fetched": 35,
+      "relevant": 27,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,7 +168,7 @@
       "fetched": 50,
       "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
