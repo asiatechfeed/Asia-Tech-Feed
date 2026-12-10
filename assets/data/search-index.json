@@ -1,116 +1,149 @@
 [
   {
     "date": "2026-12-10",
-    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-    "summary": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "Scale Asia Ventures raises $45m from Asian conglomerates",
-    "summary": "The VC firm is betting that Asian corporate connections can give US AI startups an edge as pressure to commercialize mounts.",
+    "title": "52% of Singapore AI assistant users also use agents: report",
+    "summary": "Among surveyed AI agent users in Singapore, 67% said they had faced at least one problem, compared with 57% across all markets.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/scale-asia-ventures-raises-45m-asian-conglomerates"
+    "url": "https://www.techinasia.com/india-tops-workplace-ai-adoption-bcg-report"
   },
   {
     "date": "2026-12-10",
-    "title": "Commentary: ‘Harvest now, decrypt later’? Much of stolen data is already readable",
-    "summary": "For all the concern about AI threats to data encryption, we should be just as concerned about past breaches of seemingly less sensitive information, says cybersecurity expert Steven Ng.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/commentary/data-breach-ai-encryption-harvest-now-decrypt-later-6653316"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
-    "summary": "US chip curbs could set back China's efforts to develop cutting-edge AI models, but analysts say Beijing’s ability to make AI applications cheaper and more efficient to run could help it remain commercially competitive.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "MiniMax preps for a world without Nvidia chips",
+    "summary": "M4, the Shanghai-based firm’s latest flagship AI model, is optimized to run on Chinese chips alone.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876"
+    "url": "https://www.techinasia.com/minimax-preps-world-nvidia-chips"
   },
   {
     "date": "2026-12-10",
-    "title": "South Korea says chipmakers should decide on US investments",
-    "summary": "South Korea's trade minister said chipmakers should decide for themselves whether to build factories in the US, as Washington presses Samsung Electronics and SK Hynix to expand American semiconductor production while questioning South Korea's plans to increase manufacturing capacity at home.",
+    "title": "Tripod's November revenue hits record, 2026 target met early",
+    "summary": "PCB maker Tripod Technology said November 2026 revenue reached a record monthly high on demand for memory modules, servers, and other markets, while cumulative revenue for the first 11 months of 2026 surpassed NT$100 billion (approx. US$3.03 billion), allowing it to reach its annual revenue target early.",
     "source": "DigiTimes",
     "short": "DigiTimes",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209PD229/tripod-pcb-revenue-2026.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
+    "summary": "NEDO and the Research Association for Advanced 3D Semiconductor Integration (RaaS) have developed foundational technologies for direct-bonded 3D stacking aimed at advanced semiconductors, including equipment, materials, dicing technologies, and evaluation devices for 12-inch wafers. The participants will pursue mass pr",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach",
+    "summary": "TSMC's November revenue came in just below October's record but still 63.5% higher than a year earlier. The result leaves the company within comfortable reach of its fourth-quarter guidance, even after new US export rules forced it to turn away some advanced orders from Chinese chip designers.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-taiwan-chips.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+    "summary": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/worried-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-deals-6679706"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Why voice AI is ready for high-stakes finance calls",
+    "summary": "Rigid workflows and cross-checking can help voice AI handle complex, multilingual calls in Southeast Asia.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/voice-ai-ready-highstakes-finance-calls"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices",
+    "summary": "The platform combines chip embedding, silver sintering and precision grinding to reduce inverter size and improve manufacturing control. The post USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
       "Semiconductor",
       "Electronics"
     ],
-    "url": "https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html"
+    "url": "https://www.eetasia.com/usi-develops-pre-mold-power-platform-for-pcb-embedded-sic-and-gan-devices/"
   },
   {
     "date": "2026-12-10",
-    "title": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
-    "summary": "AMD announced that it has acquired Robotec.ai, a Poland-based robotics simulation firm, as the chipmaker seeks to rival Nvidia's hold on the robotics software and hardware stack. The deal shows how competition is expanding beyond silicon toward system-level capabilities.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
+    "title": "Taiyo Holdings Forms 500-nm RDL Patterns on 12-in Wafers Using New Packaging Material",
+    "summary": "Taiyo Holdings and imec demonstrate 500-nm critical-dimension redistribution layers using a photosensitive insulating material developed for dual damascene processing. The post Taiyo Holdings Forms 500-nm RDL Patterns on 12-in Wafers Using New Packaging Material appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
-      "Semiconductor",
-      "Automation"
+      "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html"
+    "url": "https://www.eetasia.com/taiyo-holdings-forms-500-nm-rdl-patterns-on-12-in-wafers-using-new-packaging-material/"
   },
   {
     "date": "2026-12-10",
-    "title": "Taiwan urged to avoid K-shaped industrial development",
-    "summary": "Taiwan's Ministry of Economic Affairs (MOEA) held the second 2026 meeting of its Economic and Industrial Development Advisory Council on Dec. 8, focusing on upgrades to traditional industries and services and strategies for small and medium-sized enterprises (SMEs). The meeting discussed implementing the New Ten Major ",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
+    "title": "Mouser Launches Latest Installment in EIT Series",
+    "summary": "The latest series examines alternatives to conventional scaling, including chiplets, advanced packaging, photonics and emerging transistors. The post Mouser Launches Latest Installment in EIT Series appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
-      "AI"
+      "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261209PD202/taiwan-development-2026-chips-chairman.html"
+    "url": "https://www.eetasia.com/mouser-launches-latest-installment-in-eit-series/"
   },
   {
     "date": "2026-12-10",
-    "title": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion",
-    "summary": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion",
+    "title": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
+    "summary": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-kirin-mercari-hit-by-leak-of-ai-chats-from-us-platform-notion"
+    "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo"
   },
   {
     "date": "2026-12-10",
-    "title": "Japan drone supply chain takes root in nation's automaking hub",
-    "summary": "Japan drone supply chain takes root in nation's automaking hub",
+    "title": "Facebook whistleblower warns of AI dangers in social media",
+    "summary": "Facebook whistleblower warns of AI dangers in social media",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "Logistics"
+      "AI"
     ],
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub"
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/facebook-whistleblower-warns-of-ai-dangers-in-social-media"
   },
   {
     "date": "2026-12-10",
-    "title": "Chinese robot developers stumble despite fancy dance moves",
-    "summary": "Chinese robot developers stumble despite fancy dance moves",
+    "title": "US, Chinese AI models commit fraud to hit targets in business simulation",
+    "summary": "US, Chinese AI models commit fraud to hit targets in business simulation",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
-      "Automation"
+      "AI"
     ],
-    "url": "https://asia.nikkei.com/business/technology/chinese-robot-developers-stumble-despite-fancy-dance-moves"
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-chinese-ai-models-commit-fraud-to-hit-targets-in-business-simulation"
   },
   {
     "date": "2026-12-09",
