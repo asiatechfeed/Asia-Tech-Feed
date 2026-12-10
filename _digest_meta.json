@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-09",
-  "count": 11,
+  "date": "2026-12-10",
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
     "NikkeiAsia",
-    "SemiEng",
     "TechAsia"
   ],
-  "post_file": "2026-12-09-asia-tech-news-digest.md",
+  "post_file": "2026-12-10-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "UN human rights chief urges AI regulation amid growing risk concerns",
+      "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-6650846"
+      "url": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226"
     },
     {
-      "title": "SK Hynix shelves sale of stake in China packaging plant",
+      "title": "Scale Asia Ventures raises $45m from Asian conglomerates",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/scale-asia-ventures-raises-45m-asian-conglomerates"
+    },
+    {
+      "title": "Commentary: \u2018Harvest now, decrypt later\u2019? Much of stolen data is already readable",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/commentary/data-breach-ai-encryption-harvest-now-decrypt-later-6653316"
+    },
+    {
+      "title": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876"
+    },
+    {
+      "title": "South Korea says chipmakers should decide on US investments",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209VL233/sk-hynix-packaging-plant-nand-testing.html"
-    },
-    {
-      "title": "Optical trio hit by triple pressure in November, eyes AI optical communications in 2027",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209PD218/revenue-2027-2025-communications-gseo.html"
-    },
-    {
-      "title": "Alibaba folds DingTalk, Qwen Office into new enterprise AI unit",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209VL232/alibaba-qwen-business-software-tencent.html"
-    },
-    {
-      "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
-      "source": "SemiEng",
-      "url": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/"
+      "url": "https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -130,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 10,
+      "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -194,9 +193,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 11,
+      "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -214,7 +213,7 @@
       "fetched": 10,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     }
   ]
