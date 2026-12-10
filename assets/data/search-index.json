@@ -1,5 +1,118 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "summary": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/trump-meets-ai-advisers-corporate-executives-about-ai-powered-hacks-6660226"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Scale Asia Ventures raises $45m from Asian conglomerates",
+    "summary": "The VC firm is betting that Asian corporate connections can give US AI startups an edge as pressure to commercialize mounts.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/scale-asia-ventures-raises-45m-asian-conglomerates"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Commentary: ‘Harvest now, decrypt later’? Much of stolen data is already readable",
+    "summary": "For all the concern about AI threats to data encryption, we should be just as concerned about past breaches of seemingly less sensitive information, says cybersecurity expert Steven Ng.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/commentary/data-breach-ai-encryption-harvest-now-decrypt-later-6653316"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "How China is adapting to US chip curbs - and whether homegrown alternatives can fill the gap",
+    "summary": "US chip curbs could set back China's efforts to develop cutting-edge AI models, but analysts say Beijing’s ability to make AI applications cheaper and more efficient to run could help it remain commercially competitive.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/east-asia/us-china-ai-chip-curbs-nvidia-security-6598876"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "South Korea says chipmakers should decide on US investments",
+    "summary": "South Korea's trade minister said chipmakers should decide for themselves whether to build factories in the US, as Washington presses Samsung Electronics and SK Hynix to expand American semiconductor production while questioning South Korea's plans to increase manufacturing capacity at home.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209VL239/chipmakers-sk-hynix-investment-manufacturing-production.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "AMD acquires Robotec.ai, challenges Nvidia's full-stack robotics system",
+    "summary": "AMD announced that it has acquired Robotec.ai, a Poland-based robotics simulation firm, as the chipmaker seeks to rival Nvidia's hold on the robotics software and hardware stack. The deal shows how competition is expanding beyond silicon toward system-level capabilities.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209VL238/amd-nvidia-hardware-software-testing.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Taiwan urged to avoid K-shaped industrial development",
+    "summary": "Taiwan's Ministry of Economic Affairs (MOEA) held the second 2026 meeting of its Economic and Industrial Development Advisory Council on Dec. 8, focusing on upgrades to traditional industries and services and strategies for small and medium-sized enterprises (SMEs). The meeting discussed implementing the New Ten Major ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209PD202/taiwan-development-2026-chips-chairman.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion",
+    "summary": "Japan's Kirin, Mercari hit by leak of AI chats from US platform Notion",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-kirin-mercari-hit-by-leak-of-ai-chats-from-us-platform-notion"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Japan drone supply chain takes root in nation's automaking hub",
+    "summary": "Japan drone supply chain takes root in nation's automaking hub",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Chinese robot developers stumble despite fancy dance moves",
+    "summary": "Chinese robot developers stumble despite fancy dance moves",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/chinese-robot-developers-stumble-despite-fancy-dance-moves"
+  },
+  {
     "date": "2026-12-09",
     "title": "UN human rights chief urges AI regulation amid growing risk concerns",
     "summary": "UN human rights chief urges AI regulation amid growing risk concerns",
