@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "count": 13,
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -11,29 +11,29 @@
   "post_file": "2026-12-10-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "52% of Singapore AI assistant users also use agents: report",
+      "title": "Sea to invest over $928m in SG AI data center",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/india-tops-workplace-ai-adoption-bcg-report"
+      "url": "https://www.techinasia.com/sea-partners-with-google-ai-fund-to-explore-new-applications"
     },
     {
-      "title": "MiniMax preps for a world without Nvidia chips",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/minimax-preps-world-nvidia-chips"
+      "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
     },
     {
-      "title": "Tripod's November revenue hits record, 2026 target met early",
+      "title": "Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991"
+    },
+    {
+      "title": "Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209PD229/tripod-pcb-revenue-2026.html"
+      "url": "https://www.digitimes.com/news/a20261210PD201/delta-electronics-liquid-cooling-revenue-2026.html"
     },
     {
-      "title": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
+      "title": "Taiwan and Germany expand semiconductor and AI research partnership",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html"
-    },
-    {
-      "title": "TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-taiwan-chips.html"
+      "url": "https://www.digitimes.com/news/a20261209PD244/taiwan-germany-academia-partnership-nstc.html"
     }
   ],
   "source_stats": [
@@ -50,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -132,7 +132,7 @@
       "name": "Electronics Weekly",
       "fetched": 10,
       "relevant": 0,
-      "sponsored_skipped": 0,
+      "sponsored_skipped": 1,
       "published": 0,
       "error": null
     },
@@ -151,14 +151,14 @@
       "fetched": 10,
       "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 57,
-      "relevant": 48,
+      "fetched": 78,
+      "relevant": 67,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +167,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 12,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -194,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -212,7 +212,7 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null

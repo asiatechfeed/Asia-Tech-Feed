@@ -1,149 +1,137 @@
 [
   {
     "date": "2026-12-10",
-    "title": "52% of Singapore AI assistant users also use agents: report",
-    "summary": "Among surveyed AI agent users in Singapore, 67% said they had faced at least one problem, compared with 57% across all markets.",
+    "title": "Sea to invest over $928m in SG AI data center",
+    "summary": "The Jurong Island facility will be the first data center that Sea designs and builds itself.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/india-tops-workplace-ai-adoption-bcg-report"
+    "url": "https://www.techinasia.com/sea-partners-with-google-ai-fund-to-explore-new-applications"
   },
   {
     "date": "2026-12-10",
-    "title": "MiniMax preps for a world without Nvidia chips",
-    "summary": "M4, the Shanghai-based firm’s latest flagship AI model, is optimized to run on Chinese chips alone.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.techinasia.com/minimax-preps-world-nvidia-chips"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "Tripod's November revenue hits record, 2026 target met early",
-    "summary": "PCB maker Tripod Technology said November 2026 revenue reached a record monthly high on demand for memory modules, servers, and other markets, while cumulative revenue for the first 11 months of 2026 surpassed NT$100 billion (approx. US$3.03 billion), allowing it to reach its annual revenue target early.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261209PD229/tripod-pcb-revenue-2026.html"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "NEDO project advances low-temperature 3D bonding for 12-inch semiconductor wafers",
-    "summary": "NEDO and the Research Association for Advanced 3D Semiconductor Integration (RaaS) have developed foundational technologies for direct-bonded 3D stacking aimed at advanced semiconductors, including equipment, materials, dicing technologies, and evaluation devices for 12-inch wafers. The participants will pursue mass pr",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261210VL228/nedo-3d-12-inch-semiconductors-development.html"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "TSMC November revenue up 63.5% YoY, keeping fourth-quarter guidance within reach",
-    "summary": "TSMC's November revenue came in just below October's record but still 63.5% higher than a year earlier. The result leaves the company within comfortable reach of its fourth-quarter guidance, even after new US export rules forced it to turn away some advanced orders from Chinese chip designers.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261210VL226/tsmc-revenue-guidance-taiwan-chips.html"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
-    "summary": "Worried by AI data collectors, South Korean publishers team up to negotiate book deals",
+    "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+    "summary": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/worried-ai-data-collectors-south-korean-publishers-team-up-negotiate-book-deals-6679706"
+    "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
   },
   {
     "date": "2026-12-10",
-    "title": "Why voice AI is ready for high-stakes finance calls",
-    "summary": "Rigid workflows and cross-checking can help voice AI handle complex, multilingual calls in Southeast Asia.",
+    "title": "Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island",
+    "summary": "The upcoming facility is expected to begin operating by 2029 and create more than 90 new jobs.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year",
+    "summary": "Delta Electronics (Delta) reported consolidated revenue of NT$719.59 billion (approx. US$21.82 billion) for November 2026 on December 9, down 3.6% month-over-month but up 42.4% year-over-year. Revenue reached its second-highest monthly level on record, staying above NT$70 billion for a second consecutive month.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261210PD201/delta-electronics-liquid-cooling-revenue-2026.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Taiwan and Germany expand semiconductor and AI research partnership",
+    "summary": "Taiwan and Germany held their second technology cooperation meeting in Taipei on December 8, 2026, bringing together Taiwan's National Science and Technology Council (NSTC), Germany's Federal Ministry of Research, Technology and Space (BMFTR), and representatives from major research institutions. The meeting advanced b",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209PD244/taiwan-germany-academia-partnership-nstc.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Systex revenue reaches record highs as AI and semiconductor demand accelerates",
+    "summary": "Systex Corporation reported record consolidated revenue for November 2026 and the first 11 months of the year, driven by continued semiconductor industry expansion, overseas investment deployments, and rising demand for artificial intelligence (AI) computing infrastructure. November revenue reached NT$4.922 billion (ap",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209PD243/systex-revenue-demand-infrastructure-2026.html"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Huawei Cloud launches AI agent platforms for APAC market",
+    "summary": "Huawei Cloud also launched the AgentArts Co-Innovation Program and the CodeArts Agent Accelerator Program with regional customers and partners.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/voice-ai-ready-highstakes-finance-calls"
+    "url": "https://www.techinasia.com/huawei-launches-thailand-ai-ecosystem-initiative"
   },
   {
     "date": "2026-12-10",
-    "title": "USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices",
-    "summary": "The platform combines chip embedding, silver sintering and precision grinding to reduce inverter size and improve manufacturing control. The post USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices appeared first on EE Times Asia .",
+    "title": "TSMC revenue jumps 63.5% to November record on AI demand",
+    "summary": "AI and high-performance computing drove two-thirds of TSMC’s quarterly revenue.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/tsmc-explores-new-ai-chip-packaging-with-kinsus"
+  },
+  {
+    "date": "2026-12-10",
+    "title": "Infineon Advances Rad-hard NOR Flash for Satellite Systems",
+    "summary": "Infineon's CYRS17B512 combines rad-hard storage, error correction and plastic packaging for increasingly complex satellite electronics. The post Infineon Advances Rad-hard NOR Flash for Satellite Systems appeared first on EE Times Asia .",
     "source": "EE Times Asia",
     "short": "EETAsia",
     "tags": [
-      "Semiconductor",
       "Electronics"
     ],
-    "url": "https://www.eetasia.com/usi-develops-pre-mold-power-platform-for-pcb-embedded-sic-and-gan-devices/"
+    "url": "https://www.eetasia.com/infineon-advances-rad-hard-nor-flash-for-satellite-systems/"
   },
   {
     "date": "2026-12-10",
-    "title": "Taiyo Holdings Forms 500-nm RDL Patterns on 12-in Wafers Using New Packaging Material",
-    "summary": "Taiyo Holdings and imec demonstrate 500-nm critical-dimension redistribution layers using a photosensitive insulating material developed for dual damascene processing. The post Taiyo Holdings Forms 500-nm RDL Patterns on 12-in Wafers Using New Packaging Material appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
+    "summary": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.eetasia.com/taiyo-holdings-forms-500-nm-rdl-patterns-on-12-in-wafers-using-new-packaging-material/"
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang"
   },
   {
     "date": "2026-12-10",
-    "title": "Mouser Launches Latest Installment in EIT Series",
-    "summary": "The latest series examines alternatives to conventional scaling, including chiplets, advanced packaging, photonics and emerging transistors. The post Mouser Launches Latest Installment in EIT Series appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Cactus and chips is TSMC's Arizona special dish",
+    "summary": "Cactus and chips is TSMC's Arizona special dish",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.eetasia.com/mouser-launches-latest-installment-in-eit-series/"
+    "url": "https://asia.nikkei.com/techasia/cactus-and-chips-is-tsmc-s-arizona-special-dish"
   },
   {
     "date": "2026-12-10",
-    "title": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
-    "summary": "Thai AI startup led by grandson of CP tycoon eyes mid-2027 IPO",
+    "title": "Kioxia, other Japan firms issue more ADRs to cash in on AI trade",
+    "summary": "Kioxia, other Japan firms issue more ADRs to cash in on AI trade",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://asia.nikkei.com/business/startups/thai-ai-startup-led-by-grandson-of-cp-tycoon-eyes-mid-2027-ipo"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "Facebook whistleblower warns of AI dangers in social media",
-    "summary": "Facebook whistleblower warns of AI dangers in social media",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/editor-s-picks/interview/facebook-whistleblower-warns-of-ai-dangers-in-social-media"
-  },
-  {
-    "date": "2026-12-10",
-    "title": "US, Chinese AI models commit fraud to hit targets in business simulation",
-    "summary": "US, Chinese AI models commit fraud to hit targets in business simulation",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-chinese-ai-models-commit-fraud-to-hit-targets-in-business-simulation"
+    "url": "https://asia.nikkei.com/business/markets/equities/kioxia-other-japan-firms-issue-more-adrs-to-cash-in-on-ai-trade"
   },
   {
     "date": "2026-12-09",
