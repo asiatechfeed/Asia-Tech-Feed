@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "count": 12,
+  "date": "2026-12-11",
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -8,32 +8,32 @@
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-10-asia-tech-news-digest.md",
+  "post_file": "2026-12-11-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Sea to invest over $928m in SG AI data center",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/sea-partners-with-google-ai-fund-to-explore-new-applications"
+      "title": "WebComm CSIRT Factory, AI Security Platform Wins Gold Award at GenAI Stars",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/webcomm-csirt-factory-ai-security-platform-wins-gold-award-at-genai-stars/"
     },
     {
-      "title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator",
+      "title": "When the first job doesn\u2019t come as expected, what can fresh graduates do differently?",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/getty-images-loses-appeal-in-uk-copyright-lawsuit-over-ai-image-generator-6702336"
+      "url": "https://www.channelnewsasia.com/cna-insider/insider/first-job-fresh-graduates-work-apprenticeship-hire-me-maybe-6695246"
     },
     {
-      "title": "Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/sea-ai-data-centre-jurong-island-6689991"
-    },
-    {
-      "title": "Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year",
+      "title": "Analysis: What Nvidia's 10-Q says about Taiwan and chip diversion risk",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210PD201/delta-electronics-liquid-cooling-revenue-2026.html"
+      "url": "https://www.digitimes.com/news/a20261210VL231/nvidia-taiwan-revenue-chips-data.html"
     },
     {
-      "title": "Taiwan and Germany expand semiconductor and AI research partnership",
+      "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209PD244/taiwan-germany-academia-partnership-nstc.html"
+      "url": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html"
+    },
+    {
+      "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html"
     }
   ],
   "source_stats": [
@@ -50,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -130,9 +130,9 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
-      "sponsored_skipped": 1,
+      "sponsored_skipped": 0,
       "published": 0,
       "error": null
     },
@@ -157,8 +157,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 78,
-      "relevant": 67,
+      "fetched": 35,
+      "relevant": 27,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +167,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 14,
+      "relevant": 12,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
