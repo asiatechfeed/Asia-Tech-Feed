@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-11T08:02:02+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 11, 2026</title><link href="https://asiatechfeed.com/2026/12/11/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 11, 2026" /><published>2026-12-11T08:00:53+00:00</published><updated>2026-12-11T08:00:53+00:00</updated><id>https://asiatechfeed.com/2026/12/11/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/11/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-11T14:44:02+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 11, 2026</title><link href="https://asiatechfeed.com/2026/12/11/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 11, 2026" /><published>2026-12-11T14:43:12+00:00</published><updated>2026-12-11T14:43:12+00:00</updated><id>https://asiatechfeed.com/2026/12/11/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/11/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -12,70 +12,86 @@
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Iron Force Industrial sees steady auto parts demand, ships AI server manifolds</span></td>
-  <td class="col-summary">Iron Force Industrial reported consolidated revenue of NT$402 million (about US$12.2 million) for November 2026, up 5.12% year-over-year. Cumulative revenue for the first 11 months of 2026 reached NT$4.512 billion, down 1.08% year-over-year.</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">OpenAI loses trade mark opposition case in Singapore involving Chinese tech company's use of 'GPT'</span></td>
+  <td class="col-summary">The artificial intelligence company had tried to prevent Beijing Jindi Technology from registering the trade mark "hifigpt" across three classes of goods and services.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD228/iron-force-revenue-2026-demand-automotive.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/gpt-openai-loses-trade-mark-opposition-case-6710436" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">From AI shortage to glut: NAND's high-stakes road to 2030</span></td>
-  <td class="col-summary">This report examines the role of AI inference, particularly persistent KV caching, in global NAND demand and assesses the demand-side and supply-side outlook for NAND in 2026-2030, including bull-case, base-case, and bear-case scenarios for the global NAN</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208RS400/nand-demand-ai-inference-growth-2030.html?chid=2" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Rare cyclone leaves after battering Maldives</span></td>
+  <td class="col-summary">The first cyclone to hit the tourist archipelago in nearly 150 years brought flooding and gale-force winds, with no immediate reports of casualties.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Pegatron November revenue falls 28.7% MoM as shipments cool</span></td>
-  <td class="col-summary">Pegatron Corp. reported November 2026 revenue of NT$134.102 billion (about US$4.06 billion), which kept it above the NT$100 billion mark despite a 30% drop from the previous month as shipments across its three major product lines declined. Its AI server business is gradually bearing fruit and continues to support shipm</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Indian banking software firm TBX secures $30m series C</span></td>
+  <td class="col-summary">It plans to use the funding to expand its trade finance and commercial cards businesses, and build AI cash and risk intelligence tools for global treasurers.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD226/pegatron-revenue-shipments-2026-business.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots</span></td>
-  <td class="col-summary">SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">SK chairman sees AI agents, humanoid robots driving memory demand</span></td>
+  <td class="col-summary">SK Group chairman Tae-won Chey expects demand for memory chips to remain strong as AI agents and humanoid robots change how memory is consumed, although companies investing in artificial intelligence may struggle to recoup their investments on schedule.</td>
   <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL222/demand-chairman-sk-group-sk-hynix-chips.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform</span></td>
-  <td class="col-summary">Sentaurus II integrates device-to-package simulation, GPU acceleration and agentic workflows to accelerate semiconductor technology development. The post Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/synopsys-combines-tcad-multiphysics-and-ai-in-next-gen-simulation-platform/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Manufacturing, not design, remains China's hurdle to chip self-sufficiency</span></td>
+  <td class="col-summary">The main barrier to China's AI chip self-sufficiency is now manufacturing and packaging at volume, rather than chip design, according to a recent research report. While China would likely need several years to close the production gap with US chips, it could narrow the gap through system-level configurations.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry</span></td>
-  <td class="col-summary">Rapidus adds IP, EDA, cloud and chiplet partners while developing a digital twin platform to optimize semiconductor manufacturing. The post Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/rapidus-expands-partner-network-intros-digital-twin-platform-for-iim-1-foundry/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks</span></td>
+  <td class="col-summary">As the US expands its AI chip export controls, the global AI server supply chain faces mounting pressure from tighter shipment scrutiny and persistent shortages of high-end GPUs. Supply chain sources estimate that some orders could face shipment delays of five to 10 weeks due to renewed reviews and additional documenta</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Finland Plans €500M Chip and Quantum Technology Hub</span></td>
-  <td class="col-summary">VTT facility will provide 200mm and 300mm wafer pilot capabilities for specialized chip development, photonics and quantum technologies. The post Finland Plans €500M Chip and Quantum Technology Hub appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/finland-plans-e500m-chip-and-quantum-technology-hub/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">WhatsApp to curb AI assistants like Instinct in the US</span></td>
+  <td class="col-summary">Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amd-invest-1b-meta-ai-chip-partnership-grows" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Nvidia to retain ownership, inspect AI chips abroad</span></td>
+  <td class="col-summary">Nvidia also planned to require location-tracking software for some overseas customers and add roles focused on national security and compliance.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-chip-sellers-block-neocloud-sales-tied-china" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">SemiEng</span></td>
+  <td class="col-title"><span class="article-title">Chip Industry Week In Review</span></td>
+  <td class="col-summary">Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineeri</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://semiengineering.com/chip-industry-week-in-review-167/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Asian stocks, currencies fall amid Fed hawkishness, AI concerns</span></td>
-  <td class="col-summary">Asian stocks, currencies fall amid Fed hawkishness, AI concerns</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">India's tech hub courts Japanese chip investment at Semicon event</span></td>
+  <td class="col-summary">India's tech hub courts Japanese chip investment at Semicon event</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/india-s-tech-hub-courts-japanese-chip-investment-at-semicon-event" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Iron Force Industrial sees steady auto parts demand, ships AI server manifolds Iron Force Industrial reported consolidated revenue of NT$402 million (about US$12.2 million) for November 2026, up 5.12% year-over-year. Cumulative revenue for the first 11 months of 2026 reached NT$4.512 billion, down 1.08% year-over-year. AI Read 2 DigiTimes From AI shortage to glut: NAND's high-stakes road to 2030 This report examines the role of AI inference, particularly persistent KV caching, in global NAND demand and assesses the demand-side and supply-side outlook for NAND in 2026-2030, including bull-case, base-case, and bear-case scenarios for the global NAN AI Read 3 DigiTimes Pegatron November revenue falls 28.7% MoM as shipments cool Pegatron Corp. reported November 2026 revenue of NT$134.102 billion (about US$4.06 billion), which kept it above the NT$100 billion mark despite a 30% drop from the previous month as shipments across its three major product lines declined. Its AI server business is gradually bearing fruit and continues to support shipm AI Read 4 CNA SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots AISemiconductorAutomation Read 5 EETAsia Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform Sentaurus II integrates device-to-package simulation, GPU acceleration and agentic workflows to accelerate semiconductor technology development. The post Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform appeared first on EE Times Asia . SemiconductorAI Read 6 EETAsia Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry Rapidus adds IP, EDA, cloud and chiplet partners while developing a digital twin platform to optimize semiconductor manufacturing. The post Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry appeared first on EE Times Asia . Semiconductor Read 7 EETAsia Finland Plans €500M Chip and Quantum Technology Hub VTT facility will provide 200mm and 300mm wafer pilot capabilities for specialized chip development, photonics and quantum technologies. The post Finland Plans €500M Chip and Quantum Technology Hub appeared first on EE Times Asia . Semiconductor Read 8 NikkeiAsia Asian stocks, currencies fall amid Fed hawkishness, AI concerns Asian stocks, currencies fall amid Fed hawkishness, AI concerns AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 10, 2026</title><link href="https://asiatechfeed.com/2026/12/10/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 10, 2026" /><published>2026-12-10T14:07:50+00:00</published><updated>2026-12-10T14:07:50+00:00</updated><id>https://asiatechfeed.com/2026/12/10/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/10/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA OpenAI loses trade mark opposition case in Singapore involving Chinese tech company's use of 'GPT' The artificial intelligence company had tried to prevent Beijing Jindi Technology from registering the trade mark "hifigpt" across three classes of goods and services. AI Read 2 CNA Rare cyclone leaves after battering Maldives The first cyclone to hit the tourist archipelago in nearly 150 years brought flooding and gale-force winds, with no immediate reports of casualties. Semiconductor Read 3 TechAsia Indian banking software firm TBX secures $30m series C It plans to use the funding to expand its trade finance and commercial cards businesses, and build AI cash and risk intelligence tools for global treasurers. AI Read 4 DigiTimes SK chairman sees AI agents, humanoid robots driving memory demand SK Group chairman Tae-won Chey expects demand for memory chips to remain strong as AI agents and humanoid robots change how memory is consumed, although companies investing in artificial intelligence may struggle to recoup their investments on schedule. AISemiconductorAutomation Read 5 DigiTimes Manufacturing, not design, remains China's hurdle to chip self-sufficiency The main barrier to China's AI chip self-sufficiency is now manufacturing and packaging at volume, rather than chip design, according to a recent research report. While China would likely need several years to close the production gap with US chips, it could narrow the gap through system-level configurations. AISemiconductor Read 6 DigiTimes GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks As the US expands its AI chip export controls, the global AI server supply chain faces mounting pressure from tighter shipment scrutiny and persistent shortages of high-end GPUs. Supply chain sources estimate that some orders could face shipment delays of five to 10 weeks due to renewed reviews and additional documenta AISemiconductorLogistics Read 7 TechAsia WhatsApp to curb AI assistants like Instinct in the US Instinct will remain available on WhatsApp in Europe, Brazil, and Turkey. AI Read 8 TechAsia Nvidia to retain ownership, inspect AI chips abroad Nvidia also planned to require location-tracking software for some overseas customers and add roles focused on national security and compliance. AISemiconductor Read 9 SemiEng Chip Industry Week In Review Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s mounting scrutiny; substrate capacity expansions; photonics investments; record chip equipment sales. The post Chip Industry Week In Review appeared first on Semiconductor Engineeri Semiconductor Read 10 NikkeiAsia India's tech hub courts Japanese chip investment at Semicon event India's tech hub courts Japanese chip investment at Semicon event Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 10, 2026</title><link href="https://asiatechfeed.com/2026/12/10/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 10, 2026" /><published>2026-12-10T14:07:50+00:00</published><updated>2026-12-10T14:07:50+00:00</updated><id>https://asiatechfeed.com/2026/12/10/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/10/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
