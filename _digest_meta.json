@@ -1,39 +1,38 @@
 {
   "date": "2026-12-11",
-  "count": 11,
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "NikkeiAsia",
-    "TechAsia"
+    "NikkeiAsia"
   ],
   "post_file": "2026-12-11-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "WebComm CSIRT Factory, AI Security Platform Wins Gold Award at GenAI Stars",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/webcomm-csirt-factory-ai-security-platform-wins-gold-award-at-genai-stars/"
+      "title": "Iron Force Industrial sees steady auto parts demand, ships AI server manifolds",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD228/iron-force-revenue-2026-demand-automotive.html"
     },
     {
-      "title": "When the first job doesn\u2019t come as expected, what can fresh graduates do differently?",
+      "title": "From AI shortage to glut: NAND's high-stakes road to 2030",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261208RS400/nand-demand-ai-inference-growth-2030.html?chid=2"
+    },
+    {
+      "title": "Pegatron November revenue falls 28.7% MoM as shipments cool",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD226/pegatron-revenue-shipments-2026-business.html"
+    },
+    {
+      "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/cna-insider/insider/first-job-fresh-graduates-work-apprenticeship-hire-me-maybe-6695246"
+      "url": "https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901"
     },
     {
-      "title": "Analysis: What Nvidia's 10-Q says about Taiwan and chip diversion risk",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210VL231/nvidia-taiwan-revenue-chips-data.html"
-    },
-    {
-      "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html"
-    },
-    {
-      "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html"
+      "title": "Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/synopsys-combines-tcad-multiphysics-and-ai-in-next-gen-simulation-platform/"
     }
   ],
   "source_stats": [
@@ -130,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -149,16 +148,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 27,
+      "fetched": 56,
+      "relevant": 38,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 12,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -193,10 +192,10 @@
     {
       "source": "TechAsia",
       "name": "Tech in Asia",
-      "fetched": 36,
-      "relevant": 15,
+      "fetched": 0,
+      "relevant": 0,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {

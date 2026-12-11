@@ -1,127 +1,94 @@
 [
   {
     "date": "2026-12-11",
-    "title": "WebComm CSIRT Factory, AI Security Platform Wins Gold Award at GenAI Stars",
-    "summary": "Webcomm's CSIRT Factory was awarded the Gold Award at the 2026 GenAI Stars Generative AI Application Competition. The post WebComm CSIRT Factory, AI Security Platform Wins Gold Award at GenAI Stars appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Iron Force Industrial sees steady auto parts demand, ships AI server manifolds",
+    "summary": "Iron Force Industrial reported consolidated revenue of NT$402 million (about US$12.2 million) for November 2026, up 5.12% year-over-year. Cumulative revenue for the first 11 months of 2026 reached NT$4.512 billion, down 1.08% year-over-year.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "AI"
     ],
-    "url": "https://www.eetasia.com/webcomm-csirt-factory-ai-security-platform-wins-gold-award-at-genai-stars/"
+    "url": "https://www.digitimes.com/news/a20261211PD228/iron-force-revenue-2026-demand-automotive.html"
   },
   {
     "date": "2026-12-11",
-    "title": "When the first job doesn’t come as expected, what can fresh graduates do differently?",
-    "summary": "Priscilla Lee had been applying for months and wondered if her resumé was getting through. Samuel Cheong was gaining experience through an AI apprenticeship, and with a month left in the programme, started exploring opportunities for his first full-time role.",
+    "title": "From AI shortage to glut: NAND's high-stakes road to 2030",
+    "summary": "This report examines the role of AI inference, particularly persistent KV caching, in global NAND demand and assesses the demand-side and supply-side outlook for NAND in 2026-2030, including bull-case, base-case, and bear-case scenarios for the global NAN",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261208RS400/nand-demand-ai-inference-growth-2030.html?chid=2"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Pegatron November revenue falls 28.7% MoM as shipments cool",
+    "summary": "Pegatron Corp. reported November 2026 revenue of NT$134.102 billion (about US$4.06 billion), which kept it above the NT$100 billion mark despite a 30% drop from the previous month as shipments across its three major product lines declined. Its AI server business is gradually bearing fruit and continues to support shipm",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261211PD226/pegatron-revenue-shipments-2026-business.html"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+    "summary": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/cna-insider/insider/first-job-fresh-graduates-work-apprenticeship-hire-me-maybe-6695246"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Analysis: What Nvidia's 10-Q says about Taiwan and chip diversion risk",
-    "summary": "Nvidia's latest quarterly filing casts Taiwan in a new role: not just the place where its AI servers are built, but the point where its chips leave its control and enter an export-control review that could bring material fines.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
       "AI",
-      "Semiconductor"
+      "Semiconductor",
+      "Automation"
     ],
-    "url": "https://www.digitimes.com/news/a20261210VL231/nvidia-taiwan-revenue-chips-data.html"
+    "url": "https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901"
   },
   {
     "date": "2026-12-11",
-    "title": "Samsung, SK Hynix, Micron to showcase AI memory at CES 2027",
-    "summary": "Samsung Electronics, SK Hynix, and Micron Technology are expected to showcase next-generation memory products at CES 2027 in Las Vegas, as competition for AI server memory expands beyond high-bandwidth memory (HBM) to low-power modules and higher-capacity DRAM.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics",
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261209VL242/samsung-sk-hynix-micron-ces-2027.html"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Rapidus unveils chiplet prototype with eight HBM stacks",
-    "summary": "Japan's Rapidus unveiled a chiplet prototype combining eight high-bandwidth memory (HBM) stacks and two logic chips at SEMICON Japan 2026, as the company develops advanced packaging technology alongside its planned 2nm foundry business.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261210VL232/rapidus-hbm-packaging-chips-production.html"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "SK hynix weighs Malaysia chip plant to diversify from China",
-    "summary": "The company said it had not chosen a site or disclosed the investment amount or facility size.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.techinasia.com/sk-hynix-seeks-us-approval-to-ship-chipmaking-tools-to-china"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Rethinking B2B content and ad budgets for the AI buying era",
-    "summary": "With year-end budgets tightening and AI reshaping vendor research, here’s how marketing leaders can align branded content, ads, and earned media.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/rethinking-b2b-content-ad-budgets-ai-buying-era"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Malaysia plans separate US, China-linked AI systems",
-    "summary": "Officials are considering how the two systems would operate and what government data each would hold.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/ibm-ceo-india-is-competitive-in-ai-strong-in-deployment"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
-    "summary": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "Murata turns tiny capacitors into big profits for latest bet on AI",
-    "summary": "Murata turns tiny capacitors into big profits for latest bet on AI",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://asia.nikkei.com/spotlight/supply-chain/murata-turns-tiny-capacitors-into-big-profits-for-latest-bet-on-ai"
-  },
-  {
-    "date": "2026-12-11",
-    "title": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
-    "summary": "India's Assam invites Japanese supply chain investment ahead of Tata chip plant start",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform",
+    "summary": "Sentaurus II integrates device-to-package simulation, GPU acceleration and agentic workflows to accelerate semiconductor technology development. The post Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
       "Semiconductor",
-      "Logistics"
+      "AI"
     ],
-    "url": "https://asia.nikkei.com/editor-s-picks/interview/india-s-assam-invites-japanese-supply-chain-investment-ahead-of-tata-chip-plant-start"
+    "url": "https://www.eetasia.com/synopsys-combines-tcad-multiphysics-and-ai-in-next-gen-simulation-platform/"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry",
+    "summary": "Rapidus adds IP, EDA, cloud and chiplet partners while developing a digital twin platform to optimize semiconductor manufacturing. The post Rapidus Expands Partner Network, Intros Digital Twin Platform for IIM-1 Foundry appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.eetasia.com/rapidus-expands-partner-network-intros-digital-twin-platform-for-iim-1-foundry/"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Finland Plans €500M Chip and Quantum Technology Hub",
+    "summary": "VTT facility will provide 200mm and 300mm wafer pilot capabilities for specialized chip development, photonics and quantum technologies. The post Finland Plans €500M Chip and Quantum Technology Hub appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.eetasia.com/finland-plans-e500m-chip-and-quantum-technology-hub/"
+  },
+  {
+    "date": "2026-12-11",
+    "title": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
+    "summary": "Asian stocks, currencies fall amid Fed hawkishness, AI concerns",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/markets/asian-stocks-currencies-fall-amid-fed-hawkishness-ai-concerns"
   },
   {
     "date": "2026-12-10",
