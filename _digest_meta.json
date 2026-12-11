@@ -1,38 +1,39 @@
 {
   "date": "2026-12-11",
-  "count": 8,
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
-    "NikkeiAsia"
+    "NikkeiAsia",
+    "SemiEng",
+    "TechAsia"
   ],
   "post_file": "2026-12-11-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Iron Force Industrial sees steady auto parts demand, ships AI server manifolds",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD228/iron-force-revenue-2026-demand-automotive.html"
-    },
-    {
-      "title": "From AI shortage to glut: NAND's high-stakes road to 2030",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261208RS400/nand-demand-ai-inference-growth-2030.html?chid=2"
-    },
-    {
-      "title": "Pegatron November revenue falls 28.7% MoM as shipments cool",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD226/pegatron-revenue-shipments-2026-business.html"
-    },
-    {
-      "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+      "title": "OpenAI loses trade mark opposition case in Singapore involving Chinese tech company's use of 'GPT'",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901"
+      "url": "https://www.channelnewsasia.com/singapore/gpt-openai-loses-trade-mark-opposition-case-6710436"
     },
     {
-      "title": "Synopsys Combines TCAD, Multiphysics and AI in Next-gen Simulation Platform",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/synopsys-combines-tcad-multiphysics-and-ai-in-next-gen-simulation-platform/"
+      "title": "Rare cyclone leaves after battering Maldives",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481"
+    },
+    {
+      "title": "Indian banking software firm TBX secures $30m series C",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
+    },
+    {
+      "title": "SK chairman sees AI agents, humanoid robots driving memory demand",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL222/demand-chairman-sk-group-sk-hynix-chips.html"
+    },
+    {
+      "title": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html"
     }
   ],
   "source_stats": [
@@ -49,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -150,14 +151,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 56,
-      "relevant": 38,
+      "fetched": 69,
+      "relevant": 48,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -192,10 +193,10 @@
     {
       "source": "TechAsia",
       "name": "Tech in Asia",
-      "fetched": 0,
-      "relevant": 0,
+      "fetched": 36,
+      "relevant": 15,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -213,7 +214,7 @@
       "fetched": 10,
       "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     }
   ]
