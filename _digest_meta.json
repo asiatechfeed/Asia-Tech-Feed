@@ -3,35 +3,35 @@
   "count": 7,
   "sources": [
     "DigiTimes",
-    "KED",
+    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-12-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html"
-    },
-    {
-      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html"
-    },
-    {
-      "title": "OpenAI enters China for hardware, not ChatGPT",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html"
-    },
-    {
-      "title": "Dell shares falls 7% as client Nscale pauses AI data center",
+      "title": "US AI assistant startup Instinct launches standalone app",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/dell-sees-ai-server-boom-driving-50b-2027-sales"
+      "url": "https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal"
     },
     {
-      "title": "OpenAI sets up China unit to support AI device supply chain",
+      "title": "Samsung, TSMC, Tesla compete for engineers in Texas",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html"
+    },
+    {
+      "title": "Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html"
+    },
+    {
+      "title": "Micron ships automotive LPDDR6 samples, advancing physical AI",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html"
+    },
+    {
+      "title": "Amazon outlines AI, export, logistics push in India",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/openai-countersues-apple-alleged-trade-secret-theft"
+      "url": "https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools"
     }
   ],
   "source_stats": [
@@ -165,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -176,7 +176,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {

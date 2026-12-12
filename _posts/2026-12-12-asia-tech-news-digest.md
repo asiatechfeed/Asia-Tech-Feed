@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 12, 2026"
-date: 2026-12-12 16:00:56 +0800
+date: 2026-12-12 22:31:56 +0800
 articles_count: 7
 sources_count: 3
-sources: ["DigiTimes", "KED", "TechAsia"]
+sources: ["DigiTimes", "NikkeiAsia", "TechAsia"]
 csv_file: /assets/data/news-2026-12-12.tsv
-featured_title: "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race"
-featured_url: "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html"
-featured_source: "DigiTimes"
-featured_summary: "The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace "
-featured_image: "https://img.digitimes.com/newsshow/20261209vl234_files/2_2b.jpg"
+featured_title: "US AI assistant startup Instinct launches standalone app"
+featured_url: "https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal"
+featured_source: "TechAsia"
+featured_summary: "The invite-only startup, with about 30 employees, lets users plan trips and place calls."
+featured_image: ""
 ---
 
 <table class="news-table">
@@ -27,59 +27,59 @@ featured_image: "https://img.digitimes.com/newsshow/20261209vl234_files/2_2b.jpg
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race</span></td>
-  <td class="col-summary">The accelerating commercialization of the global space economy has catalyzed unprecedented investment in satellite manufacturing, enabling East Asian economies with established strengths in semiconductor manufacturing, telecommunications, and precision engineering to extend their industrial presence into the aerospace </td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">US AI assistant startup Instinct launches standalone app</span></td>
+  <td class="col-summary">The invite-only startup, with about 30 employees, lets users plan trips and place calls.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">LG Innotek reportedly ships PC CPU substrates to North American tech giant</span></td>
-  <td class="col-summary">LG Innotek has begun mass production of flip-chip ball grid array (FC-BGA) substrates for PC processors and is reportedly supplying them to a major North American technology company as established substrate manufacturers focus on more profitable server products.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Samsung, TSMC, Tesla compete for engineers in Texas</span></td>
+  <td class="col-summary">Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to dem</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">OpenAI enters China for hardware, not ChatGPT</span></td>
-  <td class="col-summary">OpenAI has set up its first company in China, and it is not there to sell ChatGPT. Aolian (Shanghai) Supply Chain Management Co. is registered for supply chain management, procurement, and electronics hardware sales. The move gives OpenAI a legal base in China, where many of the suppliers building its first AI devices </td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute</span></td>
+  <td class="col-summary">China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Dell shares falls 7% as client Nscale pauses AI data center</span></td>
-  <td class="col-summary">Nscale denied considering a sale of its West Virginia site, planned as an 8-gigawatt project.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/dell-sees-ai-server-boom-driving-50b-2027-sales" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Micron ships automotive LPDDR6 samples, advancing physical AI</span></td>
+  <td class="col-summary">Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">OpenAI sets up China unit to support AI device supply chain</span></td>
-  <td class="col-summary">The Shanghai unit was registered in the city's free trade zone on October 12.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/openai-countersues-apple-alleged-trade-secret-theft" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Amazon outlines AI, export, logistics push in India</span></td>
+  <td class="col-summary">The seller event has run since at least 2021, with sessions in 2022, and has become a recurring venue for Amazon’s India seller announcements.</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Chocolate, chips, and the AI race</span></td>
-  <td class="col-summary">Today’s issue offers a look at Chocolate Finance’s FY 2026 numbers and MiniMax’s vision of a world beyond Nvidia chips.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/chocolate-chips-and-the-ai-race" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Google takes AI game maker Playground to 30+ more countries</span></td>
+  <td class="col-summary">The expansion includes India, Canada, Argentina, Chile, Switzerland, and South Africa.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-rolls-genie-4-world-model-ai-ultra-users" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">KED</span></td>
-  <td class="col-title"><span class="article-title">Go master Shin cracks AI barrier with win over KataGo, sets up series decider</span></td>
-  <td class="col-summary">Shin Jin-seo finally broke through against artificial intelligence on Sunday, defeating KataGo by four and a half points to become the first professio</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/artificial-intelligence/newsView/ked202607190001" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">US-China AI safety talks falter under fresh chip export curbs</span></td>
+  <td class="col-summary">US-China AI safety talks falter under fresh chip export curbs</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
