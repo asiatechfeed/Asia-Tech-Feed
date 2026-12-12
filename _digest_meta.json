@@ -1,38 +1,37 @@
 {
   "date": "2026-12-12",
-  "count": 8,
+  "count": 7,
   "sources": [
-    "CNA",
     "DigiTimes",
-    "NikkeiAsia",
+    "KED",
     "TechAsia"
   ],
   "post_file": "2026-12-12-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391"
-    },
-    {
-      "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+      "title": "Japan's Hokkaido spaceport finds a new frontier in Asia's commercial space race",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html"
+      "url": "https://www.digitimes.com/news/a20261209VL234/commercial-launch-manufacturing-asia-economy.html"
     },
     {
-      "title": "Tsang Yow's semiconductor equipment parts top 15% of November revenue",
+      "title": "LG Innotek reportedly ships PC CPU substrates to North American tech giant",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html"
+      "url": "https://www.digitimes.com/news/a20261211VL217/lg-innotek-production-pc-cpu-fc-bga.html"
     },
     {
-      "title": "Turning tech innovation into real-world impact at SWITCH 2026",
+      "title": "OpenAI enters China for hardware, not ChatGPT",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL216/openai-hardware-chatgpt-shanghai-luxshare.html"
+    },
+    {
+      "title": "Dell shares falls 7% as client Nscale pauses AI data center",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/turning-tech-innovation-realworld-impact-switch-2026"
+      "url": "https://www.techinasia.com/dell-sees-ai-server-boom-driving-50b-2027-sales"
     },
     {
-      "title": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210VL205/seagate-price-data-data-center-cost.html"
+      "title": "OpenAI sets up China unit to support AI device supply chain",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/openai-countersues-apple-alleged-trade-secret-theft"
     }
   ],
   "source_stats": [
@@ -49,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -157,7 +156,7 @@
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 29,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 9,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -177,7 +176,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -193,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
