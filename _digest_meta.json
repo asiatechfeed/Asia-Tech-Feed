@@ -1,39 +1,38 @@
 {
-  "date": "2026-12-11",
-  "count": 10,
+  "date": "2026-12-12",
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "NikkeiAsia",
-    "SemiEng",
     "TechAsia"
   ],
-  "post_file": "2026-12-11-asia-tech-news-digest.md",
+  "post_file": "2026-12-12-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "OpenAI loses trade mark opposition case in Singapore involving Chinese tech company's use of 'GPT'",
+      "title": "In potential boon for AI firms, funding bill would give Trump control over US Copyright Office",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/gpt-openai-loses-trade-mark-opposition-case-6710436"
+      "url": "https://www.channelnewsasia.com/business/in-potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-6711391"
     },
     {
-      "title": "Rare cyclone leaves after battering Maldives",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481"
+      "title": "Commentary: Electronics and biotech industries converge to reshape Taiwan's medical supply chain",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261209PD223/biotech-medical-taiwan-equipment-supply-chain.html"
     },
     {
-      "title": "Indian banking software firm TBX secures $30m series C",
+      "title": "Tsang Yow's semiconductor equipment parts top 15% of November revenue",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD227/tsang-yow-equipment-revenue-shipments-demand.html"
+    },
+    {
+      "title": "Turning tech innovation into real-world impact at SWITCH 2026",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
+      "url": "https://www.techinasia.com/turning-tech-innovation-realworld-impact-switch-2026"
     },
     {
-      "title": "SK chairman sees AI agents, humanoid robots driving memory demand",
+      "title": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211VL222/demand-chairman-sk-group-sk-hynix-chips.html"
-    },
-    {
-      "title": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html"
+      "url": "https://www.digitimes.com/news/a20261210VL205/seagate-price-data-data-center-cost.html"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -157,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 69,
-      "relevant": 48,
+      "fetched": 35,
+      "relevant": 29,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -214,7 +213,7 @@
       "fetched": 10,
       "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     }
   ]
