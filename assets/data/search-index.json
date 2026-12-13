@@ -1,47 +1,81 @@
 [
   {
     "date": "2026-12-13",
-    "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
-    "summary": "As demand from AI servers for high-end MLCCs surges, Taiyo Yuden is accelerating capital expenditures to expand production capacity.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
-    "summary": "Five of six Taiwanese display driver IC (DDI) firms – Novatek Microelectronics, Raydium, Fitipower, Sitronix and ITH-KY – reported year-over-year revenue growth in November 2026, while FocalTech reported a decline. However, part of the increase reflected low comparison bases, and demand prospects remain challenging, wi",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
-    "summary": "LED display driver IC (DDI) maker Macroblock expects to benefit in 2027 from growth in both China and overseas LED display shipments, despite severe \"involution\" in China's LED display market. Its long-prepared Micro LED glass substrate business is also expected to begin contributing from mid-2027, in line with panel m",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html"
-  },
-  {
-    "date": "2026-12-13",
-    "title": "Taiwan’s ITRI, Singapore’s Nexstrom test 2D chipmaking",
-    "summary": "Nexstrom said the tool grows tungsten diselenide at wafer scale.",
+    "title": "Huawei’s Ascend AI shipments exceed 1 million in 2026",
+    "summary": "Huawei expects its business scale to exceed a record 1 trillion yuan (US$150 billion) in 2026.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Mapping the AI startups making waves in Japan",
+    "summary": "Mapping Japan's AI sector: Key players, top investors, and funding insights in one report.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Razorpay Rize unveils AI company registration tool in India",
+    "summary": "Rize, Razorpay's startup initiative, has helped incorporate more than 20,000 companies.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/razorpay-taps-claude-build-ai-payment-agents"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+    "summary": "The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "China warns US against bills restricting chip and remote compute access",
+    "summary": "China warned against the US passing legislation that targets its access to advanced chips and technology, saying it would respond with countermeasures. The warning comes in response to a defense bill making its way through Congress that includes several provisions meant to restrict China's access to American chips and ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/singapore-semiconductor-startup-nexstrom-lands-12m-seed"
+    "url": "https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Kokusai eyes new South Korean plant as Tokyo Electron expands R&D",
+    "summary": "Japan's Kokusai Electric is considering building a new factory in South Korea, while Tokyo Electron (TEL) is expanding its research operations near SK Hynix's Yongin semiconductor cluster as South Korean memory chipmakers ramp up investment to meet AI demand.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261211VL213/tokyo-electron-kokusai-plant-sk-hynix-equipment.html"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "US, China each have an Achilles' heel in the race to dominate AI",
+    "summary": "US, China each have an Achilles' heel in the race to dominate AI",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai"
   },
   {
     "date": "2026-12-12",

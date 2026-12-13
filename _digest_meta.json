@@ -1,31 +1,37 @@
 {
   "date": "2026-12-13",
-  "count": 4,
+  "count": 7,
   "sources": [
     "DigiTimes",
+    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-13-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Taiyo Yuden targets AI MLCC demand with new Malaysia plant slated for FY28",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD233/demand-taiyo-yuden-mlcc-plant-2026.html"
-    },
-    {
-      "title": "DDI firms post November 2026 revenue growth on base effects as outlook remains tough",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD230/revenue-2026-driver-ic-ddi-growth.html"
-    },
-    {
-      "title": "Macroblock targets scale-up AI optical communications, LED display growth by 2027",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD221/display-macroblock-2027-communications-growth.html"
-    },
-    {
-      "title": "Taiwan\u2019s ITRI, Singapore\u2019s Nexstrom test 2D chipmaking",
+      "title": "Huawei\u2019s Ascend AI shipments exceed 1 million in 2026",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/singapore-semiconductor-startup-nexstrom-lands-12m-seed"
+      "url": "https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers"
+    },
+    {
+      "title": "Mapping the AI startups making waves in Japan",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups"
+    },
+    {
+      "title": "Razorpay Rize unveils AI company registration tool in India",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/razorpay-taps-claude-build-ai-payment-agents"
+    },
+    {
+      "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html"
+    },
+    {
+      "title": "China warns US against bills restricting chip and remote compute access",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html"
     }
   ],
   "source_stats": [
@@ -141,7 +147,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 7,
+      "relevant": 4,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -159,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -188,7 +194,7 @@
       "fetched": 36,
       "relevant": 14,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
