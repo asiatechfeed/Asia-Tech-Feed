@@ -1,37 +1,25 @@
 {
   "date": "2026-12-13",
-  "count": 7,
+  "count": 3,
   "sources": [
-    "DigiTimes",
-    "NikkeiAsia",
-    "TechAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-13-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Huawei\u2019s Ascend AI shipments exceed 1 million in 2026",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers"
-    },
-    {
-      "title": "Mapping the AI startups making waves in Japan",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups"
-    },
-    {
-      "title": "Razorpay Rize unveils AI company registration tool in India",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/razorpay-taps-claude-build-ai-payment-agents"
-    },
-    {
-      "title": "Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028",
+      "title": "Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html"
+      "url": "https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html"
     },
     {
-      "title": "China warns US against bills restricting chip and remote compute access",
+      "title": "DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html"
+      "url": "https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html"
+    },
+    {
+      "title": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html"
     }
   ],
   "source_stats": [
@@ -167,7 +155,7 @@
       "fetched": 50,
       "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -192,9 +180,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 14,
+      "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {

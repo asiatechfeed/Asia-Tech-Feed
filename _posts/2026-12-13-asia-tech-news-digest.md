@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 13, 2026"
-date: 2026-12-13 16:00:50 +0800
-articles_count: 7
-sources_count: 3
-sources: ["DigiTimes", "NikkeiAsia", "TechAsia"]
+date: 2026-12-13 20:59:54 +0800
+articles_count: 3
+sources_count: 1
+sources: ["DigiTimes"]
 csv_file: /assets/data/news-2026-12-13.tsv
-featured_title: "Huawei\u2019s Ascend AI shipments exceed 1 million in 2026"
-featured_url: "https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers"
-featured_source: "TechAsia"
-featured_summary: "Huawei expects its business scale to exceed a record 1 trillion yuan (US$150 billion) in 2026."
-featured_image: ""
+featured_title: "Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients"
+featured_url: "https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html"
+featured_source: "DigiTimes"
+featured_summary: "As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i"
+featured_image: "https://img.digitimes.com/newsshow/20261211pd225_files/2_2b.jpg"
 ---
 
 <table class="news-table">
@@ -27,59 +27,27 @@ featured_image: ""
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Huawei’s Ascend AI shipments exceed 1 million in 2026</span></td>
-  <td class="col-summary">Huawei expects its business scale to exceed a record 1 trillion yuan (US$150 billion) in 2026.</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients</span></td>
+  <td class="col-summary">As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/huawei-opens-10000npu-access-ai-developers" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Mapping the AI startups making waves in Japan</span></td>
-  <td class="col-summary">Mapping Japan's AI sector: Key players, top investors, and funding insights in one report.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/visual-story/mapping-japans-leading-ai-startups" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market</span></td>
+  <td class="col-summary">As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing layer counts can no longer satisfy all design constraints, forcing high-layer-count boards to integrate h</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Razorpay Rize unveils AI company registration tool in India</span></td>
-  <td class="col-summary">Rize, Razorpay's startup initiative, has helped incorporate more than 20,000 companies.</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand</span></td>
+  <td class="col-summary">As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/razorpay-taps-claude-build-ai-payment-agents" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Exclusive: RoboStrategy sees humanoid robots entering expansion phase in 2027, with deployments rising tenfold in 2028</span></td>
-  <td class="col-summary">The humanoid robotics industry is moving beyond technology demonstrations and proof-of-concept (POC) trials toward actual commercial deployment.</td>
-  <td class="col-tags"><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">China warns US against bills restricting chip and remote compute access</span></td>
-  <td class="col-summary">China warned against the US passing legislation that targets its access to advanced chips and technology, saying it would respond with countermeasures. The warning comes in response to a defense bill making its way through Congress that includes several provisions meant to restrict China's access to American chips and </td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Kokusai eyes new South Korean plant as Tokyo Electron expands R&D</span></td>
-  <td class="col-summary">Japan's Kokusai Electric is considering building a new factory in South Korea, while Tokyo Electron (TEL) is expanding its research operations near SK Hynix's Yongin semiconductor cluster as South Korean memory chipmakers ramp up investment to meet AI demand.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL213/tokyo-electron-kokusai-plant-sk-hynix-equipment.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">US, China each have an Achilles' heel in the race to dominate AI</span></td>
-  <td class="col-summary">US, China each have an Achilles' heel in the race to dominate AI</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
