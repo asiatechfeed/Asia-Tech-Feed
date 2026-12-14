@@ -1,25 +1,39 @@
 {
-  "date": "2026-12-13",
-  "count": 3,
+  "date": "2026-12-14",
+  "count": 8,
   "sources": [
-    "DigiTimes"
+    "CNA",
+    "DigiTimes",
+    "NikkeiAsia",
+    "SemiEng",
+    "TechAsia"
   ],
-  "post_file": "2026-12-13-asia-tech-news-digest.md",
+  "post_file": "2026-12-14-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html"
+      "title": "50 rising AI startups in Asia",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/50-rising-ai-startups-in-asia"
     },
     {
-      "title": "DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html"
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "source": "SemiEng",
+      "url": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/"
     },
     {
-      "title": "Kioxia boosts 2026 R&D spending 60% for agentic AI and SSD demand",
+      "title": "AI accelerators, server CPUs drive ABF substrate shortage beyond 2029",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html"
+      "url": "https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html"
+    },
+    {
+      "title": "Samsung Electronics reshapes HBM R&D, adds logic team for custom memory",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html"
+    },
+    {
+      "title": "DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html"
     }
   ],
   "source_stats": [
@@ -36,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 0,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -135,7 +149,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 4,
+      "relevant": 2,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -144,7 +158,7 @@
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 28,
+      "relevant": 27,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -153,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 6,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -180,9 +194,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 12,
+      "relevant": 13,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -198,9 +212,9 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     }
   ]
