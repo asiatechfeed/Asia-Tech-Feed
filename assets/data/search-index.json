@@ -1,138 +1,91 @@
 [
   {
     "date": "2026-12-14",
-    "title": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
-    "summary": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
+    "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+    "summary": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426"
+    "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
   },
   {
     "date": "2026-12-14",
-    "title": "Kling AI fuels SEA deep tech funding surge to $4.5b",
-    "summary": "Tracxn classified Kling AI as Singapore-based and said its US$3 billion series D round drove most of the increase.",
+    "title": "South Korea to launch free state-backed AI services",
+    "summary": "The ministry is launching the service with SK Telecom, KT, and Kakao, using domestically developed AI models.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/hong-kongs-kuaishou-eyes-2b-kling-ai-spinoff"
+    "url": "https://www.techinasia.com/sk-telecom-to-lead-south-koreas-ai-network-project"
   },
   {
     "date": "2026-12-14",
-    "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-    "summary": "The services will be available from Tuesday through apps and websites, as well as via phone, text messages, online messenger and television.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Samsung eyes stake in South Korean AI chipmaker Rebellions",
-    "summary": "Samsung Electronics is considering an equity investment of about US$200 million or more in South Korean AI chip designer Rebellions, seeking closer ties with a foundry customer whose processors combine advanced chip manufacturing, high-bandwidth memory (HBM), and packaging technologies.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics",
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "EverBot brings AI care robots from hospitals to homes",
-    "summary": "As healthcare becomes more decentralized and extends into the home, EverBot Technology has launched care robots targeting smart healthcare. The company expects to debut a home care robot in the second quarter of 2027, extending care services into patients' daily lives after they return home.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI",
-      "Automation"
-    ],
-    "url": "https://www.digitimes.com/news/a20261214PD225/healthcare-robot-medical-hospital-data.html"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Global aerospace supply chain recovery remains elusive as Taiwan firms seek new opportunities",
-    "summary": "Although global air travel demand has returned to pre-COVID-19 levels, Boeing and Airbus remain constrained by supply chain bottlenecks and are still working to accelerate aircraft deliveries. At least three years after the end of the pandemic, the disruption it caused across the aerospace industry has not subsided, re",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Logistics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261214PD223/supply-chain-demand-taiwan-recovery-aircraft.html"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "TrendForce: AI Will Continue to Reshape the Global Tech Landscape in 2027",
-    "summary": "Here are ten key technology trends that are expected to shape the broader technology sector in 2027. The post TrendForce: AI Will Continue to Reshape the Global Tech Landscape in 2027 appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.eetasia.com/trendforce-ai-will-continue-to-reshape-the-global-tech-landscape-in-2027/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Mobix Labs Wins Study Contract for W-band Beam-steering Chip",
-    "summary": "RaGE Systems will evaluate chip architecture and manufacturing processes for compact millimeter-wave antenna arrays operating at W-band frequencies. The post Mobix Labs Wins Study Contract for W-band Beam-steering Chip appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/mobix-labs-wins-study-contract-for-w-band-beam-steering-chip/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "Lattice Semiconductor Receives GSA’s Most Respected Public Company Award",
-    "summary": "The FPGA supplier receives its seventh Global Semiconductor Alliance award, highlighting industry recognition of its business performance. The post Lattice Semiconductor Receives GSA’s Most Respected Public Company Award appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.eetasia.com/lattice-semiconductor-receives-gsas-most-respected-public-company-award/"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "How Nvidia blew its KYC: an inside look",
-    "summary": "How did Nvidia botch its KYC so badly? An old conversation with someone in its inner circle sheds light on what the chipmaker was doing.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.techinasia.com/nvidia-blew-kyc"
-  },
-  {
-    "date": "2026-12-14",
-    "title": "OpenAI explores AI data center investments in India’s Telangana",
-    "summary": "OpenAI and the Telangana government plan to hold their next formal meeting in Davos.",
+    "title": "ElevenLabs opens Bengaluru office, deepens ties with Karnataka",
+    "summary": "More than 100,000 Indian businesses and creators use ElevenLabs' voice AI tools.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/openai-expands-aws-partnership-cyber-models-ai-tools"
+    "url": "https://www.techinasia.com/voice-ai-startup-elevenlabs-tops-500m-arr"
   },
   {
     "date": "2026-12-14",
-    "title": "AI payoffs, green transition shape France-Korea Tech Summit 2026",
-    "summary": "Artificial intelligence and industrial sustainability dominated talks among South Korean and French business and policy leaders in Seoul last week, wi",
-    "source": "KED Global",
-    "short": "KED",
+    "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
+    "summary": "Taiwan's drone industry is expanding rapidly, but intensifying competition and limited procurement demand are squeezing suppliers' margins. Against this backdrop, AbonMax is shifting from drone hardware and system integration toward AI models, computing infrastructure and software services, while targeting Southeast As",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "AI"
     ],
-    "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202610190009"
+    "url": "https://www.digitimes.com/news/a20261214PD224/taiwan-hardware-software-competition-market.html"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30%",
+    "summary": "Anthropic CEO Dario Amodei said that AI is already significantly speeding its own development, with the boost rising from roughly 5% two years earlier to between 20% and 30% six months ago. The figures, coming even from a company that positions itself as safety-conscious, show the large strides frontier labs are making",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261214VL219/anthropic-ceo-development-openai-2028.html"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Intel says 14A process yields are improving ahead of 2027 risk production",
+    "summary": "Intel said its 14A semiconductor manufacturing process is recording a sharp decline in defect density, with potential customers now evaluating capacity and delivery timelines ahead of risk production in 2027. The company expects 14A to enter volume production in 2028 as it expands its foundry business and prepares to u",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261214PD236/intel-production-2027-capacity-manufacturing.html"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist",
+    "summary": "Legal exposure, vendor control and offshore chip production continue to challenge global ambitions for digital autonomy. The post Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.eetasia.com/gartner-questions-sovereignty-claims-as-foreign-tech-dependencies-persist/"
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Israeli AI agent firm Wonderful hits $125m ARR in 15 months",
+    "summary": "Wonderful started out focusing on voice AI for non-English customer service.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/firing-fast-is-the-secret-to-building-top-sales-teams"
   },
   {
     "date": "2026-12-13",

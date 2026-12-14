@@ -1,39 +1,38 @@
 {
   "date": "2026-12-14",
-  "count": 12,
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "KED",
     "TechAsia"
   ],
   "post_file": "2026-12-14-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Japan data centre demand set to double by 2030 amid AI boom, JLL says",
+      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/japan-data-centre-demand-set-double-2030-amid-ai-boom-jll-says-6714426"
+      "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
     },
     {
-      "title": "Kling AI fuels SEA deep tech funding surge to $4.5b",
+      "title": "South Korea to launch free state-backed AI services",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/hong-kongs-kuaishou-eyes-2b-kling-ai-spinoff"
+      "url": "https://www.techinasia.com/sk-telecom-to-lead-south-koreas-ai-network-project"
     },
     {
-      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/south-korea-launch-free-ai-service-chatgpt-6714296"
+      "title": "ElevenLabs opens Bengaluru office, deepens ties with Karnataka",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/voice-ai-startup-elevenlabs-tops-500m-arr"
     },
     {
-      "title": "Samsung eyes stake in South Korean AI chipmaker Rebellions",
+      "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html"
+      "url": "https://www.digitimes.com/news/a20261214PD224/taiwan-hardware-software-competition-market.html"
     },
     {
-      "title": "EverBot brings AI care robots from hospitals to homes",
+      "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30%",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261214PD225/healthcare-robot-medical-hospital-data.html"
+      "url": "https://www.digitimes.com/news/a20261214VL219/anthropic-ceo-development-openai-2028.html"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -151,14 +150,14 @@
       "fetched": 10,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 54,
-      "relevant": 36,
+      "fetched": 71,
+      "relevant": 50,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +166,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 6,
+      "relevant": 5,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -178,7 +177,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -212,7 +211,7 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
