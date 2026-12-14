@@ -1,4 +1,81 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-13T13:00:44+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 13, 2026</title><link href="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 13, 2026" /><published>2026-12-13T12:59:54+00:00</published><updated>2026-12-13T12:59:54+00:00</updated><id>https://asiatechfeed.com/2026/12/13/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-14T00:02:42+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 14, 2026</title><link href="https://asiatechfeed.com/2026/12/14/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 14, 2026" /><published>2026-12-14T00:02:08+00:00</published><updated>2026-12-14T00:02:08+00:00</updated><id>https://asiatechfeed.com/2026/12/14/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/14/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">50 rising AI startups in Asia</span></td>
+  <td class="col-summary">These AI startups have a shot at becoming the next big thing.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/50-rising-ai-startups-in-asia" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">SemiEng</span></td>
+  <td class="col-title"><span class="article-title">The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)</span></td>
+  <td class="col-summary">Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to </td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">AI accelerators, server CPUs drive ABF substrate shortage beyond 2029</span></td>
+  <td class="col-summary">Global demand for AI computing infrastructure is sweeping through the technology industry, with orders from Nvidia, AMD, Google, Amazon Web Services (AWS) and other major cloud service providers (CSPs) rapidly turning the Ajinomoto Build-Up (ABF) substrate market from oversupply to shortage. The supply chain expects th</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD235/demand-abf-substrate-infrastructure-capacity-supply-chain.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Samsung Electronics reshapes HBM R&amp;D, adds logic team for custom memory</span></td>
+  <td class="col-summary">Samsung Electronics is continuing to reorganize its high-bandwidth memory (HBM) research and development structure, moving from a dedicated team in 2024 and integration into its DRAM design organization in 2025 to the creation of a separate logic development team in 2026. The changes gradually extend its focus from res</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD237/samsung-hbm-development-dram-design.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC</span></td>
+  <td class="col-summary">In the latest episode of Luke's Talkroom , the podcast hosted by DIGITIMES senior analyst Luke Lin, Lin looks at how the storm over Nvidia's congressional hearings is hitting Taiwan's stock market and AI supply chain, and why Taiwan is taking more of the damage than its neighbours. He also gives an update on Intel's EM</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD229/nvidia-taiwan-digitimes-tsmc-supply-chain.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Green energy requirement for new Singapore data centres helps, but does not make them sustainable: Experts</span></td>
+  <td class="col-summary">Four data centre operators must source at least half of their new capacity from low-carbon energy, but cooling, equipment and fuel supply chains also shape the environmental toll.</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">SoftBank's surging credit risks put its AI bet under scrutiny</span></td>
+  <td class="col-summary">SoftBank's surging credit risks put its AI bet under scrutiny</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/trading-asia/softbank-s-surging-credit-risks-put-its-ai-bet-under-scrutiny" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">US and India should invest together to break China's grip on supply chains</span></td>
+  <td class="col-summary">US and India should invest together to break China's grip on supply chains</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/opinion/us-and-india-should-invest-together-to-break-china-s-grip-on-supply-chains" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia 50 rising AI startups in Asia These AI startups have a shot at becoming the next big thing. AI Read 2 SemiEng The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford) Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU.” Abstract excerpt “Large Language Models (LLMs) have outgrown the memory of the GPUs that serve them, with recent Mixture-of-Experts (MoE) models requiring up to Semiconductor Read 3 DigiTimes AI accelerators, server CPUs drive ABF substrate shortage beyond 2029 Global demand for AI computing infrastructure is sweeping through the technology industry, with orders from Nvidia, AMD, Google, Amazon Web Services (AWS) and other major cloud service providers (CSPs) rapidly turning the Ajinomoto Build-Up (ABF) substrate market from oversupply to shortage. The supply chain expects th AILogistics Read 4 DigiTimes Samsung Electronics reshapes HBM R&amp;D, adds logic team for custom memory Samsung Electronics is continuing to reorganize its high-bandwidth memory (HBM) research and development structure, moving from a dedicated team in 2024 and integration into its DRAM design organization in 2025 to the creation of a separate logic development team in 2026. The changes gradually extend its focus from res Electronics Read 5 DigiTimes DIGITIMES Insight: Nvidia storm hits Taiwan, not TSMC In the latest episode of Luke's Talkroom , the podcast hosted by DIGITIMES senior analyst Luke Lin, Lin looks at how the storm over Nvidia's congressional hearings is hitting Taiwan's stock market and AI supply chain, and why Taiwan is taking more of the damage than its neighbours. He also gives an update on Intel's EM AILogistics Read 6 CNA Green energy requirement for new Singapore data centres helps, but does not make them sustainable: Experts Four data centre operators must source at least half of their new capacity from low-carbon energy, but cooling, equipment and fuel supply chains also shape the environmental toll. Logistics Read 7 NikkeiAsia SoftBank's surging credit risks put its AI bet under scrutiny SoftBank's surging credit risks put its AI bet under scrutiny AI Read 8 NikkeiAsia US and India should invest together to break China's grip on supply chains US and India should invest together to break China's grip on supply chains Logistics Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 13, 2026</title><link href="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 13, 2026" /><published>2026-12-13T12:59:54+00:00</published><updated>2026-12-13T12:59:54+00:00</updated><id>https://asiatechfeed.com/2026/12/13/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -619,113 +696,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261201PD228/2027-digitimes-2024-amazon-market.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes SiPearl, Axelera AI unveil European-designed AI server France's SiPearl and Eindhoven-based Axelera AI have launched what they describe as Europe's first sovereign AI-dedicated server. It pairs SiPearl's Rhea1 CPU with Axelera's Europa accelerator, and the companies say first deliveries will happen within days. AI Read 2 DigiTimes Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency As AI data center power consumption continues to rise, the industry's focus on controlling energy use has expanded from chips and signals to power delivery. JJ Chen, an analyst at DIGITIMES, said at Tech Forum 2027 that 800V high-voltage direct current (HVDC) architecture aims to raise data center energy efficiency fro AISemiconductor Read 3 DigiTimes DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups Personal AI devices, which disappointed the market in 2024 with products such as the Humane AI Pin and the Rabbit R1, are set to make a comeback in 2027, this time led by large technology companies rather than startups, according to DIGITIMES. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 04, 2026</title><link href="https://asiatechfeed.com/2026/12/04/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 04, 2026" /><published>2026-12-04T08:01:04+00:00</published><updated>2026-12-04T08:01:04+00:00</updated><id>https://asiatechfeed.com/2026/12/04/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/04/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">This startup builds AI characters that remember your life</span></td>
-  <td class="col-summary">With 18,000 users in eight months, Murmur is testing whether AI-generated voice companions can address modern loneliness.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/startup-builds-ai-characters-remember-life" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">IPC vendors transition into full solution providers to target AI robot market</span></td>
-  <td class="col-summary">Physical AI applications—including AMR/AGV and other robots for various settings—have rapidly advanced with developments in AI technology. In turn, they have driven increasing demand for AI computing and motion control. With the increasing diversification of robotics applications, DIGITIMES has found that industrial PC</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203PD225/ipc-physical-ai-robot-software-industrial.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">ATEN AI racks target enterprise-built compute as volume ramp awaits new plant</span></td>
-  <td class="col-summary">Driven by growing demand for enterprise IT architecture management and expanding project-based business, global smart control solutions provider ATEN International reported self-calculated consolidated revenue of NT$4.558 billion (US$138.2 million) for January-October 2026, up NT$557 million, or 13.9%, year-over-year, </td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261203PD241/demand-growth-plant-2026-management.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">EMS, ODM revenue to top US$2 trillion by 2030</span></td>
-  <td class="col-summary">Global revenue at electronics manufacturing services (EMS) providers and original design manufacturers (ODMs) is projected to exceed US$2 trillion by 2030, driven largely by the expansion of cloud and artificial intelligence (AI) infrastructure.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261204PD214/revenue-2030-ems-electronics-market.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation</span></td>
-  <td class="col-summary">EE Awards Asia 2026 recognizes electronics innovation, bringing industry leaders together to celebrate technological achievements and collaboration. The post EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/ee-awards-asia-2026-celebrates-excellence-in-electronics-innovation/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">How the Nvidia scandal exposes Chinese access to US chips</span></td>
-  <td class="col-summary">Washington bans the export of Nvidia's most powerful GPUs to China, citing national security concerns, as advanced AI has military applications.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/nvidia-scandal-exposes-china-access-us-chips-6604111" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform</span></td>
-  <td class="col-summary">Jointly developed optical engines support multiple OCI-MSA generations and 200Gbps wavelengths for next-generation AI interconnects. The post Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/ayar-labs-mediatek-tape-out-optical-engines-on-tsmcs-coupe-platform/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Taiwan’s LOT Alliance Extends Patent Protection Through Global Network</span></td>
-  <td class="col-summary">Partnership with LOT Network gives Taiwanese semiconductor and electronics companies broader protection against patent litigation by non-practicing entities. The post Taiwan’s LOT Alliance Extends Patent Protection Through Global Network appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">How US chip curbs turn Asia’s pain into America’s gain</span></td>
-  <td class="col-summary">Chips restrictions, wary lenders, and US rivals are moving in. Can Asia's homegrown neoclouds survive Washington's new chip rules?</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/chip-curbs-turn-asias-pain-americas-gain" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Meta expands AI disclosure rules to realistic images</span></td>
-  <td class="col-summary">Creators must disclose content that could reasonably be mistaken for a real photo, video, or audio recording.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/meta-openai-nvidia-may-face-tougher-us-oversight" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Chinese tech giants pitch AI surveillance tools to global police</span></td>
-  <td class="col-summary">Chinese tech giants pitch AI surveillance tools to global police</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/china-tech/chinese-tech-giants-pitch-ai-surveillance-tools-to-global-police" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan's Terumo takes on medtech giants with blood vessel imaging</span></td>
-  <td class="col-summary">Japan's Terumo takes on medtech giants with blood vessel imaging</td>
-  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/health-care/japan-s-terumo-takes-on-medtech-giants-with-blood-vessel-imaging" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia This startup builds AI characters that remember your life With 18,000 users in eight months, Murmur is testing whether AI-generated voice companions can address modern loneliness. AI Read 2 DigiTimes IPC vendors transition into full solution providers to target AI robot market Physical AI applications—including AMR/AGV and other robots for various settings—have rapidly advanced with developments in AI technology. In turn, they have driven increasing demand for AI computing and motion control. With the increasing diversification of robotics applications, DIGITIMES has found that industrial PC AIAutomation Read 3 DigiTimes ATEN AI racks target enterprise-built compute as volume ramp awaits new plant Driven by growing demand for enterprise IT architecture management and expanding project-based business, global smart control solutions provider ATEN International reported self-calculated consolidated revenue of NT$4.558 billion (US$138.2 million) for January-October 2026, up NT$557 million, or 13.9%, year-over-year, AI Read 4 DigiTimes EMS, ODM revenue to top US$2 trillion by 2030 Global revenue at electronics manufacturing services (EMS) providers and original design manufacturers (ODMs) is projected to exceed US$2 trillion by 2030, driven largely by the expansion of cloud and artificial intelligence (AI) infrastructure. ElectronicsAI Read 5 EETAsia EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation EE Awards Asia 2026 recognizes electronics innovation, bringing industry leaders together to celebrate technological achievements and collaboration. The post EE Awards Asia 2026 Celebrates Excellence in Electronics Innovation appeared first on EE Times Asia . Electronics Read 6 CNA How the Nvidia scandal exposes Chinese access to US chips Washington bans the export of Nvidia's most powerful GPUs to China, citing national security concerns, as advanced AI has military applications. AISemiconductor Read 7 EETAsia Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform Jointly developed optical engines support multiple OCI-MSA generations and 200Gbps wavelengths for next-generation AI interconnects. The post Ayar Labs, MediaTek Tape Out Optical Engines on TSMC’s COUPE Platform appeared first on EE Times Asia . AI Read 8 EETAsia Taiwan’s LOT Alliance Extends Patent Protection Through Global Network Partnership with LOT Network gives Taiwanese semiconductor and electronics companies broader protection against patent litigation by non-practicing entities. The post Taiwan’s LOT Alliance Extends Patent Protection Through Global Network appeared first on EE Times Asia . SemiconductorElectronics Read 9 TechAsia How US chip curbs turn Asia’s pain into America’s gain Chips restrictions, wary lenders, and US rivals are moving in. Can Asia's homegrown neoclouds survive Washington's new chip rules? Semiconductor Read 10 TechAsia Meta expands AI disclosure rules to realistic images Creators must disclose content that could reasonably be mistaken for a real photo, video, or audio recording. AI Read 11 NikkeiAsia Chinese tech giants pitch AI surveillance tools to global police Chinese tech giants pitch AI surveillance tools to global police AI Read 12 NikkeiAsia Japan's Terumo takes on medtech giants with blood vessel imaging Japan's Terumo takes on medtech giants with blood vessel imaging Pharmaceutical Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes SiPearl, Axelera AI unveil European-designed AI server France's SiPearl and Eindhoven-based Axelera AI have launched what they describe as Europe's first sovereign AI-dedicated server. It pairs SiPearl's Rhea1 CPU with Axelera's Europa accelerator, and the companies say first deliveries will happen within days. AI Read 2 DigiTimes Tech Forum 2027: 800V HVDC rises as SiC and GaN target 92% data center efficiency As AI data center power consumption continues to rise, the industry's focus on controlling energy use has expanded from chips and signals to power delivery. JJ Chen, an analyst at DIGITIMES, said at Tech Forum 2027 that 800V high-voltage direct current (HVDC) architecture aims to raise data center energy efficiency fro AISemiconductor Read 3 DigiTimes DIGITIMES Insights: Personal AI devices set for 2027 comeback as Big Tech takes over from startups Personal AI devices, which disappointed the market in 2024 with products such as the Humane AI Pin and the Rabbit R1, are set to make a comeback in 2027, this time led by large technology companies rather than startups, according to DIGITIMES. AI Read]]></summary></entry></feed>
