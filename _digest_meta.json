@@ -1,40 +1,39 @@
 {
-  "date": "2026-12-15",
-  "count": 15,
+  "date": "2026-12-16",
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "KED",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-15-asia-tech-news-digest.md",
+  "post_file": "2026-12-16-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Troubled cop put drug in waitress' drink, gets jail after she spots it",
+      "title": "New York Times signs expanded AI content deal with Google",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/cop-drug-waitress-drink-jail-6716976"
+      "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
     },
     {
-      "title": "Real-time storefront personalization layer secures funding",
+      "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
+    },
+    {
+      "title": "Chinese chipmaker Hygon unveils AI chip as US curbs Nvidia",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/realtime-storefront-personalization-layer-secures-funding"
+      "url": "https://www.techinasia.com/global-investors-eye-chinese-ai-over-wall-street-bubble-fears"
     },
     {
-      "title": "Anthropic lets users build their own phone widgets with Claude",
+      "title": "Taiwanese IC design firms target physical AI with chips for drones, care, robots",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261215VL212/claude-anthropic-android-apps-asia.html"
+      "url": "https://www.digitimes.com/news/a20261215PD218/ic-design-drones-electronics-healthcare-robot-2026.html"
     },
     {
-      "title": "Nvidia pauses China shipments of export-compliant AI chips",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/nvidia-agreed-tech-china-deal-nod"
-    },
-    {
-      "title": "Nvidia offers Amazon up to a year to pay for AI chips, FT reports",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876"
+      "title": "Perplexity hits US$35 billion valuation with Nvidia backing",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261215VL217/nvidia-revenue-funding-startup-technology.html"
     }
   ],
   "source_stats": [
@@ -51,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -152,14 +151,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 48,
-      "relevant": 37,
+      "fetched": 60,
+      "relevant": 45,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -170,7 +169,7 @@
       "fetched": 50,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -179,7 +178,7 @@
       "fetched": 20,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -213,7 +212,7 @@
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
