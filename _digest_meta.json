@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-14",
-  "count": 8,
+  "date": "2026-12-15",
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-14-asia-tech-news-digest.md",
+  "post_file": "2026-12-15-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows",
+      "title": "China's AI chip startups face survival test as SMIC co-founder urges integrated approach",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html"
+    },
+    {
+      "title": "Qualcomm, MediaTek chip price hikes could boost Samsung's Exynos",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261214VL217/samsung-mediatek-exynos-qualcomm-chips.html"
+    },
+    {
+      "title": "China's 0.1nm X-ray chip tool is a yield play, not a spy machine",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261214VL215/shanghai-metrology-chips-gaa.html"
+    },
+    {
+      "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+      "url": "https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211"
     },
     {
-      "title": "South Korea to launch free state-backed AI services",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/sk-telecom-to-lead-south-koreas-ai-network-project"
-    },
-    {
-      "title": "ElevenLabs opens Bengaluru office, deepens ties with Karnataka",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/voice-ai-startup-elevenlabs-tops-500m-arr"
-    },
-    {
-      "title": "Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261214PD224/taiwan-hardware-software-competition-market.html"
-    },
-    {
-      "title": "Anthropic CEO: AI models already speeding their own development by 20% to 30%",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261214VL219/anthropic-ceo-development-openai-2028.html"
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156"
     }
   ],
   "source_stats": [
@@ -49,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -150,14 +150,14 @@
       "fetched": 10,
       "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 71,
-      "relevant": 50,
+      "fetched": 35,
+      "relevant": 26,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 5,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -195,7 +195,7 @@
       "fetched": 36,
       "relevant": 14,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
