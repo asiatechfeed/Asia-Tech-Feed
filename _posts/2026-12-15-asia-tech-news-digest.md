@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 15, 2026"
-date: 2026-12-15 08:01:34 +0800
-articles_count: 10
-sources_count: 4
-sources: ["CNA", "DigiTimes", "NikkeiAsia", "TechAsia"]
+date: 2026-12-15 16:01:00 +0800
+articles_count: 15
+sources_count: 6
+sources: ["CNA", "DigiTimes", "EETAsia", "KED", "NikkeiAsia", "TechAsia"]
 csv_file: /assets/data/news-2026-12-15.tsv
-featured_title: "China's AI chip startups face survival test as SMIC co-founder urges integrated approach"
-featured_url: "https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html"
-featured_source: "DigiTimes"
-featured_summary: "Only two or three of China's AI chip startups may survive over the next five years, according to Zhifeng Xie, a co-founder and former vice president of Semiconductor Manufacturing International Corp. (SMIC). His warning comes as three of China's listed AI accelerator designers generated CNY9.06 billion (US$1.4 billion)"
-featured_image: "https://img.digitimes.com/newsshow/20261214vl221_files/1_b.jpg"
+featured_title: "Troubled cop put drug in waitress' drink, gets jail after she spots it"
+featured_url: "https://www.channelnewsasia.com/singapore/cop-drug-waitress-drink-jail-6716976"
+featured_source: "CNA"
+featured_summary: "When the woman discovered the pill, the police officer assured her that he would handle it and got her to hand it over."
+featured_image: "https://dam.mediacorp.sg/image/upload/s--fdT9uDsZ--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/15/istock-637104872.jpg?itok=qK-NmaQ6"
 ---
 
 <table class="news-table">
@@ -27,83 +27,123 @@ featured_image: "https://img.digitimes.com/newsshow/20261214vl221_files/1_b.jpg"
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">China's AI chip startups face survival test as SMIC co-founder urges integrated approach</span></td>
-  <td class="col-summary">Only two or three of China's AI chip startups may survive over the next five years, according to Zhifeng Xie, a co-founder and former vice president of Semiconductor Manufacturing International Corp. (SMIC). His warning comes as three of China's listed AI accelerator designers generated CNY9.06 billion (US$1.4 billion)</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261214VL221/ai-chip-smic-manufacturing-design-president.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Troubled cop put drug in waitress' drink, gets jail after she spots it</span></td>
+  <td class="col-summary">When the woman discovered the pill, the police officer assured her that he would handle it and got her to hand it over.</td>
+  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/cop-drug-waitress-drink-jail-6716976" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Qualcomm, MediaTek chip price hikes could boost Samsung's Exynos</span></td>
-  <td class="col-summary">Prices for Qualcomm and MediaTek's latest flagship smartphone chips have risen about 20% from the previous generation, according to Counterpoint Research, giving Samsung Electronics more reason to use its own Exynos processors as higher component costs squeeze handset margins.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261214VL217/samsung-mediatek-exynos-qualcomm-chips.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Real-time storefront personalization layer secures funding</span></td>
+  <td class="col-summary">Gigit.ai uses a multi-agent AI architecture to dynamically adjust landing page text and images to match incoming ad traffic in real time.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/realtime-storefront-personalization-layer-secures-funding" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">China's 0.1nm X-ray chip tool is a yield play, not a spy machine</span></td>
-  <td class="col-summary">The Shanghai Advanced Research Institute (SARI), part of the Chinese Academy of Sciences, has measured nanoscale structures buried under metal without cutting the chip open. Its critical-dimension small-angle X-ray scattering (CD-SAXS) system achieved a best-case precision of ±0.1 nanometer, or one ångström, in accepta</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261214VL215/shanghai-metrology-chips-gaa.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Anthropic lets users build their own phone widgets with Claude</span></td>
+  <td class="col-summary">Anthropic has released a feature that lets users build custom Home Screen widgets by describing them to its AI assistant, Claude. The release moves Claude beyond the chat window and onto the phone screens people check many times a day.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL212/claude-anthropic-android-apps-asia.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Florida joins states investigating Meta's Muse AI agent over privacy concerns</span></td>
-  <td class="col-summary">Florida joins states investigating Meta's Muse AI agent over privacy concerns</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-6716211" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Nvidia pauses China shipments of export-compliant AI chips</span></td>
+  <td class="col-summary">Nvidia shifted to lower-performance products for China after the US tightened controls on advanced chip exports in 2022 on national security grounds.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-agreed-tech-china-deal-nod" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Cloudflare signs $8.6 billion AI deal, raises revenue forecasts</span></td>
-  <td class="col-summary">Cloudflare signs $8.6 billion AI deal, raises revenue forecasts</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-6716156" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Nvidia offers Amazon up to a year to pay for AI chips, FT reports</span></td>
+  <td class="col-summary">Nvidia offers Amazon up to a year to pay for AI chips, FT reports</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Commentary: From smart glasses to wireless earphones, AI cheating forces South Korea to redesign national exams</span></td>
-  <td class="col-summary">The cheating crisis is forcing South Korea to revisit what exams measure and reward, and how results affect students’ educational opportunities, says an academic.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/commentary/ai-cheating-south-korea-national-exam-suneung-smart-glasses-6714736" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">LG Display to unveil 'robot face' display for humanoid robots at CES 2027</span></td>
+  <td class="col-summary">South Korean panel maker LG Display will show what it calls the world's first "real-face" display for humanoid robots at CES 2027 in Las Vegas next month, as it expands into display technology for robots and future mobility.</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL218/lg-display-display-robot-panel-ces.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">‘It’s no longer bullshit’: how AI found its way into the lab</span></td>
-  <td class="col-summary">Over the last few years, AI and science didn’t mix well in the lab. But firms like Lila Science and Chemify are changing that paradigm.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/longer-bullshit-ai-lab" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Advantest plans to double AI chip testing capacity as demand accelerates</span></td>
+  <td class="col-summary">Japanese semiconductor testing equipment maker Advantest plans to expand annual production capacity for system-on-chip (SoC) testing equipment from more than 5,000 units in October 2026 to 10,000 units in 2027, with a longer-term target of 20,000 units, said CEO Douglas Lefever. He outlined the capacity strategy on Dec</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215PD216/advantest-testing-demand-soc-capacity.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">South Korea's SK Hynix to build first-ever Japan chip fab</span></td>
-  <td class="col-summary">South Korea's SK Hynix to build first-ever Japan chip fab</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-first-ever-japan-chip-fab" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey</span></td>
+  <td class="col-summary">Economists also raised their growth forecast for 2026 to 6 per cent, while lowering inflation forecasts for both this year and next.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Predictability, wealth and tech suppliers: Europe offers Asia AI hedge</span></td>
-  <td class="col-summary">Predictability, wealth and tech suppliers: Europe offers Asia AI hedge</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Google rolls out free Gemini Agent to run tasks across apps</span></td>
+  <td class="col-summary">Google said the AI agent can call businesses to ask about stock and get quotes.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/opinion/predictability-wealth-and-tech-suppliers-europe-offers-asia-ai-hedge" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-test-gemini-assistant-admob-app-developers" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack</span></td>
+  <td class="col-summary">MKS integrates materials, laser, plating and vacuum technologies to address precision, yield and reliability challenges across AI semiconductor manufacturing. The post Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/enabling-ai-and-hpc-manufacturing-in-the-apac-region-precision-across-the-interconnect-stack/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition</span></td>
+  <td class="col-summary">The wireless SoC integrates an NPU for on-device machine learning in battery-powered wearables, sensors and connected devices. The post Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/nordic-semiconductors-nrf54lm20b-wins-ces-2027-innovation-award-recognition/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">12</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia</span></td>
+  <td class="col-summary">AI demand and rising memory prices drove semiconductor revenue to $521.2 billion in third-quarter 2026, according to Omdia. The post Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/global-semiconductor-revenue-forecast-to-approach-2t-in-2026-says-omdia/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">13</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT</span></td>
-  <td class="col-summary">Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT</td>
+  <td class="col-title"><span class="article-title">Intel works with Japan's Toray to solve chip-packaging bottleneck</span></td>
+  <td class="col-summary">Intel works with Japan's Toray to solve chip-packaging bottleneck</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">14</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Panasonic scraps planned listing by US supply chain unit Blue Yonder</span></td>
+  <td class="col-summary">Panasonic scraps planned listing by US supply chain unit Blue Yonder</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/ipo/panasonic-scraps-planned-listing-by-us-supply-chain-unit-blue-yonder" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">15</td>
+  <td class="col-source"><span class="source-badge">KED</span></td>
+  <td class="col-title"><span class="article-title">US stocks in dot-com-style bubble; AI faces reality check</span></td>
+  <td class="col-summary">US stocks are showing signs of a speculative bubble comparable to the dot-com boom of 1999 and 2000, although that does not necessarily mean the marke</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/cio-roundtable/newsView/ked202611120004" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
