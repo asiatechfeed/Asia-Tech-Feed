@@ -1,40 +1,37 @@
 {
   "date": "2026-12-16",
-  "count": 14,
+  "count": 7,
   "sources": [
-    "CNA",
     "DigiTimes",
-    "EETAsia",
     "KED",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-16-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "ByteDance debuts Seedance 2.6 alongside new AI models",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/bytedances-doubao-ai-model-usage-rises-over-10x"
-    },
-    {
-      "title": "UMC, Singapore\u2019s Silicon Box team up on AI chip packaging",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/whats-stopping-asias-chip-makers-nvidia"
-    },
-    {
-      "title": "Oracle outlook draws cautious optimism from supply chain",
+      "title": "UMC, Silicon Box demonstrate panel-level packaging platform for AI chips",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216PD231/oracle-supply-chain-cash-flow-earnings.html"
+      "url": "https://www.digitimes.com/news/a20261216VL225.html"
     },
     {
-      "title": "AI memory boom could peak as supply growth drives 2028 price decline",
+      "title": "SK Hynix's new NAND could cut read energy by 32%",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216PD227/price-2028-growth-dram-omdia.html"
+      "url": "https://www.digitimes.com/news/a20261215VL224/sk-hynix-nand-data-ieee-production.html"
     },
     {
-      "title": "Iris Koh loses defamation suit against vaccine injury Telegram group founder",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/iris-koh-defamation-vaccine-injury-telegram-beatrice-choong-6719421"
+      "title": "STMicroelectronics inks multibillion AWS laser chip deal",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/aws-partners-with-european-chipmaker-for-data-center-chips"
+    },
+    {
+      "title": "What Trump's defense of Jensen signals for Lutnick, chip industry",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261216VL220/donald-trump-nvidia-president-g20-chips.html"
+    },
+    {
+      "title": "Series SEA: Who\u2019s investing in the region\u2019s AI startups?",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/top-sea-investors-ai"
     }
   ],
   "source_stats": [
@@ -51,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 5,
+      "relevant": 0,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
@@ -152,14 +149,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 58,
-      "relevant": 49,
+      "fetched": 71,
+      "relevant": 61,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,16 +165,16 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "KED",
       "name": "KED Global",
       "fetched": 20,
-      "relevant": 4,
+      "relevant": 5,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
@@ -195,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 17,
+      "relevant": 16,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
