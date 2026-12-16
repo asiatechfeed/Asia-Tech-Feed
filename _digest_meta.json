@@ -1,39 +1,38 @@
 {
   "date": "2026-12-16",
-  "count": 12,
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-16-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "New York Times signs expanded AI content deal with Google",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016"
-    },
-    {
-      "title": "Oracle shares jump as cloud growth, funding plans calm AI payoff concerns",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011"
-    },
-    {
-      "title": "Chinese chipmaker Hygon unveils AI chip as US curbs Nvidia",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/global-investors-eye-chinese-ai-over-wall-street-bubble-fears"
-    },
-    {
-      "title": "Taiwanese IC design firms target physical AI with chips for drones, care, robots",
+      "title": "Commodity DRAM prices could fall 12% in 2028, Omdia says",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261215PD218/ic-design-drones-electronics-healthcare-robot-2026.html"
+      "url": "https://www.digitimes.com/news/a20261215VL225/dram-2028-omdia-2027-2026.html"
     },
     {
-      "title": "Perplexity hits US$35 billion valuation with Nvidia backing",
+      "title": "Analysis: Washington saved Nvidia's CEO, but can it shield the AI supply chain from its own chip crackdown?",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261215VL217/nvidia-revenue-funding-startup-technology.html"
+      "url": "https://www.digitimes.com/news/a20261215VL220/nvidia-supply-chain-infrastructure-jensen-huang-demand.html"
+    },
+    {
+      "title": "Hygon samples its DCU-4G AI chip in China, with sales still to come",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261215VL215/it-training-hardware-launch-accelerator.html"
+    },
+    {
+      "title": "TI\u2019s Award-winning Chips Address Power Density, Edge AI and Automotive Sensing",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/tis-award-winning-chips-address-power-density-edge-ai-and-automotive-sensing/"
+    },
+    {
+      "title": "\u2018Not moving fast enough\u2019: PM Wong flags concern at speed in creating value from AI",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/pm-lawrence-wong-ai-g20-summit-6718801"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
-      "sponsored_skipped": 0,
-      "published": 2,
+      "relevant": 3,
+      "sponsored_skipped": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -157,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 60,
-      "relevant": 45,
+      "fetched": 35,
+      "relevant": 27,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -169,7 +168,7 @@
       "fetched": 50,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
@@ -196,7 +195,7 @@
       "fetched": 36,
       "relevant": 12,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
