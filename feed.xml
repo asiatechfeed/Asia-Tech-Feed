@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-15T19:18:32+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 16, 2026</title><link href="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 16, 2026" /><published>2026-12-15T19:17:42+00:00</published><updated>2026-12-15T19:17:42+00:00</updated><id>https://asiatechfeed.com/2026/12/15/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-16T00:04:16+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 16, 2026</title><link href="https://asiatechfeed.com/2026/12/16/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 16, 2026" /><published>2026-12-16T00:03:32+00:00</published><updated>2026-12-16T00:03:32+00:00</updated><id>https://asiatechfeed.com/2026/12/16/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/16/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -12,102 +12,70 @@
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">New York Times signs expanded AI content deal with Google</span></td>
-  <td class="col-summary">New York Times signs expanded AI content deal with Google</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/new-york-times-signs-expanded-ai-content-deal-google-6718016" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Commodity DRAM prices could fall 12% in 2028, Omdia says</span></td>
+  <td class="col-summary">Commodity DRAM prices could fall 12% in 2028, and another 30% in 2029 as memory chipmakers expand production and growth in artificial intelligence infrastructure spending slows, according to market research firm Omdia.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL225/dram-2028-omdia-2027-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Oracle shares jump as cloud growth, funding plans calm AI payoff concerns</span></td>
-  <td class="col-summary">Oracle shares jump as cloud growth, funding plans calm AI payoff concerns</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/oracle-shares-jump-cloud-growth-funding-plans-calm-ai-payoff-concerns-6718011" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Analysis: Washington saved Nvidia's CEO, but can it shield the AI supply chain from its own chip crackdown?</span></td>
+  <td class="col-summary">The extraordinary extent of Washington's intervention in Jensen Huang's reinstatement has fueled controversy over the increasingly intertwined interests of the corporate and political forces surrounding the Trump administration.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL220/nvidia-supply-chain-infrastructure-jensen-huang-demand.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Chinese chipmaker Hygon unveils AI chip as US curbs Nvidia</span></td>
-  <td class="col-summary">Hygon said the processor works with a new computing-cluster architecture and can also handle AI workloads involving multiple agents.</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Hygon samples its DCU-4G AI chip in China, with sales still to come</span></td>
+  <td class="col-summary">Hygon Information Technology, one of China's main domestic suppliers of server processors, has launched its next-generation AI accelerator, the DCU-4G. The launch adds another contender to a market where Chinese AI developers are buying more local hardware as US export controls tighten. Hygon says the chip has yet to p</td>
   <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/global-investors-eye-chinese-ai-over-wall-street-bubble-fears" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL215/it-training-hardware-launch-accelerator.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Taiwanese IC design firms target physical AI with chips for drones, care, robots</span></td>
-  <td class="col-summary">The Ministry of Economic Affairs Industrial Development Administration is using smart electronics programs in 2026 to help Taiwanese IC design firms develop chips and systems based on end-user needs. Upbeat Technology, IntelPro and eYs3D Microelectronics are targeting drone, smart care and service robot applications wi</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215PD218/ic-design-drones-electronics-healthcare-robot-2026.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">TI’s Award-winning Chips Address Power Density, Edge AI and Automotive Sensing</span></td>
+  <td class="col-summary">Five recognized products highlight TI's focus on integrated power, embedded intelligence and precision sensing across automotive and computing applications. The post TI’s Award-winning Chips Address Power Density, Edge AI and Automotive Sensing appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/tis-award-winning-chips-address-power-density-edge-ai-and-automotive-sensing/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Perplexity hits US$35 billion valuation with Nvidia backing</span></td>
-  <td class="col-summary">Perplexity has closed a funding round at a US$35 billion valuation with substantial backing from Nvidia, its CEO said, as the AI search startup expands its enterprise business and deepens its technology partnership with the chipmaker.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL217/nvidia-revenue-funding-startup-technology.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">‘Not moving fast enough’: PM Wong flags concern at speed in creating value from AI</span></td>
+  <td class="col-summary">Prime Minister Lawrence Wong was speaking at a plenary session on energy abundance and innovation on the second day of the G20 summit in Miami, Florida.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/pm-lawrence-wong-ai-g20-summit-6718801" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Apple delays Apple Watch AI features over privacy and performance concerns</span></td>
-  <td class="col-summary">Apple has delayed two artificial intelligence (AI) features for the Apple Watch, Siri Recap and Live Rewind, after testing raised privacy concerns and found that performance fell short of expectations. The tools, part of Apple's Audio Intelligence suite, had been scheduled to launch in the United States and other marke</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Trump tells G20 US 'totally rejects' global AI oversight</span></td>
+  <td class="col-summary">"The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," Trump said.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215PD227/apple-apple-watch-performance-siri-bloomberg.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/trump-g20-summit-ai-safety-rules-6718726" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards</span></td>
-  <td class="col-summary">GSA recognition highlights Altera's FPGA applications in data center infrastructure and real-time processing for physical AI systems. The post Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/altera-named-most-respected-private-semiconductor-company-at-2026-gsa-awards/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada</span></td>
+  <td class="col-summary">Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">China’s Kling AI launches video model with 45-second clips</span></td>
-  <td class="col-summary">A new draft mode lets creators test lower-cost 480p previews before final 1080p videos.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/kuaishou-shares-rise-4-kling-ai-launches-video-model" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">India’s data center boom does little to ease its AI dependence</span></td>
-  <td class="col-summary">India is one of the world’s largest AI consumers. But despite its data center rush, compute and value will remain in the US.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/indias-data-center-catchup-leaves-lagging" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">South Korea's HD Hyundai Electric bets $85mn on US AI power boom</span></td>
-  <td class="col-summary">South Korea's HD Hyundai Electric bets $85mn on US AI power boom</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/energy/south-korea-s-hd-hyundai-electric-bets-85mn-on-us-ai-power-boom" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan's Takeda to switch on autonomous AI drug R&amp;D hub in US</span></td>
-  <td class="col-summary">Japan's Takeda to switch on autonomous AI drug R&amp;D hub in US</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/pharmaceuticals/japan-s-takeda-to-switch-on-autonomous-ai-drug-r-d-hub-in-us" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Singapore's Bridge Data Centres enters Japan amid US chip curbs</span></td>
-  <td class="col-summary">Singapore's Bridge Data Centres enters Japan amid US chip curbs</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">DeepSeek trains new AI model on Huawei, Nvidia chips</span></td>
+  <td class="col-summary">DeepSeek released the model under the MIT license and did not disclose any safety risks or internal evaluations</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/deepseek-opensources-tool-cut-ai-costs" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA New York Times signs expanded AI content deal with Google New York Times signs expanded AI content deal with Google AI Read 2 CNA Oracle shares jump as cloud growth, funding plans calm AI payoff concerns Oracle shares jump as cloud growth, funding plans calm AI payoff concerns AI Read 3 TechAsia Chinese chipmaker Hygon unveils AI chip as US curbs Nvidia Hygon said the processor works with a new computing-cluster architecture and can also handle AI workloads involving multiple agents. AISemiconductor Read 4 DigiTimes Taiwanese IC design firms target physical AI with chips for drones, care, robots The Ministry of Economic Affairs Industrial Development Administration is using smart electronics programs in 2026 to help Taiwanese IC design firms develop chips and systems based on end-user needs. Upbeat Technology, IntelPro and eYs3D Microelectronics are targeting drone, smart care and service robot applications wi ElectronicsAISemiconductor Read 5 DigiTimes Perplexity hits US$35 billion valuation with Nvidia backing Perplexity has closed a funding round at a US$35 billion valuation with substantial backing from Nvidia, its CEO said, as the AI search startup expands its enterprise business and deepens its technology partnership with the chipmaker. AISemiconductor Read 6 DigiTimes Apple delays Apple Watch AI features over privacy and performance concerns Apple has delayed two artificial intelligence (AI) features for the Apple Watch, Siri Recap and Live Rewind, after testing raised privacy concerns and found that performance fell short of expectations. The tools, part of Apple's Audio Intelligence suite, had been scheduled to launch in the United States and other marke AI Read 7 EETAsia Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards GSA recognition highlights Altera's FPGA applications in data center infrastructure and real-time processing for physical AI systems. The post Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards appeared first on EE Times Asia . SemiconductorAI Read 8 TechAsia China’s Kling AI launches video model with 45-second clips A new draft mode lets creators test lower-cost 480p previews before final 1080p videos. AI Read 9 TechAsia India’s data center boom does little to ease its AI dependence India is one of the world’s largest AI consumers. But despite its data center rush, compute and value will remain in the US. AI Read 10 NikkeiAsia South Korea's HD Hyundai Electric bets $85mn on US AI power boom South Korea's HD Hyundai Electric bets $85mn on US AI power boom AI Read 11 NikkeiAsia Japan's Takeda to switch on autonomous AI drug R&amp;D hub in US Japan's Takeda to switch on autonomous AI drug R&amp;D hub in US AIPharmaceutical Read 12 NikkeiAsia Singapore's Bridge Data Centres enters Japan amid US chip curbs Singapore's Bridge Data Centres enters Japan amid US chip curbs Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 15, 2026</title><link href="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 15, 2026" /><published>2026-12-15T08:01:00+00:00</published><updated>2026-12-15T08:01:00+00:00</updated><id>https://asiatechfeed.com/2026/12/15/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Commodity DRAM prices could fall 12% in 2028, Omdia says Commodity DRAM prices could fall 12% in 2028, and another 30% in 2029 as memory chipmakers expand production and growth in artificial intelligence infrastructure spending slows, according to market research firm Omdia. AISemiconductor Read 2 DigiTimes Analysis: Washington saved Nvidia's CEO, but can it shield the AI supply chain from its own chip crackdown? The extraordinary extent of Washington's intervention in Jensen Huang's reinstatement has fueled controversy over the increasingly intertwined interests of the corporate and political forces surrounding the Trump administration. AISemiconductorLogistics Read 3 DigiTimes Hygon samples its DCU-4G AI chip in China, with sales still to come Hygon Information Technology, one of China's main domestic suppliers of server processors, has launched its next-generation AI accelerator, the DCU-4G. The launch adds another contender to a market where Chinese AI developers are buying more local hardware as US export controls tighten. Hygon says the chip has yet to p AISemiconductor Read 4 EETAsia TI’s Award-winning Chips Address Power Density, Edge AI and Automotive Sensing Five recognized products highlight TI's focus on integrated power, embedded intelligence and precision sensing across automotive and computing applications. The post TI’s Award-winning Chips Address Power Density, Edge AI and Automotive Sensing appeared first on EE Times Asia . AISemiconductor Read 5 CNA ‘Not moving fast enough’: PM Wong flags concern at speed in creating value from AI Prime Minister Lawrence Wong was speaking at a plenary session on energy abundance and innovation on the second day of the G20 summit in Miami, Florida. AI Read 6 CNA Trump tells G20 US 'totally rejects' global AI oversight "The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate super intelligence," Trump said. AI Read 7 CNA Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada AI Read 8 TechAsia DeepSeek trains new AI model on Huawei, Nvidia chips DeepSeek released the model under the MIT license and did not disclose any safety risks or internal evaluations AISemiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 15, 2026</title><link href="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 15, 2026" /><published>2026-12-15T08:01:00+00:00</published><updated>2026-12-15T08:01:00+00:00</updated><id>https://asiatechfeed.com/2026/12/15/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
