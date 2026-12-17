@@ -1,39 +1,38 @@
 {
   "date": "2026-12-17",
-  "count": 15,
+  "count": 10,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-17-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Ambiq Micro Bags Two Honors at EE Awards Asia 2026",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/ambiq-micro-bags-two-honors-at-ee-awards-asia-2026/"
-    },
-    {
-      "title": "Taiwan Steel Group enters AI optical communications with 5 listed companies",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216PD244/taiwan-communications-development-itri-d-link.html"
-    },
-    {
-      "title": "SK Hynix boosts HBM output despite DRAM price surge",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217VL212/sk-hynix-hbm-dram-price-production.html"
-    },
-    {
-      "title": "Glotech eyes LowDK2, Q-glass shipments in 2H27 amid E-glass shortage",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD221/glotech-shipments-2027-2026-price.html"
-    },
-    {
-      "title": "California police nab more than US$200 million in stolen Nvidia chips",
+      "title": "Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/california-police-nab-stolen-nvidia-chips-6720711"
+      "url": "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546"
+    },
+    {
+      "title": "Singapore startup Estha adds local AI tools for Macs",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/sg-ai-startup-estha-launches-private-agents-mac"
+    },
+    {
+      "title": "Singapore to test 50-plus robots in Punggol from 2027",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/singapore-tech-firm-ncs-expands-enterprise-ai-suite"
+    },
+    {
+      "title": "ByteDance revamps AI compute strategy as overseas markets drive Seedance revenue",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261217PD225/bytedance-revenue-chips-ceo-capacity.html?chid=10"
+    },
+    {
+      "title": "NSTC minister dismisses AI bubble speculation, highlights TSMC as early AI beneficiary",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261216PD213/nstc-tsmc-taiwan-government-investment.html"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -130,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -149,16 +148,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 7,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 28,
+      "fetched": 39,
+      "relevant": 32,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +166,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 12,
+      "relevant": 10,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
