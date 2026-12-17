@@ -1,5 +1,151 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "White House holds back on Nvidia ban as Huawei struggles to fill China's AI gap",
+    "summary": "As the US Congress steps up scrutiny of Nvidia chip flows, the company has sharply changed its stance toward the China market. The company has reportedly told Chinese customers that even chips compliant with US export rules will be temporarily held back, while planned small-volume shipments of the RTX Pro 5500 in Decem",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Cybersecurity verification becomes Taiwan's entry ticket to global carmakers as AI attacks loom",
+    "summary": "As AI accelerates the evolution of cyberattack tools and techniques, cybersecurity threats are spreading to connected devices including smartphones, computers, and enterprise systems. In the automotive sector, a successful hack could threaten not only data and system control, but also the most dangerous asset of all: c",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216PD229/cybersecurity-taiwan-artc.html"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Merry, Primax form alliance through share swap, combining acoustics, AI sensor fusion to target edge AI",
+    "summary": "Taiwanese electroacoustic companies Merry Electronics and Primax Electronics held separate board meetings on December 15 and approved a strategic partnership through a share swap. Each company will issue new shares to the other, at a ratio of 1.35 Primax common shares for every Merry common share. Once the deal closes,",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216PD239/merry-primax-alliance-sensor-technology.html"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference",
+    "summary": "Singapore startup Symatics develops compiler-led processor architecture to reduce latency in demanding AI inference workloads. The post Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/symatics-develops-compiler-led-processor-architecture-for-low-latency-ai-inference/"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Commentary: The big AI safety risk we’re ignoring",
+    "summary": "If the US loses to China, it won’t be because of overregulation, says former US national security adviser Jake Sullivan.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/commentary/us-china-ai-race-win-safety-risk-slow-down-6720226"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+    "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/meta-bringing-ai-token-budgets-in-january-rein-in-costs-information-reports-6721556"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
+    "summary": "Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/exclusive-spacex-developing-in-house-ai-chip-broadcom-sources-say-6721486"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Nvidia’s Nemotron 3.5 Decision targets faster AI agents",
+    "summary": "Nvidia reported a median latency of about 18 milliseconds per decision on an RTX PRO 6000.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/nvidia-openai-microsoft-form-group-connect-ai-agents"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Visa reports rising AI Builder activity across Asia Pacific",
+    "summary": "Visa's report counted cards rather than unique individuals, using aggregated transaction data.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/visa-opens-global-hubs-singapore-ai-stablecoins"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "OpenAI says agentic tools drive 65% of APAC AI output",
+    "summary": "OpenAI counted ChatGPT Work, Codex, and dots as agentic tools in its Asia-Pacific analysis.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/openai-unveils-gpt63-astra-longerrunning-task-abilities"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Japan's Murata eyes AI agents as electronic devices become more complex",
+    "summary": "Japan's Murata eyes AI agents as electronic devices become more complex",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-murata-eyes-ai-agents-as-electronic-devices-become-more-complex"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Early Anthropic investor bets on Japan as physical AI hub",
+    "summary": "Early Anthropic investor bets on Japan as physical AI hub",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/early-anthropic-investor-bets-on-japan-as-physical-ai-hub"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment",
+    "summary": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/companies/japan-s-jx-advanced-metals-wants-to-escape-copper-price-trap-with-chip-investment"
+  },
+  {
     "date": "2026-12-16",
     "title": "UMC, Silicon Box demonstrate panel-level packaging platform for AI chips",
     "summary": "United Microelectronics Corp. (UMC) and Silicon Box have demonstrated a combined advanced packaging platform for AI and high-performance computing chips, and said on December 16 that they would work together to commercialize fan-out panel-level packaging (FOPLP).",
