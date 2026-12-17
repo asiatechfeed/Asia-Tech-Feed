@@ -1,37 +1,39 @@
 {
-  "date": "2026-12-16",
-  "count": 7,
+  "date": "2026-12-17",
+  "count": 13,
   "sources": [
+    "CNA",
     "DigiTimes",
-    "KED",
+    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-16-asia-tech-news-digest.md",
+  "post_file": "2026-12-17-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "UMC, Silicon Box demonstrate panel-level packaging platform for AI chips",
+      "title": "White House holds back on Nvidia ban as Huawei struggles to fill China's AI gap",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216VL225.html"
+      "url": "https://www.digitimes.com/news/a20261216PD216/nvidia-huawei-chips-market-shipments.html"
     },
     {
-      "title": "SK Hynix's new NAND could cut read energy by 32%",
+      "title": "Cybersecurity verification becomes Taiwan's entry ticket to global carmakers as AI attacks loom",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261215VL224/sk-hynix-nand-data-ieee-production.html"
+      "url": "https://www.digitimes.com/news/a20261216PD229/cybersecurity-taiwan-artc.html"
     },
     {
-      "title": "STMicroelectronics inks multibillion AWS laser chip deal",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/aws-partners-with-european-chipmaker-for-data-center-chips"
-    },
-    {
-      "title": "What Trump's defense of Jensen signals for Lutnick, chip industry",
+      "title": "Merry, Primax form alliance through share swap, combining acoustics, AI sensor fusion to target edge AI",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216VL220/donald-trump-nvidia-president-g20-chips.html"
+      "url": "https://www.digitimes.com/news/a20261216PD239/merry-primax-alliance-sensor-technology.html"
     },
     {
-      "title": "Series SEA: Who\u2019s investing in the region\u2019s AI startups?",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/top-sea-investors-ai"
+      "title": "Symatics Develops Compiler-led Processor Architecture for Low-latency AI Inference",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/symatics-develops-compiler-led-processor-architecture-for-low-latency-ai-inference/"
+    },
+    {
+      "title": "Commentary: The big AI safety risk we\u2019re ignoring",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/commentary/us-china-ai-race-win-safety-risk-slow-down-6720226"
     }
   ],
   "source_stats": [
@@ -48,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 0,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -149,14 +151,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 71,
-      "relevant": 61,
+      "fetched": 35,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -165,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 6,
+      "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -176,7 +178,7 @@
       "fetched": 20,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -192,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 16,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
