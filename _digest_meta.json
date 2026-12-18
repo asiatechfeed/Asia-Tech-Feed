@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-17",
-  "count": 10,
+  "date": "2026-12-18",
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
+    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-17-asia-tech-news-digest.md",
+  "post_file": "2026-12-18-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others",
+      "title": "GitLab 19.7 adds AI tools, stronger secret scanning",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents"
+    },
+    {
+      "title": "Nvidia shares jump as Lutnick defends China chip controls",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-devid-udin-drug-smuggling-military-air-force-remand-6722546"
+      "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681"
     },
     {
-      "title": "Singapore startup Estha adds local AI tools for Macs",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/sg-ai-startup-estha-launches-private-agents-mac"
-    },
-    {
-      "title": "Singapore to test 50-plus robots in Punggol from 2027",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/singapore-tech-firm-ncs-expands-enterprise-ai-suite"
-    },
-    {
-      "title": "ByteDance revamps AI compute strategy as overseas markets drive Seedance revenue",
+      "title": "Doosan weighs glass substrate investment",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD225/bytedance-revenue-chips-ceo-capacity.html?chid=10"
+      "url": "https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html"
     },
     {
-      "title": "NSTC minister dismisses AI bubble speculation, highlights TSMC as early AI beneficiary",
+      "title": "US chip provisions fail passage again as pressure mounts, curbing export hopes",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216PD213/nstc-tsmc-taiwan-government-investment.html"
+      "url": "https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html"
+    },
+    {
+      "title": "Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html"
     }
   ],
   "source_stats": [
@@ -148,16 +149,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 39,
-      "relevant": 32,
+      "fetched": 35,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,7 +167,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 10,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -193,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 16,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null

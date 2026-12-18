@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "GitLab 19.7 adds AI tools, stronger secret scanning",
+    "summary": "GitLab said Standard surfaced up to 70% more code-level findings per merge request than Lite on the company’s own projects.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Nvidia shares jump as Lutnick defends China chip controls",
+    "summary": "The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Doosan weighs glass substrate investment",
+    "summary": "South Korea's Doosan Corp. is considering a small investment in a precision glass processing company to explore entry into the semiconductor glass substrate market as it prepares to acquire silicon wafer manufacturer SK Siltron, according to Maeil Business Newspaper .",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "US chip provisions fail passage again as pressure mounts, curbing export hopes",
+    "summary": "Attempts to write China chip controls into US law have repeatedly faltered. The House of Representatives on December 15 again rejected the rules for considering the fiscal 2027 National Defense Authorization Act (NDAA), with 212 votes in favor and 216 against, leaving provisions covering AI chip exports, chip-flow trac",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers",
+    "summary": "Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to gradually take on the role traditionally played by DDR across a range of applications. Meanwhile, the memor",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Hong Kong summit focuses on social innovation, AI",
+    "summary": "Organizers said the event brought together more than 50 experts, scholars, and business leaders from around the world.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/hong-kong-strengthens-ai-push-subsidies-training"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Link The Supply Chain For Shared Resilience",
+    "summary": "IIC Shenzhen 2026 examined supply chain resilience, distribution transformation and power efficiency demands driven by AI computing. The post Link The Supply Chain For Shared Resilience appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://www.eetasia.com/link-the-supply-chain-for-shared-resilience/"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Google unveils Gemini Titanium AI model for cybersecurity",
+    "summary": "Google previously introduced experimental Sec-Gemini v1.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/google-rolls-gemini-4-neon-ai-model-coding-science"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Japan may allow sprinklers in AI data centers to put out fires",
+    "summary": "Japan may allow sprinklers in AI data centers to put out fires",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "US eyes new chip-tracking rules within weeks, Lutnick says",
+    "summary": "US eyes new chip-tracking rules within weeks, Lutnick says",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Foxconn says Nvidia AI chips stolen in Taiwan",
+    "summary": "Foxconn says Nvidia AI chips stolen in Taiwan",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan"
+  },
+  {
     "date": "2026-12-17",
     "title": "Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others",
     "summary": "The syndicate is suspected of smuggling about three tonnes of drugs worth RM156 million (US$37.2 million) through two Royal Malaysian Air Force bases since August 2024.",
