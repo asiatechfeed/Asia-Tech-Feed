@@ -1,4 +1,105 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-17T08:01:34+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 17, 2026</title><link href="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 17, 2026" /><published>2026-12-17T08:00:47+00:00</published><updated>2026-12-17T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/17/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-18T00:10:23+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 18, 2026</title><link href="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 18, 2026" /><published>2026-12-18T00:09:32+00:00</published><updated>2026-12-18T00:09:32+00:00</updated><id>https://asiatechfeed.com/2026/12/18/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">GitLab 19.7 adds AI tools, stronger secret scanning</span></td>
+  <td class="col-summary">GitLab said Standard surfaced up to 70% more code-level findings per merge request than Lite on the company’s own projects.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Nvidia shares jump as Lutnick defends China chip controls</span></td>
+  <td class="col-summary">The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Doosan weighs glass substrate investment</span></td>
+  <td class="col-summary">South Korea's Doosan Corp. is considering a small investment in a precision glass processing company to explore entry into the semiconductor glass substrate market as it prepares to acquire silicon wafer manufacturer SK Siltron, according to Maeil Business Newspaper .</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">US chip provisions fail passage again as pressure mounts, curbing export hopes</span></td>
+  <td class="col-summary">Attempts to write China chip controls into US law have repeatedly faltered. The House of Representatives on December 15 again rejected the rules for considering the fiscal 2027 National Defense Authorization Act (NDAA), with 212 votes in favor and 216 against, leaving provisions covering AI chip exports, chip-flow trac</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers</span></td>
+  <td class="col-summary">Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to gradually take on the role traditionally played by DDR across a range of applications. Meanwhile, the memor</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Hong Kong summit focuses on social innovation, AI</span></td>
+  <td class="col-summary">Organizers said the event brought together more than 50 experts, scholars, and business leaders from around the world.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/hong-kong-strengthens-ai-push-subsidies-training" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Link The Supply Chain For Shared Resilience</span></td>
+  <td class="col-summary">IIC Shenzhen 2026 examined supply chain resilience, distribution transformation and power efficiency demands driven by AI computing. The post Link The Supply Chain For Shared Resilience appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/link-the-supply-chain-for-shared-resilience/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Google unveils Gemini Titanium AI model for cybersecurity</span></td>
+  <td class="col-summary">Google previously introduced experimental Sec-Gemini v1.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-rolls-gemini-4-neon-ai-model-coding-science" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan may allow sprinklers in AI data centers to put out fires</span></td>
+  <td class="col-summary">Japan may allow sprinklers in AI data centers to put out fires</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">US eyes new chip-tracking rules within weeks, Lutnick says</span></td>
+  <td class="col-summary">US eyes new chip-tracking rules within weeks, Lutnick says</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Foxconn says Nvidia AI chips stolen in Taiwan</span></td>
+  <td class="col-summary">Foxconn says Nvidia AI chips stolen in Taiwan</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia GitLab 19.7 adds AI tools, stronger secret scanning GitLab said Standard surfaced up to 70% more code-level findings per merge request than Lite on the company’s own projects. AI Read 2 CNA Nvidia shares jump as Lutnick defends China chip controls The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips. AISemiconductor Read 3 DigiTimes Doosan weighs glass substrate investment South Korea's Doosan Corp. is considering a small investment in a precision glass processing company to explore entry into the semiconductor glass substrate market as it prepares to acquire silicon wafer manufacturer SK Siltron, according to Maeil Business Newspaper . Semiconductor Read 4 DigiTimes US chip provisions fail passage again as pressure mounts, curbing export hopes Attempts to write China chip controls into US law have repeatedly faltered. The House of Representatives on December 15 again rejected the rules for considering the fiscal 2027 National Defense Authorization Act (NDAA), with 212 votes in favor and 216 against, leaving provisions covering AI chip exports, chip-flow trac AISemiconductor Read 5 DigiTimes Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to gradually take on the role traditionally played by DDR across a range of applications. Meanwhile, the memor ElectronicsAI Read 6 TechAsia Hong Kong summit focuses on social innovation, AI Organizers said the event brought together more than 50 experts, scholars, and business leaders from around the world. AI Read 7 EETAsia Link The Supply Chain For Shared Resilience IIC Shenzhen 2026 examined supply chain resilience, distribution transformation and power efficiency demands driven by AI computing. The post Link The Supply Chain For Shared Resilience appeared first on EE Times Asia . AILogistics Read 8 TechAsia Google unveils Gemini Titanium AI model for cybersecurity Google previously introduced experimental Sec-Gemini v1. AI Read 9 NikkeiAsia Japan may allow sprinklers in AI data centers to put out fires Japan may allow sprinklers in AI data centers to put out fires AI Read 10 NikkeiAsia US eyes new chip-tracking rules within weeks, Lutnick says US eyes new chip-tracking rules within weeks, Lutnick says Semiconductor Read 11 NikkeiAsia Foxconn says Nvidia AI chips stolen in Taiwan Foxconn says Nvidia AI chips stolen in Taiwan AISemiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 17, 2026</title><link href="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 17, 2026" /><published>2026-12-17T08:00:47+00:00</published><updated>2026-12-17T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/17/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -779,81 +880,4 @@
   <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA UN human rights chief urges AI regulation amid growing risk concerns UN human rights chief urges AI regulation amid growing risk concerns AI Read 2 DigiTimes SK Hynix shelves sale of stake in China packaging plant SK Hynix has shelved the possible sale of a stake in its NAND flash packaging and testing plant in Chongqing, China, after four months of speculation over the facility's ownership. The South Korean memory chipmaker said it has no plans to sell a stake in the subsidiary but is still reviewing ways to make its packaging Semiconductor Read 3 DigiTimes Optical trio hit by triple pressure in November, eyes AI optical communications in 2027 November revenue at Genius Electronic Optical, Largan Precision, and Kinko Optical all declined from the same month in 2025, but each company faced different pressures. Largan and Genius saw seasonal pullbacks after the peak period for new smartphone orders, with Largan also affected by shrinking VR demand and delayed AI Read 4 DigiTimes Alibaba folds DingTalk, Qwen Office into new enterprise AI unit Alibaba has set up an Enterprise AI business unit that brings DingTalk, Qwen Office, Qoder and Lingyang under one leader, Yusen Chen, as the company tries to turn its separate workplace software products into a single AI offering for corporate customers. AI Read 5 SemiEng Signal And Power Integrity In The Era Of AI And Chiplets Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering . SemiconductorAI Read 6 SemiEng Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering . SemiconductorAI Read 7 TechAsia Anthropic restricts Claude use to protect cryptography standards The restrictions apply to Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and cover all users. Semiconductor Read 8 TechAsia Microsoft president urges mandatory safety tests for advanced AI Smith likened his proposed AI safety oversight to the FDA's oversight of drugs. AIPharmaceutical Read 9 TechAsia Google rolls out Gemini AI image tools with Nano Banana 3 Google said Gemini’s editor can change selected objects without altering the rest of an image. AI Read 10 NikkeiAsia Indian schools, training companies rush to meet demand for AI skills Indian schools, training companies rush to meet demand for AI skills AI Read 11 NikkeiAsia South Korea calls Trump's chip policy 'contradictory' South Korea calls Trump's chip policy 'contradictory' Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 08, 2026</title><link href="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 08, 2026" /><published>2026-12-08T10:41:34+00:00</published><updated>2026-12-08T10:41:34+00:00</updated><id>https://asiatechfeed.com/2026/12/08/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/08/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Chinese smugglers turn to Europe for Nvidia chips</span></td>
-  <td class="col-summary">Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL221/nvidia-chips-europe-asia-rtx.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Broadcom-Toppan venture to expand Singapore plant for AI chip substrates</span></td>
-  <td class="col-summary">Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom. The line is scheduled to start operating in fiscal 2028 and will make large, multilayer substrates for AI processors and high-end network switches.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL216/toppan-plant-production-capacity-2028.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Kakao delays split into AI, investment units to March 2027</span></td>
-  <td class="col-summary">Kakao will add 263.6 billion won in cash so Kakao AI can buy the assets it needs after launch.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/kakao-nears-record-chatgpt-push" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung, SK Hynix step up chipmaking tool orders</span></td>
-  <td class="col-summary">Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for artificial intelligence (AI) memory continues to outpace supply.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261208VL211/equipment-samsung-sk-hynix-fab-2027.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Emergent unveils AI marketing tools for small businesses</span></td>
-  <td class="col-summary">Emergent also announced AI Video Fest, a global contest featuring Richard Rawlings with a US$25,000 prize pool.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/accelbacked-indian-ai-app-builder-rocket-shut" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">China says supports global framework to ensure AI safety</span></td>
-  <td class="col-summary">China says supports global framework to ensure AI safety</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/china-says-supports-global-framework-ensure-ai-safety-6634766" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Apple weighs app store for AI agents as Siri expands</span></td>
-  <td class="col-summary">Siri upgrade delays reportedly led to a US$250 million class-action settlement in May 2026.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/apple-tighten-mac-data-access-meta-muse-backlash" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing</span></td>
-  <td class="col-summary">Exploring AI-driven market demand, advanced InP processing and the transition towards scalable, commercial photonics manufacturing. The post How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/how-ai-is-accelerating-silicon-photonics-and-next-generation-optical-manufacturing/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Chinese smugglers turn to Europe for Nvidia chips Chinese smugglers are buying Nvidia chips in Europe after a US crackdown disrupted supplies through Southeast Asia, the Financial Times reported. European supplies remain smaller and less reliable than those previously available through Southeast Asia, and buyers in China are paying more for the chips they can find. Semiconductor Read 2 DigiTimes Broadcom-Toppan venture to expand Singapore plant for AI chip substrates Toppan Inc. will add a production line at Advanced Substrate Technologies (AST), a Singapore joint venture between its parent, Toppan Holdings, and Broadcom. The line is scheduled to start operating in fiscal 2028 and will make large, multilayer substrates for AI processors and high-end network switches. AISemiconductor Read 3 TechAsia Kakao delays split into AI, investment units to March 2027 Kakao will add 263.6 billion won in cash so Kakao AI can buy the assets it needs after launch. AI Read 4 DigiTimes Samsung, SK Hynix step up chipmaking tool orders Samsung Electronics is considering moving up the delivery of key manufacturing equipment to its new Pyeongtaek P5 fab by about two months, while SK Hynix is accelerating equipment orders for its first fab in Yongin as demand for artificial intelligence (AI) memory continues to outpace supply. ElectronicsAISemiconductor Read 5 TechAsia Emergent unveils AI marketing tools for small businesses Emergent also announced AI Video Fest, a global contest featuring Richard Rawlings with a US$25,000 prize pool. AI Read 6 CNA China says supports global framework to ensure AI safety China says supports global framework to ensure AI safety AI Read 7 TechAsia Apple weighs app store for AI agents as Siri expands Siri upgrade delays reportedly led to a US$250 million class-action settlement in May 2026. AI Read 8 EETAsia How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing Exploring AI-driven market demand, advanced InP processing and the transition towards scalable, commercial photonics manufacturing. The post How AI is Accelerating Silicon Photonics and Next-generation Optical Manufacturing appeared first on EE Times Asia . AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA UN human rights chief urges AI regulation amid growing risk concerns UN human rights chief urges AI regulation amid growing risk concerns AI Read 2 DigiTimes SK Hynix shelves sale of stake in China packaging plant SK Hynix has shelved the possible sale of a stake in its NAND flash packaging and testing plant in Chongqing, China, after four months of speculation over the facility's ownership. The South Korean memory chipmaker said it has no plans to sell a stake in the subsidiary but is still reviewing ways to make its packaging Semiconductor Read 3 DigiTimes Optical trio hit by triple pressure in November, eyes AI optical communications in 2027 November revenue at Genius Electronic Optical, Largan Precision, and Kinko Optical all declined from the same month in 2025, but each company faced different pressures. Largan and Genius saw seasonal pullbacks after the peak period for new smartphone orders, with Largan also affected by shrinking VR demand and delayed AI Read 4 DigiTimes Alibaba folds DingTalk, Qwen Office into new enterprise AI unit Alibaba has set up an Enterprise AI business unit that brings DingTalk, Qwen Office, Qoder and Lingyang under one leader, Yusen Chen, as the company tries to turn its separate workplace software products into a single AI offering for corporate customers. AI Read 5 SemiEng Signal And Power Integrity In The Era Of AI And Chiplets Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering . SemiconductorAI Read 6 SemiEng Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering . SemiconductorAI Read 7 TechAsia Anthropic restricts Claude use to protect cryptography standards The restrictions apply to Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and cover all users. Semiconductor Read 8 TechAsia Microsoft president urges mandatory safety tests for advanced AI Smith likened his proposed AI safety oversight to the FDA's oversight of drugs. AIPharmaceutical Read 9 TechAsia Google rolls out Gemini AI image tools with Nano Banana 3 Google said Gemini’s editor can change selected objects without altering the rest of an image. AI Read 10 NikkeiAsia Indian schools, training companies rush to meet demand for AI skills Indian schools, training companies rush to meet demand for AI skills AI Read 11 NikkeiAsia South Korea calls Trump's chip policy 'contradictory' South Korea calls Trump's chip policy 'contradictory' Semiconductor Read]]></summary></entry></feed>
