@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-18T00:10:23+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 18, 2026</title><link href="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 18, 2026" /><published>2026-12-18T00:09:32+00:00</published><updated>2026-12-18T00:09:32+00:00</updated><id>https://asiatechfeed.com/2026/12/18/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-18T04:57:31+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 18, 2026</title><link href="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 18, 2026" /><published>2026-12-18T04:56:36+00:00</published><updated>2026-12-18T04:56:36+00:00</updated><id>https://asiatechfeed.com/2026/12/18/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -12,94 +12,78 @@
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">GitLab 19.7 adds AI tools, stronger secret scanning</span></td>
-  <td class="col-summary">GitLab said Standard surfaced up to 70% more code-level findings per merge request than Lite on the company’s own projects.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">MediaTek Invests in TYLsemi’s Chiplet Technology</span></td>
+  <td class="col-summary">MediaTek's investment backs TYLsemi’s standards-based chiplets for connectivity, power delivery and memory in custom AI silicon. The post MediaTek Invests in TYLsemi’s Chiplet Technology appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/mediatek-invests-in-tylsemis-chiplet-technology/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Nvidia shares jump as Lutnick defends China chip controls</span></td>
-  <td class="col-summary">The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Micron plans US$25B New York HBM packaging site</span></td>
+  <td class="col-summary">Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The facility will be built at the Marcy Nanocenter in Oneida County, </td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Doosan weighs glass substrate investment</span></td>
-  <td class="col-summary">South Korea's Doosan Corp. is considering a small investment in a precision glass processing company to explore entry into the semiconductor glass substrate market as it prepares to acquire silicon wafer manufacturer SK Siltron, according to Maeil Business Newspaper .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers</span></td>
+  <td class="col-summary">More than 470kg of cannabis was seized from consignments carried by the Singaporeans, who were recruited as drug couriers by a transnational syndicate, said the Central Narcotics Bureau.</td>
+  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">US chip provisions fail passage again as pressure mounts, curbing export hopes</span></td>
-  <td class="col-summary">Attempts to write China chip controls into US law have repeatedly faltered. The House of Representatives on December 15 again rejected the rules for considering the fiscal 2027 National Defense Authorization Act (NDAA), with 212 votes in favor and 216 against, leaving provisions covering AI chip exports, chip-flow trac</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours</span></td>
+  <td class="col-summary">Google has launched Gemini Titanium, an AI model dedicated to cybersecurity that helped researchers identify more than 100 zero-day vulnerabilities within 48 hours. The model can also test attack risks and propose fixes.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261218PD205/google-gemini-cybersecurity-testing-software.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers</span></td>
-  <td class="col-summary">Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to gradually take on the role traditionally played by DDR across a range of applications. Meanwhile, the memor</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Udaan narrows its focus to find profitability</span></td>
+  <td class="col-summary">We unpack why the B2B company thinks deeper local density can beat broad reach when margins, logistics, and working capital are unforgiving.</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/udaan-narrows-focus-find-profitability" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Hong Kong summit focuses on social innovation, AI</span></td>
-  <td class="col-summary">Organizers said the event brought together more than 50 experts, scholars, and business leaders from around the world.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/hong-kong-strengthens-ai-push-subsidies-training" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Nvidia reportedly proposes ownership and revenue-sharing model for overseas AI servers</span></td>
+  <td class="col-summary">Nvidia has begun proposing a business model in which it would retain ownership of data center servers outside the US and share revenue with cloud providers, according to Bloomberg . The approach would initially apply to non-US shipments of its Vera Rubin 200 chips, with Nvidia seeking multi-year commitments from cloud </td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261218VL209/nvidia-revenue-business-rubin-data-center.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Link The Supply Chain For Shared Resilience</span></td>
-  <td class="col-summary">IIC Shenzhen 2026 examined supply chain resilience, distribution transformation and power efficiency demands driven by AI computing. The post Link The Supply Chain For Shared Resilience appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/link-the-supply-chain-for-shared-resilience/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Mistral previews open-weight AI models built with Nvidia</span></td>
+  <td class="col-summary">Mistral said the models were available on its platform, Hugging Face, and OpenRouter under the Mistral Ecosystem Open-Weight 5 license.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/mistral-early-talks-raise-34b-23b-valuation" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Google unveils Gemini Titanium AI model for cybersecurity</span></td>
-  <td class="col-summary">Google previously introduced experimental Sec-Gemini v1.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-rolls-gemini-4-neon-ai-model-coding-science" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Nvidia shares jump 12% after US officials back chip sales</span></td>
+  <td class="col-summary">Lutnick said Nvidia sold about 127,000 H200 chips to Chinese entities with Commerce Department approval.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidias-delayed-filing-reveals-probes-export-risks" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">9</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan may allow sprinklers in AI data centers to put out fires</span></td>
-  <td class="col-summary">Japan may allow sprinklers in AI data centers to put out fires</td>
+  <td class="col-title"><span class="article-title">Tech's AI roller coaster set to ride into '27</span></td>
+  <td class="col-summary">Tech's AI roller coaster set to ride into '27</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/japan-may-allow-sprinklers-in-ai-data-centers-to-put-out-fires" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">US eyes new chip-tracking rules within weeks, Lutnick says</span></td>
-  <td class="col-summary">US eyes new chip-tracking rules within weeks, Lutnick says</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Foxconn says Nvidia AI chips stolen in Taiwan</span></td>
-  <td class="col-summary">Foxconn says Nvidia AI chips stolen in Taiwan</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/foxconn-says-nvidia-ai-chips-stolen-in-taiwan" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/techasia/tech-s-ai-roller-coaster-set-to-ride-into-27" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia GitLab 19.7 adds AI tools, stronger secret scanning GitLab said Standard surfaced up to 70% more code-level findings per merge request than Lite on the company’s own projects. AI Read 2 CNA Nvidia shares jump as Lutnick defends China chip controls The rally reflected hopes that the AI bellwether could navigate a widening national security scandal without jeopardising its leadership in advanced chips. AISemiconductor Read 3 DigiTimes Doosan weighs glass substrate investment South Korea's Doosan Corp. is considering a small investment in a precision glass processing company to explore entry into the semiconductor glass substrate market as it prepares to acquire silicon wafer manufacturer SK Siltron, according to Maeil Business Newspaper . Semiconductor Read 4 DigiTimes US chip provisions fail passage again as pressure mounts, curbing export hopes Attempts to write China chip controls into US law have repeatedly faltered. The House of Representatives on December 15 again rejected the rules for considering the fiscal 2027 National Defense Authorization Act (NDAA), with 212 votes in favor and 216 against, leaving provisions covering AI chip exports, chip-flow trac AISemiconductor Read 5 DigiTimes Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers Growing demand for higher memory bandwidth and energy efficiency in AI servers is accelerating the adoption of low-power double data rate (LPDDR) memory beyond mobile devices. Samsung Electronics expects LPDDR to gradually take on the role traditionally played by DDR across a range of applications. Meanwhile, the memor ElectronicsAI Read 6 TechAsia Hong Kong summit focuses on social innovation, AI Organizers said the event brought together more than 50 experts, scholars, and business leaders from around the world. AI Read 7 EETAsia Link The Supply Chain For Shared Resilience IIC Shenzhen 2026 examined supply chain resilience, distribution transformation and power efficiency demands driven by AI computing. The post Link The Supply Chain For Shared Resilience appeared first on EE Times Asia . AILogistics Read 8 TechAsia Google unveils Gemini Titanium AI model for cybersecurity Google previously introduced experimental Sec-Gemini v1. AI Read 9 NikkeiAsia Japan may allow sprinklers in AI data centers to put out fires Japan may allow sprinklers in AI data centers to put out fires AI Read 10 NikkeiAsia US eyes new chip-tracking rules within weeks, Lutnick says US eyes new chip-tracking rules within weeks, Lutnick says Semiconductor Read 11 NikkeiAsia Foxconn says Nvidia AI chips stolen in Taiwan Foxconn says Nvidia AI chips stolen in Taiwan AISemiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 17, 2026</title><link href="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 17, 2026" /><published>2026-12-17T08:00:47+00:00</published><updated>2026-12-17T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/17/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 EETAsia MediaTek Invests in TYLsemi’s Chiplet Technology MediaTek's investment backs TYLsemi’s standards-based chiplets for connectivity, power delivery and memory in custom AI silicon. The post MediaTek Invests in TYLsemi’s Chiplet Technology appeared first on EE Times Asia . AISemiconductor Read 2 DigiTimes Micron plans US$25B New York HBM packaging site Micron plans to invest US$25 billion to build its first US advanced packaging site for future high-bandwidth memory (HBM) products, expanding its US manufacturing as memory chip demand surges and Washington pushes to reshore semiconductor production. The facility will be built at the Marcy Nanocenter in Oneida County, Semiconductor Read 3 CNA 16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers More than 470kg of cannabis was seized from consignments carried by the Singaporeans, who were recruited as drug couriers by a transnational syndicate, said the Central Narcotics Bureau. Pharmaceutical Read 4 DigiTimes Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours Google has launched Gemini Titanium, an AI model dedicated to cybersecurity that helped researchers identify more than 100 zero-day vulnerabilities within 48 hours. The model can also test attack risks and propose fixes. AI Read 5 TechAsia Udaan narrows its focus to find profitability We unpack why the B2B company thinks deeper local density can beat broad reach when margins, logistics, and working capital are unforgiving. Logistics Read 6 DigiTimes Nvidia reportedly proposes ownership and revenue-sharing model for overseas AI servers Nvidia has begun proposing a business model in which it would retain ownership of data center servers outside the US and share revenue with cloud providers, according to Bloomberg . The approach would initially apply to non-US shipments of its Vera Rubin 200 chips, with Nvidia seeking multi-year commitments from cloud AISemiconductor Read 7 TechAsia Mistral previews open-weight AI models built with Nvidia Mistral said the models were available on its platform, Hugging Face, and OpenRouter under the Mistral Ecosystem Open-Weight 5 license. AI Read 8 TechAsia Nvidia shares jump 12% after US officials back chip sales Lutnick said Nvidia sold about 127,000 H200 chips to Chinese entities with Commerce Department approval. Semiconductor Read 9 NikkeiAsia Tech's AI roller coaster set to ride into '27 Tech's AI roller coaster set to ride into '27 AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 17, 2026</title><link href="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 17, 2026" /><published>2026-12-17T08:00:47+00:00</published><updated>2026-12-17T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/17/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/17/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
