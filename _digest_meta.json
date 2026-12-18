@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "count": 11,
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -11,29 +11,29 @@
   "post_file": "2026-12-18-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "GitLab 19.7 adds AI tools, stronger secret scanning",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/software-firm-gitlab-cuts-jobs-ai-agents"
+      "title": "MediaTek Invests in TYLsemi\u2019s Chiplet Technology",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/mediatek-invests-in-tylsemis-chiplet-technology/"
     },
     {
-      "title": "Nvidia shares jump as Lutnick defends China chip controls",
+      "title": "Micron plans US$25B New York HBM packaging site",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html"
+    },
+    {
+      "title": "16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/nvidia-shares-jump-lutnick-defends-china-chip-controls-6723681"
+      "url": "https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821"
     },
     {
-      "title": "Doosan weighs glass substrate investment",
+      "title": "Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216VL223/doosan-investment-glass-substrate-sk-siltron-production.html"
+      "url": "https://www.digitimes.com/news/a20261218PD205/google-gemini-cybersecurity-testing-software.html"
     },
     {
-      "title": "US chip provisions fail passage again as pressure mounts, curbing export hopes",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD222/nvidia-chips-equipment.html"
-    },
-    {
-      "title": "Samsung expects DDR6 to debut in 2030 as LPDDR gains ground in servers",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD220/samsung-2030-demand-bandwidth-technology.html"
+      "title": "Udaan narrows its focus to find profitability",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/udaan-narrows-focus-find-profitability"
     }
   ],
   "source_stats": [
@@ -130,7 +130,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -157,8 +157,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 28,
+      "fetched": 51,
+      "relevant": 36,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 14,
+      "relevant": 13,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -194,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 14,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
