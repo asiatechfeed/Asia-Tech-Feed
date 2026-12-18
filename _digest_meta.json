@@ -1,39 +1,40 @@
 {
   "date": "2026-12-18",
-  "count": 9,
+  "count": 14,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
+    "EW",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-18-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "MediaTek Invests in TYLsemi\u2019s Chiplet Technology",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/mediatek-invests-in-tylsemis-chiplet-technology/"
-    },
-    {
-      "title": "Micron plans US$25B New York HBM packaging site",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218VL208/micron-hbm-packaging-cleanroom-production.html"
-    },
-    {
-      "title": "16 Singaporeans arrested overseas for drug trafficking after being lured by online job offers",
+      "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/drug-trafficking-malaysia-cambodia-cnb-6724821"
+      "url": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011"
     },
     {
-      "title": "Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours",
+      "title": "Nvidia's political storm puts Micron's custom-HBM ambitions to the test",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218PD205/google-gemini-cybersecurity-testing-software.html"
+      "url": "https://www.digitimes.com/news/a20261218VL218/micron-nvidia-chips-accelerator-hbm.html"
     },
     {
-      "title": "Udaan narrows its focus to find profitability",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/udaan-narrows-focus-find-profitability"
+      "title": "AI reshapes telecom networks with rising traffic and low-latency demands",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218PD220/telecom-mobile-development-5g-ai-applications.html"
+    },
+    {
+      "title": "Four US states launch lawsuit against frontier model makers over AI safety",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218VL219/lawsuit-development-openai-cybersecurity-anthropic.html"
+    },
+    {
+      "title": "Datacentre building boom to last through 2027",
+      "source": "EW",
+      "url": "https://www.electronicsweekly.com/news/business/data-centre-building-boom-to-last-through-2027-2026-12/"
     }
   ],
   "source_stats": [
@@ -50,9 +51,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -130,10 +131,10 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
-      "relevant": 0,
+      "fetched": 10,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -151,14 +152,14 @@
       "fetched": 10,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 51,
-      "relevant": 36,
+      "fetched": 60,
+      "relevant": 45,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +168,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 13,
+      "relevant": 12,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
