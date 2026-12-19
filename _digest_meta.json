@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "count": 9,
+  "count": 6,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -9,29 +9,29 @@
   "post_file": "2026-12-19-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/naver-kakao-roll-ai-agents-core-growth-slows"
-    },
-    {
-      "title": "Broadcom outpaces Nvidia\u2019s Q3 growth on custom AI chips: source",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/nvidia-pauses-china-shipments-exportcompliant-ai-chips"
-    },
-    {
-      "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+      "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
+      "url": "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
     },
     {
-      "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html"
-    },
-    {
-      "title": "Micron shares drop 7.5% as it warns of softer chip demand",
+      "title": "A moo-ving investment",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/micron-breaks-ground-93b-japan-memory-expansion"
+      "url": "https://www.techinasia.com/a-moo-ving-investment"
+    },
+    {
+      "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html"
+    },
+    {
+      "title": "Samsung freezes pay for 600 executives as memory costs soar",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html"
+    },
+    {
+      "title": "Europe turns to electronic waste to challenge China's critical mineral dominance, but processing remains a bottleneck",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html"
     }
   ],
   "source_stats": [
@@ -48,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 4,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -156,7 +156,7 @@
       "source": "DigiTimes",
       "name": "DigiTimes",
       "fetched": 35,
-      "relevant": 29,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -165,7 +165,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 9,
+      "relevant": 8,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -192,9 +192,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 10,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -209,7 +209,7 @@
     {
       "source": "SemiEng",
       "name": "Semiconductor Engineering",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,

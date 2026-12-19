@@ -1,103 +1,71 @@
 [
   {
     "date": "2026-12-19",
-    "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
-    "summary": "Google has said AI Mode's lower monetization slowed its search ad growth.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
+    "title": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+    "summary": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/naver-kakao-roll-ai-agents-core-growth-slows"
+    "url": "https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
   },
   {
     "date": "2026-12-19",
-    "title": "Broadcom outpaces Nvidia’s Q3 growth on custom AI chips: source",
-    "summary": "The world's top 10 fabless chip designers generated US$168.57 billion in Q3 2026 revenue.",
+    "title": "A moo-ving investment",
+    "summary": "Halter, Irregular, OliX Pharmaceutical, and more raised funds this week.",
     "source": "Tech in Asia",
     "short": "TechAsia",
+    "tags": [
+      "Pharmaceutical"
+    ],
+    "url": "https://www.techinasia.com/a-moo-ving-investment"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Huawei eyes over 2 million AI chips in 2027 despite production constraints",
+    "summary": "Huawei Technologies is reportedly aiming to ship more than 2 million AI chips in 2027, roughly double this year's volume, as tighter US export controls drive Chinese customers toward domestic alternatives to Nvidia.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/nvidia-pauses-china-shipments-exportcompliant-ai-chips"
+    "url": "https://www.digitimes.com/news/a20261218VL226/huawei-2027-production-chips-capacity.html"
   },
   {
     "date": "2026-12-19",
-    "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
-    "summary": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
-    "summary": "Washington's latest export blocklist reaches into Taiwan's AI server trade. It names two companies whose executives were indicted in Taiwan this year in a case over Nvidia-based servers illegally shipped to China: an OTC-listed network equipment maker and the local arm of an Nvidia-backed cloud operator. The listings e",
+    "title": "Samsung freezes pay for 600 executives as memory costs soar",
+    "summary": "Samsung Electronics will freeze the 2027 salaries of approximately 600 executives in its Device eXperience (DX) division as soaring memory chip prices squeeze profitability in its smartphone, television, and home appliance businesses, even as its memory operations generate record earnings.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI"
+      "Electronics",
+      "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html"
+    "url": "https://www.digitimes.com/news/a20261218VL228/samsung-2027-production-operating-profit-2026.html"
   },
   {
     "date": "2026-12-19",
-    "title": "Micron shares drop 7.5% as it warns of softer chip demand",
-    "summary": "Based in Boise, Idaho, Micron plans its first US advanced packaging site in Marcy, New York.",
+    "title": "Europe turns to electronic waste to challenge China's critical mineral dominance, but processing remains a bottleneck",
+    "summary": "China's longstanding dominance over the critical raw materials underpinning the world's manufacturing ecosystems has exposed structural vulnerabilities across increasingly sophisticated industrial supply chains, compelling the European Union to explore alternative pathways toward material autonomy.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216VL216/europe-materials-industrial-manufacturing-recycling.html"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "NHIS Ilsan Hospital evaluates AI tool for clinical use",
+    "summary": "Wolters Kluwer said the product generates answers from UpToDate’s clinical content rather than the open internet and links users to source material for review.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.techinasia.com/micron-breaks-ground-93b-japan-memory-expansion"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "summary": "Anthropic expands Claude safeguards on AI research",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/business/anthropic-expands-claude-safeguards-ai-research-6726601"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "Bessent, Lutnick 'straightened out' China chip export dispute: Trump",
-    "summary": "Trump's comments followed an unusually public feud between the two senior cabinet officials over the administration's handling of a sensitive national security issue.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.channelnewsasia.com/world/donald-trump-china-chip-export-dispute-6726536"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "Beyond billions in subsidies: Can Apple, Micron break America's dependence on Asian-made memory?",
-    "summary": "Washington's ambition to rebuild America's semiconductor manufacturing capabilities is increasingly moving beyond advanced logic chips toward another indispensable component of the modern technology ecosystem: memory.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261218VL220/micron-apple-manufacturing-production-packaging.html"
-  },
-  {
-    "date": "2026-12-19",
-    "title": "When AI's memory outgrows the GPU: The hidden opportunity behind Micron's US$13 billion SSD business",
-    "summary": "What if the next major efficiency breakthrough in artificial intelligence (AI) comes not from making models think faster, but from finding a cheaper way to store and retrieve their previous calculations?",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261218VL221/micron-efficiency-ssd-business-nand.html"
+    "url": "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
   },
   {
     "date": "2026-12-18",
