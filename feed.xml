@@ -1,4 +1,105 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-18T08:02:08+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 18, 2026</title><link href="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 18, 2026" /><published>2026-12-18T08:01:08+00:00</published><updated>2026-12-18T08:01:08+00:00</updated><id>https://asiatechfeed.com/2026/12/18/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-19T00:01:39+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 19, 2026</title><link href="https://asiatechfeed.com/2026/12/19/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 19, 2026" /><published>2026-12-19T00:01:03+00:00</published><updated>2026-12-19T00:01:03+00:00</updated><id>https://asiatechfeed.com/2026/12/19/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/19/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">US stocks close higher for third day but Micron weighs on chip rally</span></td>
+  <td class="col-summary">US stocks close higher for third day but Micron weighs on chip rally</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">OpenAI says its researchers often can't tell what their AI tools decided, even on key choices</span></td>
+  <td class="col-summary">OpenAI says its researchers often can't tell what their AI tools decided, even on key choices</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key</span></td>
+  <td class="col-summary">As the global automotive industry accelerates its transition toward AI-defined vehicles (AIDVs), AI applications are expanding beyond autonomous driving and voice recognition into a broader range of automotive services.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain</span></td>
+  <td class="col-summary">In the past two years, Google's Willow chip and Microsoft's work on topological qubits have pushed expectations for quantum computing to new highs. Guin-dar Lin, director of the Trapped-Ion Quantum Computing Laboratory at Hon Hai Research Institute, thinks the excitement is justified but aimed at the wrong things. Quan</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market</span></td>
+  <td class="col-summary">Growing capex and capacity expansion by major semiconductor manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), Micron Technology, and ASE, alongside continued AI data center construction, are driving Taiwan's fab engineering industry into a prolonged period of order growth.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">China’s WeRide rolls out right-hand-drive robotaxi for SG, HK</span></td>
+  <td class="col-summary">The company described the Robotaxi GXR as the world’s first factory-installed, mass-produced right-hand-drive robotaxi.</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/grab-opens-southeast-asias-first-public-robotaxi-service" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Huawei targets 2 million AI chip shipments in 2027</span></td>
+  <td class="col-summary">Supply remains a hurdle. Morgan Stanley estimated China's domestic HBM3E supply could support about 800,000 AI accelerators in 2027.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/huawei-boosts-kirin-chip-investment-with-new-mate-90" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Chinese robot maker Lumos Robotics eyes 2028 IPO</span></td>
+  <td class="col-summary">The Shenzhen-based startup has raised over 1 billion yuan so far, with Mitsubishi Electric as one of its strategic backers.</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/chinese-robot-maker-lumos-robotics-eyes-2028-ipo" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan developer lures price-shy condo buyers with robot vacuums, smart blinds</span></td>
+  <td class="col-summary">Japan developer lures price-shy condo buyers with robot vacuums, smart blinds</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">SoftBank, Sony-backed venture develops sovereign physical AI models for Japan</span></td>
+  <td class="col-summary">SoftBank, Sony-backed venture develops sovereign physical AI models for Japan</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan's Renesas to buy US chip software developer Aras in $2.25bn deal</span></td>
+  <td class="col-summary">Japan's Renesas to buy US chip software developer Aras in $2.25bn deal</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA US stocks close higher for third day but Micron weighs on chip rally US stocks close higher for third day but Micron weighs on chip rally Semiconductor Read 2 CNA OpenAI says its researchers often can't tell what their AI tools decided, even on key choices OpenAI says its researchers often can't tell what their AI tools decided, even on key choices AI Read 3 DigiTimes DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key As the global automotive industry accelerates its transition toward AI-defined vehicles (AIDVs), AI applications are expanding beyond autonomous driving and voice recognition into a broader range of automotive services. AI Read 4 DigiTimes Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain In the past two years, Google's Willow chip and Microsoft's work on topological qubits have pushed expectations for quantum computing to new highs. Guin-dar Lin, director of the Trapped-Ion Quantum Computing Laboratory at Hon Hai Research Institute, thinks the excitement is justified but aimed at the wrong things. Quan SemiconductorLogistics Read 5 DigiTimes TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market Growing capex and capacity expansion by major semiconductor manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), Micron Technology, and ASE, alongside continued AI data center construction, are driving Taiwan's fab engineering industry into a prolonged period of order growth. SemiconductorAI Read 6 TechAsia China’s WeRide rolls out right-hand-drive robotaxi for SG, HK The company described the Robotaxi GXR as the world’s first factory-installed, mass-produced right-hand-drive robotaxi. Automation Read 7 TechAsia Huawei targets 2 million AI chip shipments in 2027 Supply remains a hurdle. Morgan Stanley estimated China's domestic HBM3E supply could support about 800,000 AI accelerators in 2027. AISemiconductor Read 8 TechAsia Chinese robot maker Lumos Robotics eyes 2028 IPO The Shenzhen-based startup has raised over 1 billion yuan so far, with Mitsubishi Electric as one of its strategic backers. Automation Read 9 NikkeiAsia Japan developer lures price-shy condo buyers with robot vacuums, smart blinds Japan developer lures price-shy condo buyers with robot vacuums, smart blinds Automation Read 10 NikkeiAsia SoftBank, Sony-backed venture develops sovereign physical AI models for Japan SoftBank, Sony-backed venture develops sovereign physical AI models for Japan AI Read 11 NikkeiAsia Japan's Renesas to buy US chip software developer Aras in $2.25bn deal Japan's Renesas to buy US chip software developer Aras in $2.25bn deal Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 18, 2026</title><link href="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 18, 2026" /><published>2026-12-18T08:01:08+00:00</published><updated>2026-12-18T08:01:08+00:00</updated><id>https://asiatechfeed.com/2026/12/18/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/18/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -803,105 +904,4 @@
   <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/equities/kioxia-other-japan-firms-issue-more-adrs-to-cash-in-on-ai-trade" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia Sea to invest over $928m in SG AI data center The Jurong Island facility will be the first data center that Sea designs and builds itself. AI Read 2 CNA Getty Images loses appeal in UK copyright lawsuit over AI image generator Getty Images loses appeal in UK copyright lawsuit over AI image generator AI Read 3 CNA Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island The upcoming facility is expected to begin operating by 2029 and create more than 90 new jobs. AI Read 4 DigiTimes Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year Delta Electronics (Delta) reported consolidated revenue of NT$719.59 billion (approx. US$21.82 billion) for November 2026 on December 9, down 3.6% month-over-month but up 42.4% year-over-year. Revenue reached its second-highest monthly level on record, staying above NT$70 billion for a second consecutive month. Electronics Read 5 DigiTimes Taiwan and Germany expand semiconductor and AI research partnership Taiwan and Germany held their second technology cooperation meeting in Taipei on December 8, 2026, bringing together Taiwan's National Science and Technology Council (NSTC), Germany's Federal Ministry of Research, Technology and Space (BMFTR), and representatives from major research institutions. The meeting advanced b SemiconductorAI Read 6 DigiTimes Systex revenue reaches record highs as AI and semiconductor demand accelerates Systex Corporation reported record consolidated revenue for November 2026 and the first 11 months of the year, driven by continued semiconductor industry expansion, overseas investment deployments, and rising demand for artificial intelligence (AI) computing infrastructure. November revenue reached NT$4.922 billion (ap SemiconductorAI Read 7 TechAsia Huawei Cloud launches AI agent platforms for APAC market Huawei Cloud also launched the AgentArts Co-Innovation Program and the CodeArts Agent Accelerator Program with regional customers and partners. AI Read 8 TechAsia TSMC revenue jumps 63.5% to November record on AI demand AI and high-performance computing drove two-thirds of TSMC’s quarterly revenue. AI Read 9 EETAsia Infineon Advances Rad-hard NOR Flash for Satellite Systems Infineon's CYRS17B512 combines rad-hard storage, error correction and plastic packaging for increasingly complex satellite electronics. The post Infineon Advances Rad-hard NOR Flash for Satellite Systems appeared first on EE Times Asia . Electronics Read 10 NikkeiAsia US Congress crafts chip bills while keeping up the heat on Nvidia's Huang US Congress crafts chip bills while keeping up the heat on Nvidia's Huang Semiconductor Read 11 NikkeiAsia Cactus and chips is TSMC's Arizona special dish Cactus and chips is TSMC's Arizona special dish Semiconductor Read 12 NikkeiAsia Kioxia, other Japan firms issue more ADRs to cash in on AI trade Kioxia, other Japan firms issue more ADRs to cash in on AI trade AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 09, 2026</title><link href="https://asiatechfeed.com/2026/12/09/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 09, 2026" /><published>2026-12-09T10:55:06+00:00</published><updated>2026-12-09T10:55:06+00:00</updated><id>https://asiatechfeed.com/2026/12/09/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/09/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">UN human rights chief urges AI regulation amid growing risk concerns</span></td>
-  <td class="col-summary">UN human rights chief urges AI regulation amid growing risk concerns</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns-6650846" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">SK Hynix shelves sale of stake in China packaging plant</span></td>
-  <td class="col-summary">SK Hynix has shelved the possible sale of a stake in its NAND flash packaging and testing plant in Chongqing, China, after four months of speculation over the facility's ownership. The South Korean memory chipmaker said it has no plans to sell a stake in the subsidiary but is still reviewing ways to make its packaging </td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL233/sk-hynix-packaging-plant-nand-testing.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Optical trio hit by triple pressure in November, eyes AI optical communications in 2027</span></td>
-  <td class="col-summary">November revenue at Genius Electronic Optical, Largan Precision, and Kinko Optical all declined from the same month in 2025, but each company faced different pressures. Largan and Genius saw seasonal pullbacks after the peak period for new smartphone orders, with Largan also affected by shrinking VR demand and delayed </td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209PD218/revenue-2027-2025-communications-gseo.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Alibaba folds DingTalk, Qwen Office into new enterprise AI unit</span></td>
-  <td class="col-summary">Alibaba has set up an Enterprise AI business unit that brings DingTalk, Qwen Office, Qoder and Lingyang under one leader, Yusen Chen, as the company tries to turn its separate workplace software products into a single AI offering for corporate customers.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL232/alibaba-qwen-business-software-tencent.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">SemiEng</span></td>
-  <td class="col-title"><span class="article-title">Signal And Power Integrity In The Era Of AI And Chiplets</span></td>
-  <td class="col-summary">Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">SemiEng</span></td>
-  <td class="col-title"><span class="article-title">Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance</span></td>
-  <td class="col-summary">How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://semiengineering.com/data-center-evolution-ddr5-dual-in-line-memory-modules-advance-server-performance/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Anthropic restricts Claude use to protect cryptography standards</span></td>
-  <td class="col-summary">The restrictions apply to Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and cover all users.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/anthropic-launches-ai-tools-review-approve-github-code" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Microsoft president urges mandatory safety tests for advanced AI</span></td>
-  <td class="col-summary">Smith likened his proposed AI safety oversight to the FDA's oversight of drugs.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/microsoft-tightens-oversight-ai-cloud-partner-projects" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Google rolls out Gemini AI image tools with Nano Banana 3</span></td>
-  <td class="col-summary">Google said Gemini’s editor can change selected objects without altering the rest of an image.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-rolls-faster-gemini-4-hydrogen-coding-agents" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Indian schools, training companies rush to meet demand for AI skills</span></td>
-  <td class="col-summary">Indian schools, training companies rush to meet demand for AI skills</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/indian-schools-training-companies-rush-to-meet-demand-for-ai-skills" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">South Korea calls Trump's chip policy 'contradictory'</span></td>
-  <td class="col-summary">South Korea calls Trump's chip policy 'contradictory'</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/economy/trade/south-korea-calls-trump-s-chip-policy-contradictory" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA UN human rights chief urges AI regulation amid growing risk concerns UN human rights chief urges AI regulation amid growing risk concerns AI Read 2 DigiTimes SK Hynix shelves sale of stake in China packaging plant SK Hynix has shelved the possible sale of a stake in its NAND flash packaging and testing plant in Chongqing, China, after four months of speculation over the facility's ownership. The South Korean memory chipmaker said it has no plans to sell a stake in the subsidiary but is still reviewing ways to make its packaging Semiconductor Read 3 DigiTimes Optical trio hit by triple pressure in November, eyes AI optical communications in 2027 November revenue at Genius Electronic Optical, Largan Precision, and Kinko Optical all declined from the same month in 2025, but each company faced different pressures. Largan and Genius saw seasonal pullbacks after the peak period for new smartphone orders, with Largan also affected by shrinking VR demand and delayed AI Read 4 DigiTimes Alibaba folds DingTalk, Qwen Office into new enterprise AI unit Alibaba has set up an Enterprise AI business unit that brings DingTalk, Qwen Office, Qoder and Lingyang under one leader, Yusen Chen, as the company tries to turn its separate workplace software products into a single AI offering for corporate customers. AI Read 5 SemiEng Signal And Power Integrity In The Era Of AI And Chiplets Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, timing, and power delivery. The post Signal And Power Integrity In The Era Of AI And Chiplets appeared first on Semiconductor Engineering . SemiconductorAI Read 6 SemiEng Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance How DDR5 DIMMs address the growing demands for memory bandwidth, capacity, low latency, and energy efficiency in agentic AI workloads. The post Data Center Evolution: DDR5 Dual In-Line Memory Modules Advance Server Performance appeared first on Semiconductor Engineering . SemiconductorAI Read 7 TechAsia Anthropic restricts Claude use to protect cryptography standards The restrictions apply to Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and cover all users. Semiconductor Read 8 TechAsia Microsoft president urges mandatory safety tests for advanced AI Smith likened his proposed AI safety oversight to the FDA's oversight of drugs. AIPharmaceutical Read 9 TechAsia Google rolls out Gemini AI image tools with Nano Banana 3 Google said Gemini’s editor can change selected objects without altering the rest of an image. AI Read 10 NikkeiAsia Indian schools, training companies rush to meet demand for AI skills Indian schools, training companies rush to meet demand for AI skills AI Read 11 NikkeiAsia South Korea calls Trump's chip policy 'contradictory' South Korea calls Trump's chip policy 'contradictory' Semiconductor Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia Sea to invest over $928m in SG AI data center The Jurong Island facility will be the first data center that Sea designs and builds itself. AI Read 2 CNA Getty Images loses appeal in UK copyright lawsuit over AI image generator Getty Images loses appeal in UK copyright lawsuit over AI image generator AI Read 3 CNA Tech giant Sea to invest over S$1.2 billion in AI data centre on Jurong Island The upcoming facility is expected to begin operating by 2029 and create more than 90 new jobs. AI Read 4 DigiTimes Delta Electronics November revenue hits second-highest ever; liquid cooling tops 2025 full-year Delta Electronics (Delta) reported consolidated revenue of NT$719.59 billion (approx. US$21.82 billion) for November 2026 on December 9, down 3.6% month-over-month but up 42.4% year-over-year. Revenue reached its second-highest monthly level on record, staying above NT$70 billion for a second consecutive month. Electronics Read 5 DigiTimes Taiwan and Germany expand semiconductor and AI research partnership Taiwan and Germany held their second technology cooperation meeting in Taipei on December 8, 2026, bringing together Taiwan's National Science and Technology Council (NSTC), Germany's Federal Ministry of Research, Technology and Space (BMFTR), and representatives from major research institutions. The meeting advanced b SemiconductorAI Read 6 DigiTimes Systex revenue reaches record highs as AI and semiconductor demand accelerates Systex Corporation reported record consolidated revenue for November 2026 and the first 11 months of the year, driven by continued semiconductor industry expansion, overseas investment deployments, and rising demand for artificial intelligence (AI) computing infrastructure. November revenue reached NT$4.922 billion (ap SemiconductorAI Read 7 TechAsia Huawei Cloud launches AI agent platforms for APAC market Huawei Cloud also launched the AgentArts Co-Innovation Program and the CodeArts Agent Accelerator Program with regional customers and partners. AI Read 8 TechAsia TSMC revenue jumps 63.5% to November record on AI demand AI and high-performance computing drove two-thirds of TSMC’s quarterly revenue. AI Read 9 EETAsia Infineon Advances Rad-hard NOR Flash for Satellite Systems Infineon's CYRS17B512 combines rad-hard storage, error correction and plastic packaging for increasingly complex satellite electronics. The post Infineon Advances Rad-hard NOR Flash for Satellite Systems appeared first on EE Times Asia . Electronics Read 10 NikkeiAsia US Congress crafts chip bills while keeping up the heat on Nvidia's Huang US Congress crafts chip bills while keeping up the heat on Nvidia's Huang Semiconductor Read 11 NikkeiAsia Cactus and chips is TSMC's Arizona special dish Cactus and chips is TSMC's Arizona special dish Semiconductor Read 12 NikkeiAsia Kioxia, other Japan firms issue more ADRs to cash in on AI trade Kioxia, other Japan firms issue more ADRs to cash in on AI trade AI Read]]></summary></entry></feed>
