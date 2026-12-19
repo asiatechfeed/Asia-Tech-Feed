@@ -1,38 +1,37 @@
 {
   "date": "2026-12-19",
-  "count": 11,
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-19-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "US stocks close higher for third day but Micron weighs on chip rally",
+      "title": "Kakao, Naver shares fall over 7% on AI assistant ad fears",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/naver-kakao-roll-ai-agents-core-growth-slows"
+    },
+    {
+      "title": "Broadcom outpaces Nvidia\u2019s Q3 growth on custom AI chips: source",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/nvidia-pauses-china-shipments-exportcompliant-ai-chips"
+    },
+    {
+      "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
+      "url": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741"
     },
     {
-      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
-    },
-    {
-      "title": "DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
+      "title": "US targets Taiwan's AI server trade in sweeping export crackdown",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html"
+      "url": "https://www.digitimes.com/news/a20261219VL201/taiwan-supermicro-2026-nvidia.html"
     },
     {
-      "title": "Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html"
-    },
-    {
-      "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html"
+      "title": "Micron shares drop 7.5% as it warns of softer chip demand",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/micron-breaks-ground-93b-japan-memory-expansion"
     }
   ],
   "source_stats": [
@@ -49,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -129,8 +128,8 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
-      "relevant": 2,
+      "fetched": 0,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -166,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 10,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
@@ -193,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 16,
+      "relevant": 10,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
