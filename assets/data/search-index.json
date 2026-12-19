@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "US stocks close higher for third day but Micron weighs on chip rally",
+    "summary": "US stocks close higher for third day but Micron weighs on chip rally",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+    "summary": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "DIGITIMES Insight: Smart cockpits evolve into personal AI agents as ecosystem integration becomes key",
+    "summary": "As the global automotive industry accelerates its transition toward AI-defined vehicles (AIDVs), AI applications are expanding beyond autonomous driving and voice recognition into a broader range of automotive services.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216PD219/smart-cockpit-ai-agent-automotive-2030.html"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain",
+    "summary": "In the past two years, Google's Willow chip and Microsoft's work on topological qubits have pushed expectations for quantum computing to new highs. Guin-dar Lin, director of the Trapped-Ion Quantum Computing Laboratory at Hon Hai Research Institute, thinks the excitement is justified but aimed at the wrong things. Quan",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "TSMC, Micron, ASE expansion drives Taiwan fab engineering suppliers into US market",
+    "summary": "Growing capex and capacity expansion by major semiconductor manufacturers, including Taiwan Semiconductor Manufacturing Company (TSMC), Micron Technology, and ASE, alongside continued AI data center construction, are driving Taiwan's fab engineering industry into a prolonged period of order growth.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261217PD213/fab-taiwan-tsmc-capex-expansion.html"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "China’s WeRide rolls out right-hand-drive robotaxi for SG, HK",
+    "summary": "The company described the Robotaxi GXR as the world’s first factory-installed, mass-produced right-hand-drive robotaxi.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://www.techinasia.com/grab-opens-southeast-asias-first-public-robotaxi-service"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Huawei targets 2 million AI chip shipments in 2027",
+    "summary": "Supply remains a hurdle. Morgan Stanley estimated China's domestic HBM3E supply could support about 800,000 AI accelerators in 2027.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/huawei-boosts-kirin-chip-investment-with-new-mate-90"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Chinese robot maker Lumos Robotics eyes 2028 IPO",
+    "summary": "The Shenzhen-based startup has raised over 1 billion yuan so far, with Mitsubishi Electric as one of its strategic backers.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://www.techinasia.com/chinese-robot-maker-lumos-robotics-eyes-2028-ipo"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+    "summary": "Japan developer lures price-shy condo buyers with robot vacuums, smart blinds",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://asia.nikkei.com/business/markets/property/japan-developer-lures-price-shy-condo-buyers-with-robot-vacuums-smart-blinds"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+    "summary": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+    "summary": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+  },
+  {
     "date": "2026-12-18",
     "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
     "summary": "Huawei could miss the target due to China's shortage of high-bandwidth memory (HBM), following Washington's tightening of export controls on certain advanced HBM products bound for China in 2024.",
