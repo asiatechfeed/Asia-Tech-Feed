@@ -1,39 +1,96 @@
 [
   {
     "date": "2026-12-20",
-    "title": "Foxconn interview, part 3: can Taiwan become quantum's TSMC?",
-    "summary": "Taiwan's quantum industry has moved from watching to following, but it still trails its rivals in investment and ecosystem maturity. The US has tech giants, national labs, universities and venture capital working together. Europe has long-running flagship programmes and cross-border frameworks. Japan, South Korea and S",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
+    "title": "China’s Horizon Robotics expands chip licensing business",
+    "summary": "Horizon's JV with Volkswagen's CARIAD develops driving systems for VW models sold in China.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "Semiconductor",
-      "Logistics"
+      "Automation"
     ],
-    "url": "https://www.digitimes.com/news/a20261214PD210/taiwan-investment-materials-hardware.html"
+    "url": "https://www.techinasia.com/volkswagen-horizon-robotics-team-ai-driving-china"
   },
   {
     "date": "2026-12-20",
-    "title": "Japan's chip materials suppliers boost capacity for AI packaging",
-    "summary": "Japanese semiconductor materials suppliers are expanding production of wafer-processing tapes and insulating materials as increasingly complex artificial intelligence (AI) chips drive demand for advanced packaging, with additional capacity scheduled to come online in 2027 and 2028.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
+    "title": "Tencent partners with Hong Kong agency for AI skills training",
+    "summary": "Learners completing core modules and an assessment will get a digital badge and e-certificate.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
-      "Semiconductor",
       "AI"
     ],
-    "url": "https://www.digitimes.com/news/a20261218VL230/materials-packaging-capacity-production-manufacturing.html"
+    "url": "https://www.techinasia.com/tencent-cloud-malayan-united-industries-explore-ai-tieup"
   },
   {
     "date": "2026-12-20",
-    "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
-    "summary": "Micron Technology and Apple are expanding their strategic partnership. Apple will make a direct financial commitment of about US$8.5 billion to buy low-power memory made at Micron's plant in Manassas, Virginia, for use with Apple's in-house 5G cellular modem chips. The deal supports Apple's policy of bringing its suppl",
+    "title": "US AI startup Cognition plans sales expansion in Israel",
+    "summary": "Cognition works with local partner Proceed Tech for licensing, integration, and support in Israel.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/us-ai-startup-cognition-enters-japan-for-asia-debut"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact",
+    "summary": "Zhen Ding Technology Chairman Charles Shen received the 20th Pan Wen Yuan Prize on December 17 in recognition of his long-term contributions to the printed circuit board (PCB) industry, including in corporate management, industrial upgrading, technological innovation, sustainable development, and talent development.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
+      "AI",
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261218PD237/zhen-ding-pcb-demand-market-development.html"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+    "summary": "South Korean AI chip startup Rebellions is accelerating its expansion into the public sector, seeking to improve the commercial competitiveness of its internally developed neural processing units (NPUs) through deployments in government services, power infrastructure and public safety, while pursuing overseas sovereign",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
       "Semiconductor",
       "Logistics"
     ],
-    "url": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html"
+    "url": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+    "summary": "Samsung Electronics is reportedly developing faster versions of its eighth- and ninth-generation NAND flash chips to meet demand for high-performance storage as large-scale investment in its next-generation V10 NAND faces delays.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
+    "summary": "LG pivots to physical AI as Chinese rivals surge in appliances",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/electronics/lg-pivots-to-physical-ai-as-chinese-rivals-surge-in-appliances"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Go master Shin cracks AI barrier with win over KataGo, sets up series decider",
+    "summary": "Shin Jin-seo finally broke through against artificial intelligence on Sunday, defeating KataGo by four and a half points to become the first professio",
+    "source": "KED Global",
+    "short": "KED",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.kedglobal.com/artificial-intelligence/newsView/ked202607190001"
   },
   {
     "date": "2026-12-19",
