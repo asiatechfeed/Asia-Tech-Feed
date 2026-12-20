@@ -1,38 +1,25 @@
 {
   "date": "2026-12-20",
-  "count": 8,
+  "count": 3,
   "sources": [
-    "DigiTimes",
-    "KED",
-    "NikkeiAsia",
-    "TechAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-20-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "China\u2019s Horizon Robotics expands chip licensing business",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/volkswagen-horizon-robotics-team-ai-driving-china"
-    },
-    {
-      "title": "Tencent partners with Hong Kong agency for AI skills training",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/tencent-cloud-malayan-united-industries-explore-ai-tieup"
-    },
-    {
-      "title": "US AI startup Cognition plans sales expansion in Israel",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/us-ai-startup-cognition-enters-japan-for-asia-debut"
-    },
-    {
-      "title": "Zhen Ding chair says AI demand remains firm, US curbs have limited PCB impact",
+      "title": "Micron says it has no strategic memory deals with China-based customers",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218PD237/zhen-ding-pcb-demand-market-development.html"
+      "url": "https://www.digitimes.com/news/a20261218VL225/micron-earnings-2027-demand-samsung.html"
     },
     {
-      "title": "Rebellions taps Taiwan supply chain for global sovereign AI push",
+      "title": "Kioxia to acquire Toshiba's Philippine SSD assembly business as AI drives enterprise demand",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218PD214/government-ai-chip-startup-expansion-manufacturing.html"
+      "url": "https://www.digitimes.com/news/a20261218PD238/kioxia-ssd-toshiba-nand-business.html"
+    },
+    {
+      "title": "China maps out humanoid robot standards system, targeting 100 key standards by 2028",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html"
     }
   ],
   "source_stats": [
@@ -129,8 +116,8 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
-      "relevant": 2,
+      "fetched": 0,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -168,7 +155,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -177,7 +164,7 @@
       "fetched": 20,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -193,9 +180,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 10,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
