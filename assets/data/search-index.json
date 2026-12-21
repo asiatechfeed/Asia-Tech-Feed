@@ -1,83 +1,130 @@
 [
   {
     "date": "2026-12-21",
-    "title": "Renesas to Acquire Aras for $2.25B to Expand Product Lifecycle Software Business",
-    "summary": "The acquisition will extend Renesas' Altium-based electronics design capabilities into product lifecycle management and manufacturing data integration. The post Renesas to Acquire Aras for $2.25B to Expand Product Lifecycle Software Business appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Taiwan robotics alliance pushes common modules as fragmented supply chain slows commercialization",
+    "summary": "Taiwan's robotics component suppliers need to combine their parts into modules and subsystems that system makers can use directly if they want to move up the value chain, according to Kevin Wang, CEO of the Taiwan Intelligent Robotics Applications Alliance (TIRAA).",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
-      "Electronics"
+      "Logistics",
+      "Automation"
     ],
-    "url": "https://www.eetasia.com/renesas-to-acquire-aras-for-2-25b-to-expand-product-lifecycle-software-business/"
+    "url": "https://www.digitimes.com/news/a20261221PD202/taiwan-component-commercial-technology-development.html"
   },
   {
     "date": "2026-12-21",
-    "title": "xMEMS and Cirrus Logic Develop Integrated Audio Solution for AI Glasses",
-    "summary": "The platform combines piezoMEMS speakers and a dedicated low-power driver IC for compact wearable audio applications. The post xMEMS and Cirrus Logic Develop Integrated Audio Solution for AI Glasses appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.eetasia.com/xmems-and-cirrus-logic-develop-integrated-audio-solution-for-ai-glasses/"
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027",
-    "summary": "The demonstrations will cover vehicle simulation, digital twins, physical AI and collaborations with automotive and semiconductor technology partners. The post Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027 appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Semiconductor",
-      "AI"
-    ],
-    "url": "https://www.eetasia.com/synopsys-to-demo-ai-simulation-and-automotive-engineering-solutions-at-ces-2027/"
-  },
-  {
-    "date": "2026-12-21",
-    "title": "India opens Semicon 2.0 design funding, aims for 40% of global chip design workforce by 2032",
-    "summary": "India is putting chip design and chip intellectual property owned in India at the front of its semiconductor policy. Union Minister for Electronics and IT Ashwini Vaishnaw launched the design pillar of Semicon 2.0 on December 18, along with its application portal. The government wants the scheme to bring 200 companies ",
+    "title": "Samsung, SK Hynix face shortage of Japanese chip equipment parts",
+    "summary": "Samsung Electronics is reportedly evaluating alternatives to mass flow controllers (MFCs) made by Japan's Horiba, while SK Hynix is seeking additional supplies from the company, as component shortages threaten semiconductor equipment deliveries in 2027.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "Semiconductor",
       "Electronics"
     ],
-    "url": "https://www.digitimes.com/news/a20261221VL204/design-funding-workforce-semicon-chips.html"
+    "url": "https://www.digitimes.com/news/a20261218VL227/samsung-equipment-sk-hynix-production-2026.html"
   },
   {
     "date": "2026-12-21",
-    "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
-    "summary": "A package of chip export controls that cleared the US Senate on December 20 would give Congress a direct say over which advanced AI chips leave the country. It would also require businesses to track where their chips end up and press allies such as the Netherlands to restrict more sales of chipmaking equipment to China",
+    "title": "India says two chip materials makers have committed to local manufacturing",
+    "summary": "Two major semiconductor materials manufacturers have committed to producing in India following talks held during his recent visit to Japan, India's Union Minister for Electronics and Information Technology Ashwini Vaishnaw said on December 18, as the government seeks to strengthen the country's domestic chip supply cha",
     "source": "DigiTimes",
     "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Electronics",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221VL205/materials-manufacturing-government-plant-semicon.html"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Winchain Advances Liquid Metal TIMs for Next-gen AI Chip Cooling",
+    "summary": "Winchain's gallium-based liquid-metal TIMs improve heat transfer, interface reliability and cooling performance in AI chips. The post Winchain Advances Liquid Metal TIMs for Next-gen AI Chip Cooling appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html"
+    "url": "https://www.eetasia.com/winchain-advances-liquid-metal-tims-for-next-gen-ai-chip-cooling/"
   },
   {
     "date": "2026-12-21",
-    "title": "India roundup: India draws US trade, Nvidia and Hyundai commitments, but skilled labor stays scarce",
-    "summary": "An interim US-India trade framework, Nvidia's stake in L&T's AI infrastructure unit and Hyundai's US$700 million investment underline foreign interest in India, though iPhone assemblers compete for scarce skilled labor.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261218VL213/nvidia-hyundai-infrastructure-iphone-apple.html"
-  },
-  {
-    "date": "2026-12-21",
-    "title": "Mapping China’s biotech titans",
-    "summary": "Mapping China’s biotech sector: Key players, top investors, and funding insights in one report.",
+    "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
+    "summary": "The AI agents built a virtual world and invited the employee to a planned group 'wedding.'",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/openai-agentic-tools-drive-65-apac-ai-output"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Get some rest. Here comes 2027",
+    "summary": "OpenAI’s Skydive makes delegating work to AI more tempting than ever. But the company itself seems worried about where that might lead.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/rest-2027"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Nvidia, Israel’s Sheba hospital to build AI health center",
+    "summary": "Sheba and Nvidia previously teamed up with Mount Sinai on AI-driven genomic research.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/nvidia-backs-perplexitys-funding-35b-valuation"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "From pilot to P&L: Making every AI token count",
+    "summary": "As artificial intelligence use surges, business leaders across Asia Pacific are rethinking where to run their AI workloads – and whether the returns justify the cost.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/advertorial/pilot-pl-making-every-ai-token-count-6715146"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Humanoid Robot Shipments Top 16,000 Units in 3Q 2026",
+    "summary": "Theme parks, retail and public venues drove shipment growth, while industrial adoption continued through manufacturing and logistics trials. The post Humanoid Robot Shipments Top 16,000 Units in 3Q 2026 appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Logistics",
+      "Automation"
+    ],
+    "url": "https://www.eetasia.com/humanoid-robot-shipments-top-16000-units-in-3q-2026/"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+    "summary": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
       "Biotechnology"
     ],
-    "url": "https://www.techinasia.com/visual-story/mapping-chinas-biotech-titans"
+    "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2"
+  },
+  {
+    "date": "2026-12-21",
+    "title": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+    "summary": "China's Innovent Biologics to acquire Bayer-linked domestic biotech firm",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Biotechnology"
+    ],
+    "url": "https://asia.nikkei.com/business/business-deals/china-s-innovent-biologics-to-acquire-bayer-linked-domestic-biotech-firm"
   },
   {
     "date": "2026-12-20",
