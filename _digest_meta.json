@@ -1,39 +1,38 @@
 {
   "date": "2026-12-22",
-  "count": 12,
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-22-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion",
+      "title": "China AI chip scandal exposes more challenging problem",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221PD222/taiwan-cash-flow-revenue-2026-capacity.html"
+      "url": "https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html"
     },
     {
-      "title": "Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs",
+      "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221PD221/microsoft-security-ceo-cybersecurity-software.html"
+      "url": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html"
     },
     {
-      "title": "Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US",
+      "title": "Anthropic's revenue lead exposes widening divide between AI adoption and monetization",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html"
+      "url": "https://www.digitimes.com/news/a20261222VL213/anthropic-llm-commercial-revenue-2026.html"
     },
     {
-      "title": "ST Adds InP Laser Technology to Optical Interconnect Platform",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/st-adds-inp-laser-technology-to-optical-interconnect-platform/"
+      "title": "LG Electronics deepens Google tie-up on in-car software",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/lg-electronics-logs-record-q1-revenue-profit-33"
     },
     {
-      "title": "QBit\u2019s QB77 Security SoC Gains NIST Validation and Overseas Customers",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/qbits-qb77-security-soc-gains-nist-validation-and-overseas-customers/"
+      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
@@ -151,14 +150,14 @@
       "fetched": 10,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 31,
+      "fetched": 59,
+      "relevant": 48,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 8,
+      "relevant": 9,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -194,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 18,
+      "relevant": 20,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
