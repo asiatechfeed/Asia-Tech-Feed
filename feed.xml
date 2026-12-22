@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-22T00:04:45+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 22, 2026</title><link href="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 22, 2026" /><published>2026-12-22T00:03:38+00:00</published><updated>2026-12-22T00:03:38+00:00</updated><id>https://asiatechfeed.com/2026/12/22/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-22T06:24:27+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 22, 2026</title><link href="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 22, 2026" /><published>2026-12-22T06:23:47+00:00</published><updated>2026-12-22T06:23:47+00:00</updated><id>https://asiatechfeed.com/2026/12/22/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -13,101 +13,93 @@
 <tr>
   <td class="col-num">1</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion</span></td>
-  <td class="col-summary">The AI boom is making Taiwanese companies a fortune, so why is Taiwan facing a cash crunch? According to Taiwan's central bank, AI supply chain companies need far more funding than usual. Besides capital spending, they must pay upfront for high-priced key components and prepay for production capacity.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD222/taiwan-cash-flow-revenue-2026-capacity.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">China AI chip scandal exposes more challenging problem</span></td>
+  <td class="col-summary">Zhonghao Xinying was one of the few Chinese AI chip start-ups to claim profitability. Regulators now allege that much of its business existed only on paper, casting doubt on its investors' exit plans and raising wider questions about demand for China's homegrown chips.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs</span></td>
-  <td class="col-summary">Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software. Microsoft CEO Satya Nadella has called for lower costs for cybersecurity providers using advanced AI tools, while the company is bringing forward its deadline for upgrading to post-quantum cryptography (PQC) to the end</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD221/microsoft-security-ceo-cybersecurity-software.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China</span></td>
+  <td class="col-summary">Congress has sent President Donald Trump a bill that would write limits on AI chip sales to China into federal law. Nvidia's most advanced chips would be off-limits, and every other China sale would need congressional notice and proof that US customers get served first.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US</span></td>
-  <td class="col-summary">Samsung Electronics and SK Hynix are under pressure to build DRAM production lines in the US. Their US investments so far are concentrated in foundry and advanced packaging. Now that the US has raised the trade deficit as a problem at the latest US-South Korea summit, the industry worries that Washington will go furthe</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Anthropic's revenue lead exposes widening divide between AI adoption and monetization</span></td>
+  <td class="col-summary">A commercial contradiction is emerging at the forefront of the global AI industry as large language models (LLMs) increasingly penetrate industries and reshape how people approach work and everyday life.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222VL213/anthropic-llm-commercial-revenue-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">ST Adds InP Laser Technology to Optical Interconnect Platform</span></td>
-  <td class="col-summary">ST Lumiere combines indium phosphide lasers, silicon photonics and BiCMOS to address AI data center connectivity demands. The post ST Adds InP Laser Technology to Optical Interconnect Platform appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/st-adds-inp-laser-technology-to-optical-interconnect-platform/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">LG Electronics deepens Google tie-up on in-car software</span></td>
+  <td class="col-summary">The work involves LG’s Vehicle Solution Company and builds on an automotive partnership the companies announced earlier in May 2026.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/lg-electronics-logs-record-q1-revenue-profit-33" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers</span></td>
-  <td class="col-summary">Taiwanese chipmaker expands post-quantum security portfolio as QB77 adoption and revenue increase across international markets. The post QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/qbits-qb77-security-soc-gains-nist-validation-and-overseas-customers/" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Anthropic expects self-improving AI to arrive by next summer, FT reports</span></td>
+  <td class="col-summary">Anthropic expects self-improving AI to arrive by next summer, FT reports</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">US lawmakers pass chip export restrictions aimed at China</span></td>
-  <td class="col-summary">House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Inflation, AI and debt will test central bankers' mettle in 2027</span></td>
+  <td class="col-summary">Inflation, AI and debt will test central bankers' mettle in 2027</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027-6731296" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Mapping the dominant players in Israel’s AI field</span></td>
-  <td class="col-summary">Mapping Israel's AI sector: Key players, top investors, and funding insights in one report.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/visual-story/mapping-dominant-players-israels-ai-field" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Delivering food, cleaning spills: How robots are being tested at Punggol Digital District</span></td>
+  <td class="col-summary">Punggol Digital District's advanced infrastructure supports robots carrying out everyday tasks, but experts say deploying them elsewhere could prove more challenging.</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/robots-punggol-digital-district-food-delivery-cleaning-6731251" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">8</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Samsung, SK hynix plan 60% increase in chip spending</span></td>
-  <td class="col-summary">Omdia raised its 2027 DRAM average selling price growth forecast from 31.5% to 40.9%.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Moonshot unveils faster, lower-cost Kimi AI model</span></td>
+  <td class="col-summary">Kimi Code offers a command-line interface, VS Code extension, and desktop app for developers.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/moonshot-ai-explores-k3-deals-microsoft-amazon-google" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">9</td>
   <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Samsung forecast to top SK hynix in AI memory in 2027</span></td>
-  <td class="col-summary">SK hynix’s share is expected to fall to 37% from 46%.</td>
+  <td class="col-title"><span class="article-title">27 Southeast Asian AI startups to watch in 2027</span></td>
+  <td class="col-summary">Where can Southeast Asia win in AI? Our newsroom has picked 27 startups that could offer some answers.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/samsung-q3-net-profit-hits-56b-ai-chip-demand" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/visual-story/27-southeast-asian-ai-startups-watch-2027" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">10</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Advanced drugs, AI tools shrink Japan's medical sales force</span></td>
-  <td class="col-summary">Advanced drugs, AI tools shrink Japan's medical sales force</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Asian tech stocks slump as US passes AI chip export control bill</span></td>
+  <td class="col-summary">Asian tech stocks slump as US passes AI chip export control bill</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/asian-tech-stocks-slump-as-us-passes-ai-chip-export-control-bill" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">11</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">US Congress passes sweeping controls on chip exports to China</span></td>
-  <td class="col-summary">US Congress passes sweeping controls on chip exports to China</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan plans rapid renewable buildup to power AI data centers</span></td>
-  <td class="col-summary">Japan plans rapid renewable buildup to power AI data centers</td>
+  <td class="col-title"><span class="article-title">Copper prices caught in tug of war between AI jitters and tight supply</span></td>
+  <td class="col-summary">Copper prices caught in tug of war between AI jitters and tight supply</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion The AI boom is making Taiwanese companies a fortune, so why is Taiwan facing a cash crunch? According to Taiwan's central bank, AI supply chain companies need far more funding than usual. Besides capital spending, they must pay upfront for high-priced key components and prepay for production capacity. AILogistics Read 2 DigiTimes Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software. Microsoft CEO Satya Nadella has called for lower costs for cybersecurity providers using advanced AI tools, while the company is bringing forward its deadline for upgrading to post-quantum cryptography (PQC) to the end AI Read 3 DigiTimes Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US Samsung Electronics and SK Hynix are under pressure to build DRAM production lines in the US. Their US investments so far are concentrated in foundry and advanced packaging. Now that the US has raised the trade deficit as a problem at the latest US-South Korea summit, the industry worries that Washington will go furthe ElectronicsSemiconductor Read 4 EETAsia ST Adds InP Laser Technology to Optical Interconnect Platform ST Lumiere combines indium phosphide lasers, silicon photonics and BiCMOS to address AI data center connectivity demands. The post ST Adds InP Laser Technology to Optical Interconnect Platform appeared first on EE Times Asia . AI Read 5 EETAsia QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers Taiwanese chipmaker expands post-quantum security portfolio as QB77 adoption and revenue increase across international markets. The post QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers appeared first on EE Times Asia . Semiconductor Read 6 CNA US lawmakers pass chip export restrictions aimed at China House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race. Semiconductor Read 7 TechAsia Mapping the dominant players in Israel’s AI field Mapping Israel's AI sector: Key players, top investors, and funding insights in one report. AI Read 8 TechAsia Samsung, SK hynix plan 60% increase in chip spending Omdia raised its 2027 DRAM average selling price growth forecast from 31.5% to 40.9%. Semiconductor Read 9 TechAsia Samsung forecast to top SK hynix in AI memory in 2027 SK hynix’s share is expected to fall to 37% from 46%. AI Read 10 NikkeiAsia Advanced drugs, AI tools shrink Japan's medical sales force Advanced drugs, AI tools shrink Japan's medical sales force AIPharmaceutical Read 11 NikkeiAsia US Congress passes sweeping controls on chip exports to China US Congress passes sweeping controls on chip exports to China Semiconductor Read 12 NikkeiAsia Japan plans rapid renewable buildup to power AI data centers Japan plans rapid renewable buildup to power AI data centers AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 21, 2026</title><link href="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 21, 2026" /><published>2026-12-21T08:00:44+00:00</published><updated>2026-12-21T08:00:44+00:00</updated><id>https://asiatechfeed.com/2026/12/21/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes China AI chip scandal exposes more challenging problem Zhonghao Xinying was one of the few Chinese AI chip start-ups to claim profitability. Regulators now allege that much of its business existed only on paper, casting doubt on its investors' exit plans and raising wider questions about demand for China's homegrown chips. AISemiconductor Read 2 DigiTimes Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China Congress has sent President Donald Trump a bill that would write limits on AI chip sales to China into federal law. Nvidia's most advanced chips would be off-limits, and every other China sale would need congressional notice and proof that US customers get served first. AISemiconductor Read 3 DigiTimes Anthropic's revenue lead exposes widening divide between AI adoption and monetization A commercial contradiction is emerging at the forefront of the global AI industry as large language models (LLMs) increasingly penetrate industries and reshape how people approach work and everyday life. AI Read 4 TechAsia LG Electronics deepens Google tie-up on in-car software The work involves LG’s Vehicle Solution Company and builds on an automotive partnership the companies announced earlier in May 2026. Electronics Read 5 CNA Anthropic expects self-improving AI to arrive by next summer, FT reports Anthropic expects self-improving AI to arrive by next summer, FT reports AI Read 6 CNA Inflation, AI and debt will test central bankers' mettle in 2027 Inflation, AI and debt will test central bankers' mettle in 2027 AI Read 7 CNA Delivering food, cleaning spills: How robots are being tested at Punggol Digital District Punggol Digital District's advanced infrastructure supports robots carrying out everyday tasks, but experts say deploying them elsewhere could prove more challenging. Automation Read 8 TechAsia Moonshot unveils faster, lower-cost Kimi AI model Kimi Code offers a command-line interface, VS Code extension, and desktop app for developers. AI Read 9 TechAsia 27 Southeast Asian AI startups to watch in 2027 Where can Southeast Asia win in AI? Our newsroom has picked 27 startups that could offer some answers. AI Read 10 NikkeiAsia Asian tech stocks slump as US passes AI chip export control bill Asian tech stocks slump as US passes AI chip export control bill AISemiconductor Read 11 NikkeiAsia Copper prices caught in tug of war between AI jitters and tight supply Copper prices caught in tug of war between AI jitters and tight supply AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 21, 2026</title><link href="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 21, 2026" /><published>2026-12-21T08:00:44+00:00</published><updated>2026-12-21T08:00:44+00:00</updated><id>https://asiatechfeed.com/2026/12/21/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
