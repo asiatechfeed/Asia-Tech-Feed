@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-21",
-  "count": 8,
+  "date": "2026-12-22",
+  "count": 12,
   "sources": [
     "CNA",
     "DigiTimes",
+    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-21-asia-tech-news-digest.md",
+  "post_file": "2026-12-22-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "69% of Singapore SMEs plan bigger AI budgets: Xero",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/meta-links-smallbusiness-ai-muse-adobe-hubspot-xero"
-    },
-    {
-      "title": "He sold his AI tutor, then tried to turn \u00a3100 into \u00a31 million",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/sold-ai-tutor-turn-100-1m"
-    },
-    {
-      "title": "Tesla's Terafab R&D investment surges to US$8 billion",
+      "title": "The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221PD225/investment-tesla-texas-production-2026.html"
+      "url": "https://www.digitimes.com/news/a20261221PD222/taiwan-cash-flow-revenue-2026-capacity.html"
     },
     {
-      "title": "Ooredoo reportedly pauses Indonesia data center deal amid US chip curbs",
+      "title": "Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html"
+      "url": "https://www.digitimes.com/news/a20261221PD221/microsoft-security-ceo-cybersecurity-software.html"
     },
     {
-      "title": "Taiwan Steel Group launches tech transformation across five growth areas",
+      "title": "Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218PD213/taiwan-materials-technology-manufacturing-communications.html"
+      "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html"
+    },
+    {
+      "title": "ST Adds InP Laser Technology to Optical Interconnect Platform",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/st-adds-inp-laser-technology-to-optical-interconnect-platform/"
+    },
+    {
+      "title": "QBit\u2019s QB77 Security SoC Gains NIST Validation and Overseas Customers",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/qbits-qb77-security-soc-gains-nist-validation-and-overseas-customers/"
     }
   ],
   "source_stats": [
@@ -129,7 +130,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -150,14 +151,14 @@
       "fetched": 10,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 46,
-      "relevant": 36,
+      "fetched": 35,
+      "relevant": 31,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,14 +169,14 @@
       "fetched": 50,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
       "source": "KED",
       "name": "KED Global",
-      "fetched": 20,
-      "relevant": 5,
+      "fetched": 0,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -193,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 16,
+      "relevant": 18,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
