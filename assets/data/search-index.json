@@ -1,5 +1,140 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion",
+    "summary": "The AI boom is making Taiwanese companies a fortune, so why is Taiwan facing a cash crunch? According to Taiwan's central bank, AI supply chain companies need far more funding than usual. Besides capital spending, they must pay upfront for high-priced key components and prepay for production capacity.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221PD222/taiwan-cash-flow-revenue-2026-capacity.html"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs",
+    "summary": "Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software. Microsoft CEO Satya Nadella has called for lower costs for cybersecurity providers using advanced AI tools, while the company is bringing forward its deadline for upgrading to post-quantum cryptography (PQC) to the end",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221PD221/microsoft-security-ceo-cybersecurity-software.html"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US",
+    "summary": "Samsung Electronics and SK Hynix are under pressure to build DRAM production lines in the US. Their US investments so far are concentrated in foundry and advanced packaging. Now that the US has raised the trade deficit as a problem at the latest US-South Korea summit, the industry worries that Washington will go furthe",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "ST Adds InP Laser Technology to Optical Interconnect Platform",
+    "summary": "ST Lumiere combines indium phosphide lasers, silicon photonics and BiCMOS to address AI data center connectivity demands. The post ST Adds InP Laser Technology to Optical Interconnect Platform appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/st-adds-inp-laser-technology-to-optical-interconnect-platform/"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers",
+    "summary": "Taiwanese chipmaker expands post-quantum security portfolio as QB77 adoption and revenue increase across international markets. The post QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.eetasia.com/qbits-qb77-security-soc-gains-nist-validation-and-overseas-customers/"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "US lawmakers pass chip export restrictions aimed at China",
+    "summary": "House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Mapping the dominant players in Israel’s AI field",
+    "summary": "Mapping Israel's AI sector: Key players, top investors, and funding insights in one report.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/visual-story/mapping-dominant-players-israels-ai-field"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Samsung, SK hynix plan 60% increase in chip spending",
+    "summary": "Omdia raised its 2027 DRAM average selling price growth forecast from 31.5% to 40.9%.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Samsung forecast to top SK hynix in AI memory in 2027",
+    "summary": "SK hynix’s share is expected to fall to 37% from 46%.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/samsung-q3-net-profit-hits-56b-ai-chip-demand"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
+    "summary": "Advanced drugs, AI tools shrink Japan's medical sales force",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI",
+      "Pharmaceutical"
+    ],
+    "url": "https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "US Congress passes sweeping controls on chip exports to China",
+    "summary": "US Congress passes sweeping controls on chip exports to China",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Japan plans rapid renewable buildup to power AI data centers",
+    "summary": "Japan plans rapid renewable buildup to power AI data centers",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers"
+  },
+  {
     "date": "2026-12-21",
     "title": "69% of Singapore SMEs plan bigger AI budgets: Xero",
     "summary": "Xero’s research found 52% of surveyed Singapore SMEs used AI built into existing software.",

@@ -1,4 +1,113 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-21T08:01:22+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 21, 2026</title><link href="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 21, 2026" /><published>2026-12-21T08:00:44+00:00</published><updated>2026-12-21T08:00:44+00:00</updated><id>https://asiatechfeed.com/2026/12/21/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-22T00:04:45+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 22, 2026</title><link href="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 22, 2026" /><published>2026-12-22T00:03:38+00:00</published><updated>2026-12-22T00:03:38+00:00</updated><id>https://asiatechfeed.com/2026/12/22/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion</span></td>
+  <td class="col-summary">The AI boom is making Taiwanese companies a fortune, so why is Taiwan facing a cash crunch? According to Taiwan's central bank, AI supply chain companies need far more funding than usual. Besides capital spending, they must pay upfront for high-priced key components and prepay for production capacity.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD222/taiwan-cash-flow-revenue-2026-capacity.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs</span></td>
+  <td class="col-summary">Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software. Microsoft CEO Satya Nadella has called for lower costs for cybersecurity providers using advanced AI tools, while the company is bringing forward its deadline for upgrading to post-quantum cryptography (PQC) to the end</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD221/microsoft-security-ceo-cybersecurity-software.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US</span></td>
+  <td class="col-summary">Samsung Electronics and SK Hynix are under pressure to build DRAM production lines in the US. Their US investments so far are concentrated in foundry and advanced packaging. Now that the US has raised the trade deficit as a problem at the latest US-South Korea summit, the industry worries that Washington will go furthe</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">ST Adds InP Laser Technology to Optical Interconnect Platform</span></td>
+  <td class="col-summary">ST Lumiere combines indium phosphide lasers, silicon photonics and BiCMOS to address AI data center connectivity demands. The post ST Adds InP Laser Technology to Optical Interconnect Platform appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/st-adds-inp-laser-technology-to-optical-interconnect-platform/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers</span></td>
+  <td class="col-summary">Taiwanese chipmaker expands post-quantum security portfolio as QB77 adoption and revenue increase across international markets. The post QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/qbits-qb77-security-soc-gains-nist-validation-and-overseas-customers/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">US lawmakers pass chip export restrictions aimed at China</span></td>
+  <td class="col-summary">House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Mapping the dominant players in Israel’s AI field</span></td>
+  <td class="col-summary">Mapping Israel's AI sector: Key players, top investors, and funding insights in one report.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/visual-story/mapping-dominant-players-israels-ai-field" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Samsung, SK hynix plan 60% increase in chip spending</span></td>
+  <td class="col-summary">Omdia raised its 2027 DRAM average selling price growth forecast from 31.5% to 40.9%.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/sk-hynix-shares-plunge-10-ai-jitters-hit-stocks" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Samsung forecast to top SK hynix in AI memory in 2027</span></td>
+  <td class="col-summary">SK hynix’s share is expected to fall to 37% from 46%.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/samsung-q3-net-profit-hits-56b-ai-chip-demand" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Advanced drugs, AI tools shrink Japan's medical sales force</span></td>
+  <td class="col-summary">Advanced drugs, AI tools shrink Japan's medical sales force</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag bio">Pharmaceutical</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/pharmaceuticals/advanced-drugs-ai-tools-shrink-japan-s-medical-sales-force" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">US Congress passes sweeping controls on chip exports to China</span></td>
+  <td class="col-summary">US Congress passes sweeping controls on chip exports to China</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">12</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan plans rapid renewable buildup to power AI data centers</span></td>
+  <td class="col-summary">Japan plans rapid renewable buildup to power AI data centers</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes The more AI revenue, the bigger the cash drain: Taiwan suppliers' free cash flow deficit nears NT$1 trillion The AI boom is making Taiwanese companies a fortune, so why is Taiwan facing a cash crunch? According to Taiwan's central bank, AI supply chain companies need far more funding than usual. Besides capital spending, they must pay upfront for high-priced key components and prepay for production capacity. AILogistics Read 2 DigiTimes Microsoft to complete post-quantum cryptography transition by end-2027 as CEO urges lower AI security costs Artificial intelligence (AI) is accelerating the discovery of vulnerabilities in enterprise software. Microsoft CEO Satya Nadella has called for lower costs for cybersecurity providers using advanced AI tools, while the company is bringing forward its deadline for upgrading to post-quantum cryptography (PQC) to the end AI Read 3 DigiTimes Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US Samsung Electronics and SK Hynix are under pressure to build DRAM production lines in the US. Their US investments so far are concentrated in foundry and advanced packaging. Now that the US has raised the trade deficit as a problem at the latest US-South Korea summit, the industry worries that Washington will go furthe ElectronicsSemiconductor Read 4 EETAsia ST Adds InP Laser Technology to Optical Interconnect Platform ST Lumiere combines indium phosphide lasers, silicon photonics and BiCMOS to address AI data center connectivity demands. The post ST Adds InP Laser Technology to Optical Interconnect Platform appeared first on EE Times Asia . AI Read 5 EETAsia QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers Taiwanese chipmaker expands post-quantum security portfolio as QB77 adoption and revenue increase across international markets. The post QBit’s QB77 Security SoC Gains NIST Validation and Overseas Customers appeared first on EE Times Asia . Semiconductor Read 6 CNA US lawmakers pass chip export restrictions aimed at China House lawmakers said passing the new measure - a combination of three bills - was crucial to maintaining Washington's lead in the tech race. Semiconductor Read 7 TechAsia Mapping the dominant players in Israel’s AI field Mapping Israel's AI sector: Key players, top investors, and funding insights in one report. AI Read 8 TechAsia Samsung, SK hynix plan 60% increase in chip spending Omdia raised its 2027 DRAM average selling price growth forecast from 31.5% to 40.9%. Semiconductor Read 9 TechAsia Samsung forecast to top SK hynix in AI memory in 2027 SK hynix’s share is expected to fall to 37% from 46%. AI Read 10 NikkeiAsia Advanced drugs, AI tools shrink Japan's medical sales force Advanced drugs, AI tools shrink Japan's medical sales force AIPharmaceutical Read 11 NikkeiAsia US Congress passes sweeping controls on chip exports to China US Congress passes sweeping controls on chip exports to China Semiconductor Read 12 NikkeiAsia Japan plans rapid renewable buildup to power AI data centers Japan plans rapid renewable buildup to power AI data centers AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 21, 2026</title><link href="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 21, 2026" /><published>2026-12-21T08:00:44+00:00</published><updated>2026-12-21T08:00:44+00:00</updated><id>https://asiatechfeed.com/2026/12/21/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/21/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -707,73 +816,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i AI Read 2 DigiTimes DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing layer counts can no longer satisfy all design constraints, forcing high-layer-count boards to integrate h AIElectronics Read 3 DigiTimes Kioxia boosts 2026 R&amp;D spending 60% for agentic AI and SSD demand As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 12, 2026</title><link href="https://asiatechfeed.com/2026/12/12/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 12, 2026" /><published>2026-12-12T14:31:56+00:00</published><updated>2026-12-12T14:31:56+00:00</updated><id>https://asiatechfeed.com/2026/12/12/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/12/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">US AI assistant startup Instinct launches standalone app</span></td>
-  <td class="col-summary">The invite-only startup, with about 30 employees, lets users plan trips and place calls.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amd-meta-partner-on-6gw-ai-gpu-deal" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung, TSMC, Tesla compete for engineers in Texas</span></td>
-  <td class="col-summary">Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to dem</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL214/texas-samsung-tsmc-tesla-production.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute</span></td>
-  <td class="col-summary">China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211VL204/huawei-ascend-chips-nvidia-deepseek.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Micron ships automotive LPDDR6 samples, advancing physical AI</span></td>
-  <td class="col-summary">Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD236/micron-automotive-lpddr-bandwidth-data-development.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Amazon outlines AI, export, logistics push in India</span></td>
-  <td class="col-summary">The seller event has run since at least 2021, with sessions in 2022, and has become a recurring venue for Amazon’s India seller announcements.</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Google takes AI game maker Playground to 30+ more countries</span></td>
-  <td class="col-summary">The expansion includes India, Canada, Argentina, Chile, Switzerland, and South Africa.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-rolls-genie-4-world-model-ai-ultra-users" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">US-China AI safety talks falter under fresh chip export curbs</span></td>
-  <td class="col-summary">US-China AI safety talks falter under fresh chip export curbs</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-china-ai-safety-talks-falter-under-fresh-chip-export-curbs" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia US AI assistant startup Instinct launches standalone app The invite-only startup, with about 30 employees, lets users plan trips and place calls. AI Read 2 DigiTimes Samsung, TSMC, Tesla compete for engineers in Texas Competition for engineers is intensifying in Texas as Samsung Electronics prepares to start mass production of 2nm chips in 2027, TSMC weighs a US$22.6 billion investment, and Elon Musk's SpaceX and Tesla pursue a semiconductor manufacturing complex. The construction of AI data centers across the state is adding to dem SemiconductorElectronicsAI Read 3 DigiTimes Chinese AI labs move frontier workloads onto Huawei Ascend as Washington targets remote compute China's leading AI model developers are shifting from testing domestic accelerators to running production-scale workloads on them, a transition gathering pace as US lawmakers try to restrict a route Chinese companies still use to access American computing power: renting it remotely. AI Read 4 DigiTimes Micron ships automotive LPDDR6 samples, advancing physical AI Micron said it has become the first to ship qualified automotive-grade LPDDR6 memory samples, helping accelerate development of next-generation software-defined vehicles (SDVs) while laying the foundation for broader physical AI systems, including general-purpose and humanoid robots. AIAutomation Read 5 TechAsia Amazon outlines AI, export, logistics push in India The seller event has run since at least 2021, with sessions in 2022, and has become a recurring venue for Amazon’s India seller announcements. Logistics Read 6 TechAsia Google takes AI game maker Playground to 30+ more countries The expansion includes India, Canada, Argentina, Chile, Switzerland, and South Africa. AI Read 7 NikkeiAsia US-China AI safety talks falter under fresh chip export curbs US-China AI safety talks falter under fresh chip export curbs AISemiconductor Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i AI Read 2 DigiTimes DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing layer counts can no longer satisfy all design constraints, forcing high-layer-count boards to integrate h AIElectronics Read 3 DigiTimes Kioxia boosts 2026 R&amp;D spending 60% for agentic AI and SSD demand As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers. AI Read]]></summary></entry></feed>
