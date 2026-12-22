@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "count": 11,
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -10,29 +10,29 @@
   "post_file": "2026-12-22-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "China AI chip scandal exposes more challenging problem",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222VL215/china-ai-chip-scandal-business-capacity-revenue-sales.html"
-    },
-    {
-      "title": "Explainer: Trump's next chip decision, and what it means for Nvidia, TSMC, Taiwan's ODMs, and China",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222VL214/usa-china-export-restrictions-chips-donald-trump-nvidia-taiwan-tsmc.html"
-    },
-    {
-      "title": "Anthropic's revenue lead exposes widening divide between AI adoption and monetization",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222VL213/anthropic-llm-commercial-revenue-2026.html"
-    },
-    {
-      "title": "LG Electronics deepens Google tie-up on in-car software",
+      "title": "Anthropic expects self-improving AI by next summer",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/lg-electronics-logs-record-q1-revenue-profit-33"
+      "url": "https://www.techinasia.com/anthropic-sets-14day-wait-ai-helps-build-successors"
     },
     {
-      "title": "Anthropic expects self-improving AI to arrive by next summer, FT reports",
+      "title": "Intel wins up to $22b in potential China AI chip deals",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/intel-broadcom-warn-financing-constrain-ai-growth"
+    },
+    {
+      "title": "Britain public finances risk huge hit from AI rollout, think tank warns",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/anthropic-expects-self-improving-ai-arrive-next-summer-ft-reports-6731336"
+      "url": "https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586"
+    },
+    {
+      "title": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261222PD230/mediatek-startup-technology-investment-2026.html"
+    },
+    {
+      "title": "US-China-Korea LFP supply chain battle puts Aleees at key pivot",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html"
     }
   ],
   "source_stats": [
@@ -51,7 +51,7 @@
       "fetched": 20,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -156,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 59,
-      "relevant": 48,
+      "fetched": 61,
+      "relevant": 50,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 9,
+      "relevant": 10,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
