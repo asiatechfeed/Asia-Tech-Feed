@@ -1,40 +1,39 @@
 {
   "date": "2026-12-23",
-  "count": 15,
+  "count": 13,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "EW",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-23-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Threat of renewed US-China chip war hits stocks",
+      "title": "Logistics firms tap AI, automation to speed up deliveries amid festive shopping rush",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706"
+      "url": "https://www.channelnewsasia.com/singapore/logistics-delivery-automation-artificial-intelligence-robots-boost-efficency-6733156"
     },
     {
-      "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711"
-    },
-    {
-      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
-    },
-    {
-      "title": "FICT targets Chiplet integration with multilayer glass substrate",
+      "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html"
+      "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html"
     },
     {
-      "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+      "title": "GE2025 opposition candidate loses defamation suit over Facebook post about his appearance",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/singapore/prabu-ramachandran-ge2025-danny-ng-facebook-defamation-lawsuit-6733231"
+    },
+    {
+      "title": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI-driven cost reductions",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html"
+      "url": "https://www.digitimes.com/news/a20261223PD217/lg-display-panel-oled-tv-cost-manufacturing.html"
+    },
+    {
+      "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html"
     }
   ],
   "source_stats": [
@@ -134,7 +133,7 @@
       "fetched": 10,
       "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -150,7 +149,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 8,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -158,8 +157,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 27,
+      "fetched": 37,
+      "relevant": 32,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -170,7 +169,7 @@
       "fetched": 50,
       "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
