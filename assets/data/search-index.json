@@ -1,5 +1,172 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "Threat of renewed US-China chip war hits stocks",
+    "summary": "Threat of renewed US-China chip war hits stocks",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+    "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
+    "summary": "Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "FICT targets Chiplet integration with multilayer glass substrate",
+    "summary": "Glass is considered a key material for next-generation semiconductor packaging substrates, but stress generated during processing can easily cause cracking, creating a major obstacle to commercialization. FICT, a semiconductor packaging and substrate company headquartered in Nagano, Japan, is developing a multilayer gl",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment",
+    "summary": "Intel CEO Lip-Bu Tan said last month that a single customer has committed to purchasing nearly US$2.2 billion worth of the company's D-series AI GPUs, code-named \"Crescent Island,\" while another hyperscaler is also expected to join. The commitment strengthens Intel's push into the AI inference market, but production ca",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory",
+    "summary": "A South Korean research team led by Yonsei University, working in conjunction with Chungnam National University and the Electronics and Telecommunications Research Institute (ETRI), has increased the average grain size of indium gallium oxide (IGO) crystals roughly 21-fold by adding aluminum, which also helped to impro",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot",
+    "summary": "The AI chatbot simplifies antenna selection, product comparisons, and access to technical resources. The post Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/embeddedblog-taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Cadence Agentic AI Tools Accelerate Renesas Automotive Design",
+    "summary": "Renesas evaluations show a reduction in engineering effort by 94% using Cadence AI Super Agents. The post Cadence Agentic AI Tools Accelerate Renesas Automotive Design appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/embeddedblog-cadence-agentic-ai-tools-accelerate-renesas-automotive-design/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs",
+    "summary": "The AOZ73456QV monitors voltage and current across multiple power rails while reducing ADC channel requirements in high-performance systems. The post AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs appeared first on EE Times Asia .",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/embeddedblog-aos-introduces-four-channel-power-monitoring-ic-for-ai-servers-gpus/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "How storage design can reduce exposure to rising NAND costs",
+    "summary": "When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Weekly .",
+    "source": "Electronics Weekly",
+    "short": "EW",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Meta’s WhatsApp AI rival block faces India antitrust review",
+    "summary": "Muse is Meta’s personal AI agent built into WhatsApp, letting users order food, book tickets, and plan holidays.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/meta-adds-spaces-muse-ai-agents-organizing-projects"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "DeepSeek model tops US startup’s AI cyberattack benchmark",
+    "summary": "Alibaba Group Holding’s Qwen4 Max ranked second with 28.22 points.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/deepseeks-new-ai-disabled-shutdown-software-in-39-of-tests"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Amazon partners with AI startup Instinct on Alexa shopping",
+    "summary": "The deal gives Instinct a role in product discovery while Amazon keeps control of checkout.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "LG, SK vie to lead South Korea's homegrown AI effort",
+    "summary": "LG, SK vie to lead South Korea's homegrown AI effort",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
+    "summary": "Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift"
+  },
+  {
     "date": "2026-12-22",
     "title": "Anthropic expects self-improving AI by next summer",
     "summary": "Anthropic has published a Responsible Scaling Policy for managing more capable AI systems.",
