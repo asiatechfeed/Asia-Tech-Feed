@@ -1,39 +1,38 @@
 {
   "date": "2026-12-23",
-  "count": 13,
+  "count": 8,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-23-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Logistics firms tap AI, automation to speed up deliveries amid festive shopping rush",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/logistics-delivery-automation-artificial-intelligence-robots-boost-efficency-6733156"
+      "title": "Wearable AI sensors tracking physical therapy progress",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/wearable-ai-sensors-tracking-physical-therapy-progress"
     },
     {
-      "title": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging",
+      "title": "AMD to team with S Korea\u2019s Panmnesia on AI memory pooling",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/intel-korea-teams-chip-startup-panmnesia-ai-memory"
+    },
+    {
+      "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223VL211/samsung-broadcom-packaging-tsmc-production.html"
+      "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html"
     },
     {
-      "title": "GE2025 opposition candidate loses defamation suit over Facebook post about his appearance",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/prabu-ramachandran-ge2025-danny-ng-facebook-defamation-lawsuit-6733231"
-    },
-    {
-      "title": "LG Display upgrades world's largest OLED panel with 140% brightness boost, AI-driven cost reductions",
+      "title": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223PD217/lg-display-panel-oled-tv-cost-manufacturing.html"
+      "url": "https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12"
     },
     {
-      "title": "Nvidia supplier Ibiden's substrate capacity nearly fully booked through 2035",
+      "title": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223VL207/ibiden-nvidia-capacity-substrate-supplier.html"
+      "url": "https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html"
     }
   ],
   "source_stats": [
@@ -50,9 +49,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -151,14 +150,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 37,
-      "relevant": 32,
+      "fetched": 47,
+      "relevant": 41,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 11,
+      "relevant": 10,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 17,
+      "relevant": 18,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
