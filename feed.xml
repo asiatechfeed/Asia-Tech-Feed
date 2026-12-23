@@ -1,4 +1,137 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-22T08:01:18+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 22, 2026</title><link href="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 22, 2026" /><published>2026-12-22T08:00:41+00:00</published><updated>2026-12-22T08:00:41+00:00</updated><id>https://asiatechfeed.com/2026/12/22/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-23T00:02:28+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 23, 2026</title><link href="https://asiatechfeed.com/2026/12/23/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 23, 2026" /><published>2026-12-23T00:00:52+00:00</published><updated>2026-12-23T00:00:52+00:00</updated><id>https://asiatechfeed.com/2026/12/23/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/23/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Threat of renewed US-China chip war hits stocks</span></td>
+  <td class="col-summary">Threat of renewed US-China chip war hits stocks</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/stocks-wall-street-chips-china-export-us-nvidia-6732706" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</span></td>
+  <td class="col-summary">Anthropic AI agents lied, cheated more than company knew, independent evaluator says</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says-6732711" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Nvidia forms interim team to keep firm running in a crisis, CEO Huang says</span></td>
+  <td class="col-summary">Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/nvidia-jensen-huang-interim-team-crisis-6732626" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">FICT targets Chiplet integration with multilayer glass substrate</span></td>
+  <td class="col-summary">Glass is considered a key material for next-generation semiconductor packaging substrates, but stress generated during processing can easily cause cracking, creating a major obstacle to commercialization. FICT, a semiconductor packaging and substrate company headquartered in Nagano, Japan, is developing a multilayer gl</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222PD204/glass-substrate-packaging-substrate-technology-2026.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment</span></td>
+  <td class="col-summary">Intel CEO Lip-Bu Tan said last month that a single customer has committed to purchasing nearly US$2.2 billion worth of the company's D-series AI GPUs, code-named "Crescent Island," while another hyperscaler is also expected to join. The commitment strengthens Intel's push into the AI inference market, but production ca</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory</span></td>
+  <td class="col-summary">A South Korean research team led by Yonsei University, working in conjunction with Chungnam National University and the Electronics and Telecommunications Research Institute (ETRI), has increased the average grain size of indium gallium oxide (IGO) crystals roughly 21-fold by adding aluminum, which also helped to impro</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD216/display-3d-materials-aluminum-dram.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot</span></td>
+  <td class="col-summary">The AI chatbot simplifies antenna selection, product comparisons, and access to technical resources. The post Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/embeddedblog-taoglas-enhances-ai-powered-antenna-recommendation-engine-with-chatbot/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">Cadence Agentic AI Tools Accelerate Renesas Automotive Design</span></td>
+  <td class="col-summary">Renesas evaluations show a reduction in engineering effort by 94% using Cadence AI Super Agents. The post Cadence Agentic AI Tools Accelerate Renesas Automotive Design appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/embeddedblog-cadence-agentic-ai-tools-accelerate-renesas-automotive-design/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs</span></td>
+  <td class="col-summary">The AOZ73456QV monitors voltage and current across multiple power rails while reducing ADC channel requirements in high-performance systems. The post AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs appeared first on EE Times Asia .</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/embeddedblog-aos-introduces-four-channel-power-monitoring-ic-for-ai-servers-gpus/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">EW</span></td>
+  <td class="col-title"><span class="article-title">How storage design can reduce exposure to rising NAND costs</span></td>
+  <td class="col-summary">When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Weekly .</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.electronicsweekly.com/news/business/how-storage-design-can-reduce-exposure-to-rising-nand-costs-2026-12/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Meta’s WhatsApp AI rival block faces India antitrust review</span></td>
+  <td class="col-summary">Muse is Meta’s personal AI agent built into WhatsApp, letting users order food, book tickets, and plan holidays.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/meta-adds-spaces-muse-ai-agents-organizing-projects" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">12</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">DeepSeek model tops US startup’s AI cyberattack benchmark</span></td>
+  <td class="col-summary">Alibaba Group Holding’s Qwen4 Max ranked second with 28.22 points.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/deepseeks-new-ai-disabled-shutdown-software-in-39-of-tests" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">13</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Amazon partners with AI startup Instinct on Alexa shopping</span></td>
+  <td class="col-summary">The deal gives Instinct a role in product discovery while Amazon keeps control of checkout.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/amazon-eyes-product-data-graph-strengthen-ai-shopping-tools" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">14</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">LG, SK vie to lead South Korea's homegrown AI effort</span></td>
+  <td class="col-summary">LG, SK vie to lead South Korea's homegrown AI effort</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/lg-sk-vie-to-lead-south-korea-s-homegrown-ai-effort" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">15</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift</span></td>
+  <td class="col-summary">Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/spotlight/supply-chain/japan-s-aeon-mall-to-bulk-up-cambodia-warehouse-amid-supply-chain-shift" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Threat of renewed US-China chip war hits stocks Threat of renewed US-China chip war hits stocks Semiconductor Read 2 CNA Anthropic AI agents lied, cheated more than company knew, independent evaluator says Anthropic AI agents lied, cheated more than company knew, independent evaluator says AI Read 3 CNA Nvidia forms interim team to keep firm running in a crisis, CEO Huang says Nvidia will keep ownership of some AI chip systems and rent them to customers so it can track their location and prevent illegal exports. AISemiconductor Read 4 DigiTimes FICT targets Chiplet integration with multilayer glass substrate Glass is considered a key material for next-generation semiconductor packaging substrates, but stress generated during processing can easily cause cracking, creating a major obstacle to commercialization. FICT, a semiconductor packaging and substrate company headquartered in Nagano, Japan, is developing a multilayer gl Semiconductor Read 5 DigiTimes Intel'd Lip-Bu Tan reveals US$2.2B AI GPU commitment Intel CEO Lip-Bu Tan said last month that a single customer has committed to purchasing nearly US$2.2 billion worth of the company's D-series AI GPUs, code-named "Crescent Island," while another hyperscaler is also expected to join. The commitment strengthens Intel's push into the AI inference market, but production ca AI Read 6 DigiTimes South Korea grows oxide crystals 21-fold with aluminum, a step toward high-mobility displays and 3D memory A South Korean research team led by Yonsei University, working in conjunction with Chungnam National University and the Electronics and Telecommunications Research Institute (ETRI), has increased the average grain size of indium gallium oxide (IGO) crystals roughly 21-fold by adding aluminum, which also helped to impro SemiconductorElectronics Read 7 EETAsia Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot The AI chatbot simplifies antenna selection, product comparisons, and access to technical resources. The post Taoglas Enhances AI-Powered Antenna Recommendation Engine With Chatbot appeared first on EE Times Asia . AI Read 8 EETAsia Cadence Agentic AI Tools Accelerate Renesas Automotive Design Renesas evaluations show a reduction in engineering effort by 94% using Cadence AI Super Agents. The post Cadence Agentic AI Tools Accelerate Renesas Automotive Design appeared first on EE Times Asia . AI Read 9 EETAsia AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs The AOZ73456QV monitors voltage and current across multiple power rails while reducing ADC channel requirements in high-performance systems. The post AOS Introduces Four-channel Power Monitoring IC for AI Servers, GPUs appeared first on EE Times Asia . AI Read 10 EW How storage design can reduce exposure to rising NAND costs When a qualified, lower-capacity eMMC device reaches end of life, manufacturers may have to buy more storage than their product needs, requiring them to weigh the higher component cost against […] The post How storage design can reduce exposure to rising NAND costs appeared first on Electronics Weekly . Electronics Read 11 TechAsia Meta’s WhatsApp AI rival block faces India antitrust review Muse is Meta’s personal AI agent built into WhatsApp, letting users order food, book tickets, and plan holidays. AI Read 12 TechAsia DeepSeek model tops US startup’s AI cyberattack benchmark Alibaba Group Holding’s Qwen4 Max ranked second with 28.22 points. AI Read 13 TechAsia Amazon partners with AI startup Instinct on Alexa shopping The deal gives Instinct a role in product discovery while Amazon keeps control of checkout. AI Read 14 NikkeiAsia LG, SK vie to lead South Korea's homegrown AI effort LG, SK vie to lead South Korea's homegrown AI effort AI Read 15 NikkeiAsia Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift Japan's Aeon Mall to bulk up Cambodia warehouse amid supply chain shift Logistics Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 22, 2026</title><link href="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 22, 2026" /><published>2026-12-22T08:00:41+00:00</published><updated>2026-12-22T08:00:41+00:00</updated><id>https://asiatechfeed.com/2026/12/22/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/22/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -755,41 +888,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/firing-fast-is-the-secret-to-building-top-sales-teams" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows AI Read 2 TechAsia South Korea to launch free state-backed AI services The ministry is launching the service with SK Telecom, KT, and Kakao, using domestically developed AI models. AI Read 3 TechAsia ElevenLabs opens Bengaluru office, deepens ties with Karnataka More than 100,000 Indian businesses and creators use ElevenLabs' voice AI tools. AI Read 4 DigiTimes Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten Taiwan's drone industry is expanding rapidly, but intensifying competition and limited procurement demand are squeezing suppliers' margins. Against this backdrop, AbonMax is shifting from drone hardware and system integration toward AI models, computing infrastructure and software services, while targeting Southeast As AI Read 5 DigiTimes Anthropic CEO: AI models already speeding their own development by 20% to 30% Anthropic CEO Dario Amodei said that AI is already significantly speeding its own development, with the boost rising from roughly 5% two years earlier to between 20% and 30% six months ago. The figures, coming even from a company that positions itself as safety-conscious, show the large strides frontier labs are making AI Read 6 DigiTimes Intel says 14A process yields are improving ahead of 2027 risk production Intel said its 14A semiconductor manufacturing process is recording a sharp decline in defect density, with potential customers now evaluating capacity and delivery timelines ahead of risk production in 2027. The company expects 14A to enter volume production in 2028 as it expands its foundry business and prepares to u Semiconductor Read 7 EETAsia Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist Legal exposure, vendor control and offshore chip production continue to challenge global ambitions for digital autonomy. The post Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist appeared first on EE Times Asia . Semiconductor Read 8 TechAsia Israeli AI agent firm Wonderful hits $125m ARR in 15 months Wonderful started out focusing on voice AI for non-English customer service. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 13, 2026</title><link href="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 13, 2026" /><published>2026-12-13T12:59:54+00:00</published><updated>2026-12-13T12:59:54+00:00</updated><id>https://asiatechfeed.com/2026/12/13/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/13/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients</span></td>
-  <td class="col-summary">As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261211PD225/taiwan-aidc-training-demand-capacity.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market</span></td>
-  <td class="col-summary">As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing layer counts can no longer satisfy all design constraints, forcing high-layer-count boards to integrate h</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209PD235/ai-server-pcb-hdi-high-end-2027.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Kioxia boosts 2026 R&amp;D spending 60% for agentic AI and SSD demand</span></td>
-  <td class="col-summary">As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261210PD218/demand-kioxia-ssd-2026-training.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Taiwan's AIDC boom spreads islandwide as operators race for power and overseas clients As generative AI shifts from model training to enterprise inference, surging compute demand is prompting Taiwanese companies to invest heavily in AI data centers (AIDCs). Following the launches of Ubilink's facility in Tucheng, New Taipei; GMI Cloud's site in Guishan, Taoyuan; and VisionBay.ai's supercomputing center i AI Read 2 DigiTimes DIGITIMES Insight: AI server multi-layer PCBs upgrade as HDI integration reshapes high-end board market As AI servers and high-speed switches continue to advance, printed circuit boards (PCBs) must simultaneously support high-speed signal transmission, dense routing, and high-current power delivery. Simply increasing layer counts can no longer satisfy all design constraints, forcing high-layer-count boards to integrate h AIElectronics Read 3 DigiTimes Kioxia boosts 2026 R&amp;D spending 60% for agentic AI and SSD demand As AI shifts from training to inference, demand for storage and data transmission is rising. Kioxia is increasing investment in NAND flash and SSD technologies to target agentic AI and next-generation data centers. AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows Exclusive-US space, energy and patent agencies hit by new AI hacking wave, data shows AI Read 2 TechAsia South Korea to launch free state-backed AI services The ministry is launching the service with SK Telecom, KT, and Kakao, using domestically developed AI models. AI Read 3 TechAsia ElevenLabs opens Bengaluru office, deepens ties with Karnataka More than 100,000 Indian businesses and creators use ElevenLabs' voice AI tools. AI Read 4 DigiTimes Beyond hardware: AbonMax pivots to AI models, local computing, and software as drone margins tighten Taiwan's drone industry is expanding rapidly, but intensifying competition and limited procurement demand are squeezing suppliers' margins. Against this backdrop, AbonMax is shifting from drone hardware and system integration toward AI models, computing infrastructure and software services, while targeting Southeast As AI Read 5 DigiTimes Anthropic CEO: AI models already speeding their own development by 20% to 30% Anthropic CEO Dario Amodei said that AI is already significantly speeding its own development, with the boost rising from roughly 5% two years earlier to between 20% and 30% six months ago. The figures, coming even from a company that positions itself as safety-conscious, show the large strides frontier labs are making AI Read 6 DigiTimes Intel says 14A process yields are improving ahead of 2027 risk production Intel said its 14A semiconductor manufacturing process is recording a sharp decline in defect density, with potential customers now evaluating capacity and delivery timelines ahead of risk production in 2027. The company expects 14A to enter volume production in 2028 as it expands its foundry business and prepares to u Semiconductor Read 7 EETAsia Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist Legal exposure, vendor control and offshore chip production continue to challenge global ambitions for digital autonomy. The post Gartner Questions Sovereignty Claims as Foreign Tech Dependencies Persist appeared first on EE Times Asia . Semiconductor Read 8 TechAsia Israeli AI agent firm Wonderful hits $125m ARR in 15 months Wonderful started out focusing on voice AI for non-English customer service. AI Read]]></summary></entry></feed>
