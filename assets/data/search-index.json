@@ -1,5 +1,106 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+    "summary": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+    "summary": "South Korean semiconductor equipment exports to China are rising even as proposed US export controls threaten future orders and after-sales revenue, and Chinese equipment manufacturers gain ground in their domestic market.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Japan accelerates physical AI infrastructure as Noetra set to win support to buy Nvidia GPUs",
+    "summary": "Japan plans to allocate JPY857.7 billion (approx. US$5.3 billion) in its fiscal 2027 budget proposal to support domestic AI model developer Noetra, including its purchase of Nvidia GPUs, as the company works toward foundation models for physical AI, which can autonomously control robots and other systems.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+    "summary": "King Yuan Electronics Co. (KYEC) has approved a consolidated capital expenditure budget of NT$39.2 billion for 2027, down more than 20% from NT$50 billion in 2026. The Taiwan parent company will account for NT$31.5 billion (approx. US$951 million), and overseas subsidiaries for NT$7.7 billion (approx. US$232 million).",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Meta brings Muse Network’s AI agent coordination to Singapore",
+    "summary": "Meta says agent-to-agent conversations on Muse Network use encrypted channels.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/meta-expands-ai-age-checks-instagram-apac"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Physical AI is SEA’s 2027 silver lining",
+    "summary": "See which AI startups are worth watching in 2027, why model makers struggle to replace Claude, and how Korea’s Mand.ro is lending humanoids a hand.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/physical-ai-seas-2027-silver-lining"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Pricing AI on the mistakes it prevents makes sense in Indonesia",
+    "summary": "The global debate is on the end of per-seat software. In Indonesia, buyers compare AI with a salary, and founders who accept that comparison lose.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/pricing-ai-based-errors-prevented-sense-indonesia"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
+    "summary": "CrowdStrike sees Japan as key market amid AI cyberattacks surge: CEO",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/crowdstrike-sees-japan-as-key-market-amid-ai-cyberattacks-surge-ceo"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+    "summary": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
+  },
+  {
     "date": "2026-12-23",
     "title": "Wearable AI sensors tracking physical therapy progress",
     "summary": "With over US$550k in revenue from prosthetic users, Vulcan Augmetics is bringing its smart sensor technology to musculoskeletal rehabilitation.",

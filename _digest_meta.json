@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-23",
-  "count": 8,
+  "date": "2026-12-24",
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-23-asia-tech-news-digest.md",
+  "post_file": "2026-12-24-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Wearable AI sensors tracking physical therapy progress",
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011"
+    },
+    {
+      "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html"
+    },
+    {
+      "title": "Japan accelerates physical AI infrastructure as Noetra set to win support to buy Nvidia GPUs",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261223PD235/2027-budget-nvidia-rapidus.html"
+    },
+    {
+      "title": "Taiwan chip tester KYEC cuts 2027 capex by over 20%, but spares its HPC expansion",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261223PD237/king-yuan-testing-capex-hpc-taiwan-2027.html"
+    },
+    {
+      "title": "Meta brings Muse Network\u2019s AI agent coordination to Singapore",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/wearable-ai-sensors-tracking-physical-therapy-progress"
-    },
-    {
-      "title": "AMD to team with S Korea\u2019s Panmnesia on AI memory pooling",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/intel-korea-teams-chip-startup-panmnesia-ai-memory"
-    },
-    {
-      "title": "US Department of Defense widens trusted chip network as six firms vie for US$500 million contract",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html"
-    },
-    {
-      "title": "DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12"
-    },
-    {
-      "title": "Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html"
+      "url": "https://www.techinasia.com/meta-expands-ai-age-checks-instagram-apac"
     }
   ],
   "source_stats": [
@@ -130,7 +130,7 @@
       "source": "EW",
       "name": "Electronics Weekly",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -148,16 +148,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 8,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 47,
-      "relevant": 41,
+      "fetched": 56,
+      "relevant": 49,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 10,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 18,
+      "relevant": 16,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
