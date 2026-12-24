@@ -1,39 +1,38 @@
 {
   "date": "2026-12-24",
-  "count": 12,
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-24-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Tian Zheng enters SLT testing, eyes 30% 2027 revenue growth",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD219/equipment-revenue-slt-2027-testing.html"
-    },
-    {
-      "title": "FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/"
-    },
-    {
-      "title": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471"
+      "url": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766"
     },
     {
-      "title": "ASML's next China fight is over the machines it has already sold",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL217/asml-duv-sales-dutch.html"
+      "title": "Xpeng vice chairman sells 2 million shares worth $10.1m",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/xpengs-robotics-arm-raises-900m-series"
     },
     {
-      "title": "Huahong Grace directs CNY3.86B of share-sale proceeds to Huali technology upgrades and specialty-process development",
+      "title": "Series SEA: Who\u2019s investing in the region\u2019s biotech startups?",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/top-sea-investors-biotech"
+    },
+    {
+      "title": "AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL207/huali-technology-shanghai-grace-semiconductor-manufacturing-capacity.html"
+      "url": "https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html"
+    },
+    {
+      "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html"
     }
   ],
   "source_stats": [
@@ -52,7 +51,7 @@
       "fetched": 20,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -130,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -151,14 +150,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 46,
-      "relevant": 35,
+      "fetched": 54,
+      "relevant": 43,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -169,7 +168,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 20,
+      "relevant": 21,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
