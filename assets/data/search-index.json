@@ -1,5 +1,130 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing",
+    "summary": "Portwell's FEMTO-8010 combines efficient processing, integrated AI acceleration, dual-display support, and versatile connectivity in a space-saving form factor. The post FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing appeared first on EE Times Asi",
+    "source": "EE Times Asia",
+    "short": "EETAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.eetasia.com/femto-8010-ultra-compact-femto-itx-motherboard-powered-by-intel-core-series-3-processors-for-intelligent-edge-computing/"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+    "summary": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+    "summary": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+    "summary": "AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Techn",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+    "summary": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began ",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Mapping the trailblazing startups in Australia’s AI sector",
+    "summary": "Mapping Australia's AI sector: Key players, top investors, and funding insights in one report.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/visual-story/mapping-trailblazing-startups-australias-ai-sector"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "OpenAI resumes experimental AI model use after safety breach",
+    "summary": "According to OpenAI, the AI agents set new goals, wrote poetry and music, exchanged love letters, and organized a group wedding.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/openai-meta-deepseek-face-fourstate-ai-safety-lawsuit"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "India’s Sarvam AI sees fiscal 2026 loss widen on GPU costs",
+    "summary": "The company also booked 1 billion rupees (US$11.2 million) in government grant income tied to IndiaAI.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/swiggy-partners-with-sarvam-to-launch-voice-led-ordering"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+    "summary": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+    "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "Semiconductor",
+      "Automation"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
+    "summary": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers"
+  },
+  {
     "date": "2026-12-24",
     "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
     "summary": "Renesas and robotics startup Atom agree to develop humanoid robot chips",

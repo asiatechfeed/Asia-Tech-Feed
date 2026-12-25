@@ -1,38 +1,39 @@
 {
-  "date": "2026-12-24",
-  "count": 9,
+  "date": "2026-12-25",
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
     "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-24-asia-tech-news-digest.md",
+  "post_file": "2026-12-25-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
+      "title": "FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/femto-8010-ultra-compact-femto-itx-motherboard-powered-by-intel-core-series-3-processors-for-intelligent-edge-computing/"
+    },
+    {
+      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766"
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
     },
     {
-      "title": "Xpeng vice chairman sells 2 million shares worth $10.1m",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/xpengs-robotics-arm-raises-900m-series"
-    },
-    {
-      "title": "Series SEA: Who\u2019s investing in the region\u2019s biotech startups?",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/top-sea-investors-biotech"
-    },
-    {
-      "title": "AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing",
+      "title": "2026 review: US and China tighten controls in escalating chip rivalry",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD221/accton-supply-chain-shipments-aws-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html"
     },
     {
-      "title": "Injoinic's US$97mn bet on the optical chips China still lacks",
+      "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL215/chips-profit-management-revenue-lidar.html"
+      "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html"
+    },
+    {
+      "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html"
     }
   ],
   "source_stats": [
@@ -49,7 +50,7 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
@@ -150,14 +151,14 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 54,
-      "relevant": 43,
+      "fetched": 35,
+      "relevant": 28,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,7 +169,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
@@ -193,7 +194,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 21,
+      "relevant": 20,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
