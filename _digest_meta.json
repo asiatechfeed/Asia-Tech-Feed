@@ -1,39 +1,37 @@
 {
   "date": "2026-12-25",
-  "count": 11,
+  "count": 7,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-25-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/femto-8010-ultra-compact-femto-itx-motherboard-powered-by-intel-core-series-3-processors-for-intelligent-edge-computing/"
+      "title": "TSMC widens foundry lead as AI boom lifts rivals",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html"
     },
     {
-      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
+      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406"
     },
     {
-      "title": "2026 review: US and China tighten controls in escalating chip rivalry",
+      "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html"
+      "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html"
     },
     {
-      "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+      "title": "Physical AI could extend stretchable display tech to robot e-skin",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html"
+      "url": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html"
     },
     {
-      "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html"
+      "title": "SpaceX projected to buy $250b of Nvidia AI chips in 2027",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/spacex-completed-60b-buy-coding-tool-cursor"
     }
   ],
   "source_stats": [
@@ -130,7 +128,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -151,7 +149,7 @@
       "fetched": 10,
       "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -167,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {

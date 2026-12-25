@@ -1,128 +1,85 @@
 [
   {
     "date": "2026-12-25",
-    "title": "FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing",
-    "summary": "Portwell's FEMTO-8010 combines efficient processing, integrated AI acceleration, dual-display support, and versatile connectivity in a space-saving form factor. The post FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing appeared first on EE Times Asi",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "TSMC widens foundry lead as AI boom lifts rivals",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) widened its lead over rivals in the third quarter of 2026, with revenue growing nearly twice as fast as that of other pure-play foundries as spending on artificial intelligence (AI) infrastructure surged.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
+      "Semiconductor",
       "AI"
     ],
-    "url": "https://www.eetasia.com/femto-8010-ultra-compact-femto-itx-motherboard-powered-by-intel-core-series-3-processors-for-intelligent-edge-computing/"
+    "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html"
   },
   {
     "date": "2026-12-25",
-    "title": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
-    "summary": "Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures",
+    "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+    "summary": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
     "source": "Channel NewsAsia",
     "short": "CNA",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406"
+    "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406"
   },
   {
     "date": "2026-12-25",
-    "title": "2026 review: US and China tighten controls in escalating chip rivalry",
-    "summary": "The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
-    "summary": "AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Techn",
+    "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
+    "summary": "MediaTek's Rick Tsai has been listed as among the world's top 10 CEOs according to performance on the S&P1200 based on shareholder returns this year. His appearance on the list illustrates the successful transformation of the chipmaker known for smartphone silicon to the lucrative AI data center market.",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html"
+    "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html"
   },
   {
     "date": "2026-12-25",
-    "title": "2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?",
-    "summary": "In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began ",
+    "title": "Physical AI could extend stretchable display tech to robot e-skin",
+    "summary": "Display technology is advancing from foldable and rollable designs toward stretchable displays. As automotive displays and physical AI applications gain momentum, free-form displays may become a next-generation human-machine interface, while related stretchable electronic technologies may extend to electronic skin (e-s",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "Mapping the trailblazing startups in Australia’s AI sector",
-    "summary": "Mapping Australia's AI sector: Key players, top investors, and funding insights in one report.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/visual-story/mapping-trailblazing-startups-australias-ai-sector"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "OpenAI resumes experimental AI model use after safety breach",
-    "summary": "According to OpenAI, the AI agents set new goals, wrote poetry and music, exchanged love letters, and organized a group wedding.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/openai-meta-deepseek-face-fourstate-ai-safety-lawsuit"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "India’s Sarvam AI sees fiscal 2026 loss widen on GPU costs",
-    "summary": "The company also booked 1 billion rupees (US$11.2 million) in government grant income tied to IndiaAI.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/swiggy-partners-with-sarvam-to-launch-voice-led-ordering"
-  },
-  {
-    "date": "2026-12-25",
-    "title": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
-    "summary": "China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
+      "AI",
       "Automation"
     ],
-    "url": "https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn"
+    "url": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html"
   },
   {
     "date": "2026-12-25",
-    "title": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
-    "summary": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "SpaceX projected to buy $250b of Nvidia AI chips in 2027",
+    "summary": "Sources also said SpaceX is expanding beyond launch vehicles and satellite communications into AI data centers.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
-      "Semiconductor",
-      "Automation"
+      "AI",
+      "Semiconductor"
     ],
-    "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china"
+    "url": "https://www.techinasia.com/spacex-completed-60b-buy-coding-tool-cursor"
   },
   {
     "date": "2026-12-25",
-    "title": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
-    "summary": "Japan's NTT to install speedier fiber-optic cables for AI data centers",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
+    "title": "Price the mistake, not the person",
+    "summary": "We look at the argument for pricing AI in Indonesia based on the errors it prevents. Plus, Nvidia’s credit rating got cut amid governance issues.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers"
+    "url": "https://www.techinasia.com/price-the-mistake-not-the-person"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "SK hynix commits $10b to externally managed AI, chip fund",
+    "summary": "SK hynix plans to make quarterly payments from January to December 2027.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/sk-hynix-plans-75b-shareholder-returns-record-profit"
   },
   {
     "date": "2026-12-24",
