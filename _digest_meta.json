@@ -1,37 +1,37 @@
 {
   "date": "2026-12-25",
-  "count": 7,
+  "count": 6,
   "sources": [
     "CNA",
     "DigiTimes",
-    "TechAsia"
+    "NikkeiAsia"
   ],
   "post_file": "2026-12-25-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "TSMC widens foundry lead as AI boom lifts rivals",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html"
-    },
-    {
-      "title": "Trump to sign Bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-threatens-retaliation-6736406"
+      "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811"
     },
     {
-      "title": "MediaTek's Rick Tsai named as one of 2026's top-performing CEOs",
+      "title": "EQT-backed AI services firm Straive files for IPO in India",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781"
+    },
+    {
+      "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL230/mediatek-rick-tsai-2026-performance-earnings.html"
+      "url": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html"
     },
     {
-      "title": "Physical AI could extend stretchable display tech to robot e-skin",
+      "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD228/technology-display-robot-foldable-automotive.html"
+      "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html"
     },
     {
-      "title": "SpaceX projected to buy $250b of Nvidia AI chips in 2027",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/spacex-completed-60b-buy-coding-tool-cursor"
+      "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html"
     }
   ],
   "source_stats": [
@@ -48,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -165,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 6,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -194,7 +194,7 @@
       "fetched": 36,
       "relevant": 20,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
