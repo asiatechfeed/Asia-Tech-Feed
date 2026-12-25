@@ -1,4 +1,105 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-24T08:01:45+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 24, 2026</title><link href="https://asiatechfeed.com/2026/12/24/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 24, 2026" /><published>2026-12-24T08:00:47+00:00</published><updated>2026-12-24T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/24/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/24/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-25T00:15:06+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 25, 2026</title><link href="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 25, 2026" /><published>2026-12-25T00:14:03+00:00</published><updated>2026-12-25T00:14:03+00:00</updated><id>https://asiatechfeed.com/2026/12/25/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">EETAsia</span></td>
+  <td class="col-title"><span class="article-title">FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing</span></td>
+  <td class="col-summary">Portwell's FEMTO-8010 combines efficient processing, integrated AI acceleration, dual-display support, and versatile connectivity in a space-saving form factor. The post FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing appeared first on EE Times Asi</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/femto-8010-ultra-compact-femto-itx-motherboard-powered-by-intel-core-series-3-processors-for-intelligent-edge-computing/" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures</span></td>
+  <td class="col-summary">Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/trump-sign-bill-restricting-chinas-access-ai-chips-beijing-warns-countermeasures-6736406" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">2026 review: US and China tighten controls in escalating chip rivalry</span></td>
+  <td class="col-summary">The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222VL228/2026-chips-design-manufacturing.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck</span></td>
+  <td class="col-summary">AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Techn</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up?</span></td>
+  <td class="col-summary">In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began </td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221VL222/2027-tech-outlook-ai-agent-data-demand-openai-software.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Mapping the trailblazing startups in Australia’s AI sector</span></td>
+  <td class="col-summary">Mapping Australia's AI sector: Key players, top investors, and funding insights in one report.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/visual-story/mapping-trailblazing-startups-australias-ai-sector" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">7</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">OpenAI resumes experimental AI model use after safety breach</span></td>
+  <td class="col-summary">According to OpenAI, the AI agents set new goals, wrote poetry and music, exchanged love letters, and organized a group wedding.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/openai-meta-deepseek-face-fourstate-ai-safety-lawsuit" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">8</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">India’s Sarvam AI sees fiscal 2026 loss widen on GPU costs</span></td>
+  <td class="col-summary">The company also booked 1 billion rupees (US$11.2 million) in government grant income tied to IndiaAI.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/swiggy-partners-with-sarvam-to-launch-voice-led-ordering" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">9</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn</span></td>
+  <td class="col-summary">China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn</td>
+  <td class="col-tags"><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/electronics/china-robot-vacuum-maker-dreame-catches-lifeline-from-jd.com-after-ev-u-turn" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">10</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China</span></td>
+  <td class="col-summary">Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag auto">Automation</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">11</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Japan's NTT to install speedier fiber-optic cables for AI data centers</span></td>
+  <td class="col-summary">Japan's NTT to install speedier fiber-optic cables for AI data centers</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/telecommunication/japan-s-ntt-to-install-speedier-fiber-optic-cables-for-ai-data-centers" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 EETAsia FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing Portwell's FEMTO-8010 combines efficient processing, integrated AI acceleration, dual-display support, and versatile connectivity in a space-saving form factor. The post FEMTO-8010 Ultra-Compact Femto-ITX Motherboard Powered by Intel Core Series 3 Processors for Intelligent Edge Computing appeared first on EE Times Asi AI Read 2 CNA Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures Trump to sign Bill restricting China's access to AI chips; Beijing warns of countermeasures AISemiconductor Read 3 DigiTimes 2026 review: US and China tighten controls in escalating chip rivalry The global chip and AI ecosystems are separating into two camps. This year saw the US continue to restrict China's access to its semiconductors, whether the chips were bound for the country or powering its AI models from outside it. Meanwhile, China continued its push for domestic tech firms to replace foreign ones and SemiconductorAI Read 4 DigiTimes Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck AI computing is moving beyond single chips to system-level architectures that span racks and even data centers, and high-speed interconnects have become a critical bottleneck. The AI market is noisy and product cycles keep getting shorter. Against that backdrop, David Lo, president and general manager of Keysight Techn AISemiconductor Read 5 DigiTimes 2026 review: From selling intelligence to work, AI agents promise productivity revolution, but can the economics keep up? In 2026, the artificial intelligence (AI) industry's competitive battleground shifted from developing models capable of generating sophisticated responses to building systems capable of executing complex tasks. As AI agents gained access to enterprise data, software applications, and computing environments, they began AI Read 6 TechAsia Mapping the trailblazing startups in Australia’s AI sector Mapping Australia's AI sector: Key players, top investors, and funding insights in one report. AI Read 7 TechAsia OpenAI resumes experimental AI model use after safety breach According to OpenAI, the AI agents set new goals, wrote poetry and music, exchanged love letters, and organized a group wedding. AI Read 8 TechAsia India’s Sarvam AI sees fiscal 2026 loss widen on GPU costs The company also booked 1 billion rupees (US$11.2 million) in government grant income tied to IndiaAI. AI Read 9 NikkeiAsia China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn China robot vacuum maker Dreame catches lifeline from JD.com after EV U-turn Automation Read 10 NikkeiAsia Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China SemiconductorAutomation Read 11 NikkeiAsia Japan's NTT to install speedier fiber-optic cables for AI data centers Japan's NTT to install speedier fiber-optic cables for AI data centers AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 24, 2026</title><link href="https://asiatechfeed.com/2026/12/24/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 24, 2026" /><published>2026-12-24T08:00:47+00:00</published><updated>2026-12-24T08:00:47+00:00</updated><id>https://asiatechfeed.com/2026/12/24/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/24/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -707,137 +808,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/artificial-intelligence/newsView/ked202612160008" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes UMC, Silicon Box demonstrate panel-level packaging platform for AI chips United Microelectronics Corp. (UMC) and Silicon Box have demonstrated a combined advanced packaging platform for AI and high-performance computing chips, and said on December 16 that they would work together to commercialize fan-out panel-level packaging (FOPLP). ElectronicsAISemiconductor Read 2 DigiTimes SK Hynix's new NAND could cut read energy by 32% SK Hynix has demonstrated a 176-layer ferroelectric NAND (FeNAND) device that could reduce read energy per bit by 32%, as memory chipmakers seek to improve the energy efficiency of storage used in AI inference. AISemiconductor Read 3 TechAsia STMicroelectronics inks multibillion AWS laser chip deal It also granted Amazon warrants to acquire a further 1.5% stake for about US$555 million. ElectronicsSemiconductor Read 4 DigiTimes What Trump's defense of Jensen signals for Lutnick, chip industry President Donald Trump used his closing news conference at the G20 summit in Doral, Florida, to mount a forceful defense of Jensen Huang. He suggested that the Nvidia chief executive could take his expertise to China if treated badly, and invoked Herbert Hoover and the risk of a depression. Semiconductor Read 5 TechAsia Series SEA: Who’s investing in the region’s AI startups? We've compiled a list of investors that are pouring money into Southeast Asia’s AI startups. AI Read 6 TechAsia Singapore’s Uthoppia House wins $38k for AI career tool Uthoppia House said the tool builds on Mimicue.ai, which more than 1,800 users had tried as of November 2026. AI Read 7 KED Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing Dtonic Corp., a South Korean AI infrastructure developer spun out of Hyundai Motor Co., has secured a government technology designation that could hel AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 15, 2026</title><link href="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 15, 2026" /><published>2026-12-15T08:01:00+00:00</published><updated>2026-12-15T08:01:00+00:00</updated><id>https://asiatechfeed.com/2026/12/15/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/15/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Troubled cop put drug in waitress' drink, gets jail after she spots it</span></td>
-  <td class="col-summary">When the woman discovered the pill, the police officer assured her that he would handle it and got her to hand it over.</td>
-  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/cop-drug-waitress-drink-jail-6716976" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Real-time storefront personalization layer secures funding</span></td>
-  <td class="col-summary">Gigit.ai uses a multi-agent AI architecture to dynamically adjust landing page text and images to match incoming ad traffic in real time.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/realtime-storefront-personalization-layer-secures-funding" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Anthropic lets users build their own phone widgets with Claude</span></td>
-  <td class="col-summary">Anthropic has released a feature that lets users build custom Home Screen widgets by describing them to its AI assistant, Claude. The release moves Claude beyond the chat window and onto the phone screens people check many times a day.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL212/claude-anthropic-android-apps-asia.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Nvidia pauses China shipments of export-compliant AI chips</span></td>
-  <td class="col-summary">Nvidia shifted to lower-performance products for China after the US tightened controls on advanced chip exports in 2022 on national security grounds.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/nvidia-agreed-tech-china-deal-nod" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Nvidia offers Amazon up to a year to pay for AI chips, FT reports</span></td>
-  <td class="col-summary">Nvidia offers Amazon up to a year to pay for AI chips, FT reports</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">LG Display to unveil 'robot face' display for humanoid robots at CES 2027</span></td>
-  <td class="col-summary">South Korean panel maker LG Display will show what it calls the world's first "real-face" display for humanoid robots at CES 2027 in Las Vegas next month, as it expands into display technology for robots and future mobility.</td>
-  <td class="col-tags"><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL218/lg-display-display-robot-panel-ces.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Advantest plans to double AI chip testing capacity as demand accelerates</span></td>
-  <td class="col-summary">Japanese semiconductor testing equipment maker Advantest plans to expand annual production capacity for system-on-chip (SoC) testing equipment from more than 5,000 units in October 2026 to 10,000 units in 2027, with a longer-term target of 20,000 units, said CEO Douglas Lefever. He outlined the capacity strategy on Dec</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215PD216/advantest-testing-demand-soc-capacity.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey</span></td>
-  <td class="col-summary">Economists also raised their growth forecast for 2026 to 6 per cent, while lowering inflation forecasts for both this year and next.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/singapore-economy-gdp-growth-ai-bubble-mas-survey-6716571" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Google rolls out free Gemini Agent to run tasks across apps</span></td>
-  <td class="col-summary">Google said the AI agent can call businesses to ask about stock and get quotes.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/google-test-gemini-assistant-admob-app-developers" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack</span></td>
-  <td class="col-summary">MKS integrates materials, laser, plating and vacuum technologies to address precision, yield and reliability challenges across AI semiconductor manufacturing. The post Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/enabling-ai-and-hpc-manufacturing-in-the-apac-region-precision-across-the-interconnect-stack/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition</span></td>
-  <td class="col-summary">The wireless SoC integrates an NPU for on-device machine learning in battery-powered wearables, sensors and connected devices. The post Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/nordic-semiconductors-nrf54lm20b-wins-ces-2027-innovation-award-recognition/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">12</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia</span></td>
-  <td class="col-summary">AI demand and rising memory prices drove semiconductor revenue to $521.2 billion in third-quarter 2026, according to Omdia. The post Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/global-semiconductor-revenue-forecast-to-approach-2t-in-2026-says-omdia/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">13</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Intel works with Japan's Toray to solve chip-packaging bottleneck</span></td>
-  <td class="col-summary">Intel works with Japan's Toray to solve chip-packaging bottleneck</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/intel-works-with-japan-s-toray-to-solve-chip-packaging-bottleneck" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">14</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Panasonic scraps planned listing by US supply chain unit Blue Yonder</span></td>
-  <td class="col-summary">Panasonic scraps planned listing by US supply chain unit Blue Yonder</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/markets/ipo/panasonic-scraps-planned-listing-by-us-supply-chain-unit-blue-yonder" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">15</td>
-  <td class="col-source"><span class="source-badge">KED</span></td>
-  <td class="col-title"><span class="article-title">US stocks in dot-com-style bubble; AI faces reality check</span></td>
-  <td class="col-summary">US stocks are showing signs of a speculative bubble comparable to the dot-com boom of 1999 and 2000, although that does not necessarily mean the marke</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/cio-roundtable/newsView/ked202611120004" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Troubled cop put drug in waitress' drink, gets jail after she spots it When the woman discovered the pill, the police officer assured her that he would handle it and got her to hand it over. Pharmaceutical Read 2 TechAsia Real-time storefront personalization layer secures funding Gigit.ai uses a multi-agent AI architecture to dynamically adjust landing page text and images to match incoming ad traffic in real time. AI Read 3 DigiTimes Anthropic lets users build their own phone widgets with Claude Anthropic has released a feature that lets users build custom Home Screen widgets by describing them to its AI assistant, Claude. The release moves Claude beyond the chat window and onto the phone screens people check many times a day. AI Read 4 TechAsia Nvidia pauses China shipments of export-compliant AI chips Nvidia shifted to lower-performance products for China after the US tightened controls on advanced chip exports in 2022 on national security grounds. AISemiconductor Read 5 CNA Nvidia offers Amazon up to a year to pay for AI chips, FT reports Nvidia offers Amazon up to a year to pay for AI chips, FT reports AISemiconductor Read 6 DigiTimes LG Display to unveil 'robot face' display for humanoid robots at CES 2027 South Korean panel maker LG Display will show what it calls the world's first "real-face" display for humanoid robots at CES 2027 in Las Vegas next month, as it expands into display technology for robots and future mobility. Automation Read 7 DigiTimes Advantest plans to double AI chip testing capacity as demand accelerates Japanese semiconductor testing equipment maker Advantest plans to expand annual production capacity for system-on-chip (SoC) testing equipment from more than 5,000 units in October 2026 to 10,000 units in 2027, with a longer-term target of 20,000 units, said CEO Douglas Lefever. He outlined the capacity strategy on Dec SemiconductorAI Read 8 CNA Economists expect Singapore's economy to grow 3.8% in 2027, flag potential AI bubble burst as key risk: MAS survey Economists also raised their growth forecast for 2026 to 6 per cent, while lowering inflation forecasts for both this year and next. AI Read 9 TechAsia Google rolls out free Gemini Agent to run tasks across apps Google said the AI agent can call businesses to ask about stock and get quotes. AI Read 10 EETAsia Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack MKS integrates materials, laser, plating and vacuum technologies to address precision, yield and reliability challenges across AI semiconductor manufacturing. The post Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack appeared first on EE Times Asia . SemiconductorAI Read 11 EETAsia Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition The wireless SoC integrates an NPU for on-device machine learning in battery-powered wearables, sensors and connected devices. The post Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition appeared first on EE Times Asia . Semiconductor Read 12 EETAsia Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia AI demand and rising memory prices drove semiconductor revenue to $521.2 billion in third-quarter 2026, according to Omdia. The post Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia appeared first on EE Times Asia . SemiconductorAI Read 13 NikkeiAsia Intel works with Japan's Toray to solve chip-packaging bottleneck Intel works with Japan's Toray to solve chip-packaging bottleneck Semiconductor Read 14 NikkeiAsia Panasonic scraps planned listing by US supply chain unit Blue Yonder Panasonic scraps planned listing by US supply chain unit Blue Yonder Logistics Read 15 KED US stocks in dot-com-style bubble; AI faces reality check US stocks are showing signs of a speculative bubble comparable to the dot-com boom of 1999 and 2000, although that does not necessarily mean the marke AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes UMC, Silicon Box demonstrate panel-level packaging platform for AI chips United Microelectronics Corp. (UMC) and Silicon Box have demonstrated a combined advanced packaging platform for AI and high-performance computing chips, and said on December 16 that they would work together to commercialize fan-out panel-level packaging (FOPLP). ElectronicsAISemiconductor Read 2 DigiTimes SK Hynix's new NAND could cut read energy by 32% SK Hynix has demonstrated a 176-layer ferroelectric NAND (FeNAND) device that could reduce read energy per bit by 32%, as memory chipmakers seek to improve the energy efficiency of storage used in AI inference. AISemiconductor Read 3 TechAsia STMicroelectronics inks multibillion AWS laser chip deal It also granted Amazon warrants to acquire a further 1.5% stake for about US$555 million. ElectronicsSemiconductor Read 4 DigiTimes What Trump's defense of Jensen signals for Lutnick, chip industry President Donald Trump used his closing news conference at the G20 summit in Doral, Florida, to mount a forceful defense of Jensen Huang. He suggested that the Nvidia chief executive could take his expertise to China if treated badly, and invoked Herbert Hoover and the risk of a depression. Semiconductor Read 5 TechAsia Series SEA: Who’s investing in the region’s AI startups? We've compiled a list of investors that are pouring money into Southeast Asia’s AI startups. AI Read 6 TechAsia Singapore’s Uthoppia House wins $38k for AI career tool Uthoppia House said the tool builds on Mimicue.ai, which more than 1,800 users had tried as of November 2026. AI Read 7 KED Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing Dtonic Corp., a South Korean AI infrastructure developer spun out of Hyundai Motor Co., has secured a government technology designation that could hel AI Read]]></summary></entry></feed>
