@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-26T05:31:55+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 26, 2026</title><link href="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 26, 2026" /><published>2026-12-26T05:31:20+00:00</published><updated>2026-12-26T05:31:20+00:00</updated><id>https://asiatechfeed.com/2026/12/26/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-26T08:01:12+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 26, 2026</title><link href="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 26, 2026" /><published>2026-12-26T08:00:44+00:00</published><updated>2026-12-26T08:00:44+00:00</updated><id>https://asiatechfeed.com/2026/12/26/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -13,45 +13,29 @@
 <tr>
   <td class="col-num">1</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027</span></td>
-  <td class="col-summary">The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced daily.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Analysis: Power, not chips, may be America's next AI bottleneck</span></td>
+  <td class="col-summary">Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects face mounting constraints associated with its own power infrastructure.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Column: What should the body of physical AI look like?</span></td>
-  <td class="col-summary">Which robot form factor is attracting the most attention from the global robotics research community?</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory</span></td>
+  <td class="col-summary">Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in China and diversify thei</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up</span></td>
-  <td class="col-summary">Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">China to fast-track rules on legal data use for AI training</span></td>
-  <td class="col-summary">China’s existing AI rules already include personal-data and cybersecurity requirements.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/airelated-job-postings-rise-32-malaysia-jobstreet" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Who’s investing in India’s AI startups?</span></td>
-  <td class="col-summary">We've compiled a list of investors pouring money into India’s AI startups.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/whos-investing-indias-ai-startups" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Tsang Yow's Malaysia plant to begin shipments in 1Q27</span></td>
+  <td class="col-summary">Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes 2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027 The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced daily. AI Read 2 DigiTimes Column: What should the body of physical AI look like? Which robot form factor is attracting the most attention from the global robotics research community? AIAutomation Read 3 DigiTimes 2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December. Electronics Read 4 TechAsia China to fast-track rules on legal data use for AI training China’s existing AI rules already include personal-data and cybersecurity requirements. AI Read 5 TechAsia Who’s investing in India’s AI startups? We've compiled a list of investors pouring money into India’s AI startups. AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 25, 2026</title><link href="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 25, 2026" /><published>2026-12-25T08:01:13+00:00</published><updated>2026-12-25T08:01:13+00:00</updated><id>https://asiatechfeed.com/2026/12/25/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes Analysis: Power, not chips, may be America's next AI bottleneck Amid its accelerating push toward AI sovereignty, the US is increasingly exposing not only the magnitude of its technological ambitions but also the vulnerabilities underlying them, as its industrial expansion prospects face mounting constraints associated with its own power infrastructure. AISemiconductor Read 2 DigiTimes Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory Samsung Electronics and SK Hynix are targeting Southeast Asia for additional back-end manufacturing capacity. The region's location and labor cost advantages make it an important investment destination for South Korea's two largest memory chipmakers as they seek to reduce manufacturing risks in China and diversify thei ElectronicsSemiconductorLogistics Read 3 DigiTimes Tsang Yow's Malaysia plant to begin shipments in 1Q27 Taiwanese drivetrain parts maker Tsang Yow Industrial expects its new plant in Malaysia to begin formal production and shipments in the first quarter of 2027, expanding its semiconductor business as global car market growth slows. Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 25, 2026</title><link href="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 25, 2026" /><published>2026-12-25T08:01:13+00:00</published><updated>2026-12-25T08:01:13+00:00</updated><id>https://asiatechfeed.com/2026/12/25/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
