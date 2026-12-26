@@ -1,4 +1,57 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-25T08:01:43+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 25, 2026</title><link href="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 25, 2026" /><published>2026-12-25T08:01:13+00:00</published><updated>2026-12-25T08:01:13+00:00</updated><id>https://asiatechfeed.com/2026/12/25/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2026-12-26T00:09:24+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - December 26, 2026</title><link href="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 26, 2026" /><published>2026-12-26T00:08:56+00:00</published><updated>2026-12-26T00:08:56+00:00</updated><id>https://asiatechfeed.com/2026/12/26/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/26/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Trump to sign bill curbing China’s access to US AI chips</span></td>
+  <td class="col-summary">China was considering broader rare earth export restrictions, including a possible outright ban.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/dutch-ai-chip-startup-axelera-seeks-400m-funding" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">King Charles warns AI must not eclipse humanity in Christmas message</span></td>
+  <td class="col-summary">King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs</span></td>
+  <td class="col-summary">In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in </td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">G-Tech targets military drones and semiconductor equipment for growth</span></td>
+  <td class="col-summary">G-Tech Optoelectronics, a glass-processing company, is transforming its operations around two growth engines for 2027: military drone systems and semiconductor packaging equipment. Together with US strategic partner Aerkomm, G-Tech expects its new US plant to begin shipments in the first quarter of 2027 to markets incl</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">US-China truce buys time for tariffs, not chip export controls</span></td>
+  <td class="col-summary">The US and China have bought six more months of tariff peace. They have not bought any for semiconductors.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia Trump to sign bill curbing China’s access to US AI chips China was considering broader rare earth export restrictions, including a possible outright ban. AISemiconductor Read 2 CNA King Charles warns AI must not eclipse humanity in Christmas message King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message. AI Read 3 DigiTimes 2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in AI Read 4 DigiTimes G-Tech targets military drones and semiconductor equipment for growth G-Tech Optoelectronics, a glass-processing company, is transforming its operations around two growth engines for 2027: military drone systems and semiconductor packaging equipment. Together with US strategic partner Aerkomm, G-Tech expects its new US plant to begin shipments in the first quarter of 2027 to markets incl SemiconductorElectronics Read 5 DigiTimes US-China truce buys time for tariffs, not chip export controls The US and China have bought six more months of tariff peace. They have not bought any for semiconductors. Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 25, 2026</title><link href="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 25, 2026" /><published>2026-12-25T08:01:13+00:00</published><updated>2026-12-25T08:01:13+00:00</updated><id>https://asiatechfeed.com/2026/12/25/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/25/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -699,73 +752,4 @@
   <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others The syndicate is suspected of smuggling about three tonnes of drugs worth RM156 million (US$37.2 million) through two Royal Malaysian Air Force bases since August 2024. Pharmaceutical Read 2 TechAsia Singapore startup Estha adds local AI tools for Macs The update targets teams handling confidential documents, contracts, and internal data that they may prefer to keep off external AI services. AI Read 3 TechAsia Singapore to test 50-plus robots in Punggol from 2027 The initiative in Punggol Digital District aims to test and deploy physical AI. Automation Read 4 DigiTimes ByteDance revamps AI compute strategy as overseas markets drive Seedance revenue ByteDance CEO Liang Rubo and Volcano Engine President Tan Dai disclosed on December 16 that Seedance accounts for only a small share of the company's overall AI inference computing workloads, while overseas markets have become Seedance's primary revenue source, and China's short-form drama industry is not its main grow AI Read 5 DigiTimes NSTC minister dismisses AI bubble speculation, highlights TSMC as early AI beneficiary National Science and Technology Council (NSTC) Minister Cheng-wen Wu has dismissed speculation of a looming AI bubble, saying that such talk only comes from "unknowledgeable people", and stressing that investment must continue since market demand remains unmet. The AI industry may adjust its pace, but it will never dec AI Read 6 DigiTimes Murata eyes more investment as AI MLCC orders overwhelm capacity Murata Manufacturing is considering increasing its planned investment of JPY1 trillion (approximately US$6.18 billion) over the next five years to expand production of multilayer ceramic capacitors (MLCCs) and meet AI demand. Murata president Norio Nakajima said on December 15 that the investment could be increased, as AI Read 7 TechAsia Cars24 spins off AI unit, but scaling beyond itself a challenge The SoftBank-backed company wants to take its AI subsidiary global, embedding engineers in businesses to automate their work with agents. AI Read 8 NikkeiAsia Conventional DRAM price tops advanced memory chips on AI boom Conventional DRAM price tops advanced memory chips on AI boom AISemiconductor Read 9 NikkeiAsia JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York Semiconductor Read 10 NikkeiAsia Chinese electronics chairman quits after US Nvidia chip indictment Chinese electronics chairman quits after US Nvidia chip indictment ElectronicsSemiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 16, 2026</title><link href="https://asiatechfeed.com/2026/12/16/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 16, 2026" /><published>2026-12-16T11:36:25+00:00</published><updated>2026-12-16T11:36:25+00:00</updated><id>https://asiatechfeed.com/2026/12/16/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/16/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">UMC, Silicon Box demonstrate panel-level packaging platform for AI chips</span></td>
-  <td class="col-summary">United Microelectronics Corp. (UMC) and Silicon Box have demonstrated a combined advanced packaging platform for AI and high-performance computing chips, and said on December 16 that they would work together to commercialize fan-out panel-level packaging (FOPLP).</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261216VL225.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">SK Hynix's new NAND could cut read energy by 32%</span></td>
-  <td class="col-summary">SK Hynix has demonstrated a 176-layer ferroelectric NAND (FeNAND) device that could reduce read energy per bit by 32%, as memory chipmakers seek to improve the energy efficiency of storage used in AI inference.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261215VL224/sk-hynix-nand-data-ieee-production.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">STMicroelectronics inks multibillion AWS laser chip deal</span></td>
-  <td class="col-summary">It also granted Amazon warrants to acquire a further 1.5% stake for about US$555 million.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/aws-partners-with-european-chipmaker-for-data-center-chips" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">What Trump's defense of Jensen signals for Lutnick, chip industry</span></td>
-  <td class="col-summary">President Donald Trump used his closing news conference at the G20 summit in Doral, Florida, to mount a forceful defense of Jensen Huang. He suggested that the Nvidia chief executive could take his expertise to China if treated badly, and invoked Herbert Hoover and the risk of a depression.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261216VL220/donald-trump-nvidia-president-g20-chips.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Series SEA: Who’s investing in the region’s AI startups?</span></td>
-  <td class="col-summary">We've compiled a list of investors that are pouring money into Southeast Asia’s AI startups.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/top-sea-investors-ai" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Singapore’s Uthoppia House wins $38k for AI career tool</span></td>
-  <td class="col-summary">Uthoppia House said the tool builds on Mimicue.ai, which more than 1,800 users had tried as of November 2026.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/ai-maps-future-based-people" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">KED</span></td>
-  <td class="col-title"><span class="article-title">Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing</span></td>
-  <td class="col-summary">Dtonic Corp., a South Korean AI infrastructure developer spun out of Hyundai Motor Co., has secured a government technology designation that could hel</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.kedglobal.com/artificial-intelligence/newsView/ked202612160008" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes UMC, Silicon Box demonstrate panel-level packaging platform for AI chips United Microelectronics Corp. (UMC) and Silicon Box have demonstrated a combined advanced packaging platform for AI and high-performance computing chips, and said on December 16 that they would work together to commercialize fan-out panel-level packaging (FOPLP). ElectronicsAISemiconductor Read 2 DigiTimes SK Hynix's new NAND could cut read energy by 32% SK Hynix has demonstrated a 176-layer ferroelectric NAND (FeNAND) device that could reduce read energy per bit by 32%, as memory chipmakers seek to improve the energy efficiency of storage used in AI inference. AISemiconductor Read 3 TechAsia STMicroelectronics inks multibillion AWS laser chip deal It also granted Amazon warrants to acquire a further 1.5% stake for about US$555 million. ElectronicsSemiconductor Read 4 DigiTimes What Trump's defense of Jensen signals for Lutnick, chip industry President Donald Trump used his closing news conference at the G20 summit in Doral, Florida, to mount a forceful defense of Jensen Huang. He suggested that the Nvidia chief executive could take his expertise to China if treated badly, and invoked Herbert Hoover and the risk of a depression. Semiconductor Read 5 TechAsia Series SEA: Who’s investing in the region’s AI startups? We've compiled a list of investors that are pouring money into Southeast Asia’s AI startups. AI Read 6 TechAsia Singapore’s Uthoppia House wins $38k for AI career tool Uthoppia House said the tool builds on Mimicue.ai, which more than 1,800 users had tried as of November 2026. AI Read 7 KED Hyundai Motor spin-off Dtonic eyes wider market for high-speed AI data processing Dtonic Corp., a South Korean AI infrastructure developer spun out of Hyundai Motor Co., has secured a government technology designation that could hel AI Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Malaysia remands key suspect in drug smuggling case involving military assets, hunts three others The syndicate is suspected of smuggling about three tonnes of drugs worth RM156 million (US$37.2 million) through two Royal Malaysian Air Force bases since August 2024. Pharmaceutical Read 2 TechAsia Singapore startup Estha adds local AI tools for Macs The update targets teams handling confidential documents, contracts, and internal data that they may prefer to keep off external AI services. AI Read 3 TechAsia Singapore to test 50-plus robots in Punggol from 2027 The initiative in Punggol Digital District aims to test and deploy physical AI. Automation Read 4 DigiTimes ByteDance revamps AI compute strategy as overseas markets drive Seedance revenue ByteDance CEO Liang Rubo and Volcano Engine President Tan Dai disclosed on December 16 that Seedance accounts for only a small share of the company's overall AI inference computing workloads, while overseas markets have become Seedance's primary revenue source, and China's short-form drama industry is not its main grow AI Read 5 DigiTimes NSTC minister dismisses AI bubble speculation, highlights TSMC as early AI beneficiary National Science and Technology Council (NSTC) Minister Cheng-wen Wu has dismissed speculation of a looming AI bubble, saying that such talk only comes from "unknowledgeable people", and stressing that investment must continue since market demand remains unmet. The AI industry may adjust its pace, but it will never dec AI Read 6 DigiTimes Murata eyes more investment as AI MLCC orders overwhelm capacity Murata Manufacturing is considering increasing its planned investment of JPY1 trillion (approximately US$6.18 billion) over the next five years to expand production of multilayer ceramic capacitors (MLCCs) and meet AI demand. Murata president Norio Nakajima said on December 15 that the investment could be increased, as AI Read 7 TechAsia Cars24 spins off AI unit, but scaling beyond itself a challenge The SoftBank-backed company wants to take its AI subsidiary global, embedding engineers in businesses to automate their work with agents. AI Read 8 NikkeiAsia Conventional DRAM price tops advanced memory chips on AI boom Conventional DRAM price tops advanced memory chips on AI boom AISemiconductor Read 9 NikkeiAsia JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York Semiconductor Read 10 NikkeiAsia Chinese electronics chairman quits after US Nvidia chip indictment Chinese electronics chairman quits after US Nvidia chip indictment ElectronicsSemiconductor Read]]></summary></entry></feed>
