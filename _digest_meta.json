@@ -1,36 +1,25 @@
 {
   "date": "2026-12-26",
-  "count": 5,
+  "count": 3,
   "sources": [
-    "DigiTimes",
-    "TechAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-26-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+      "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html"
+      "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html"
     },
     {
-      "title": "Column: What should the body of physical AI look like?",
+      "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html"
+      "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html"
     },
     {
-      "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+      "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
-    },
-    {
-      "title": "China to fast-track rules on legal data use for AI training",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/airelated-job-postings-rise-32-malaysia-jobstreet"
-    },
-    {
-      "title": "Who\u2019s investing in India\u2019s AI startups?",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/whos-investing-indias-ai-startups"
+      "url": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html"
     }
   ],
   "source_stats": [
@@ -47,7 +36,7 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -193,7 +182,7 @@
       "fetched": 36,
       "relevant": 19,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
