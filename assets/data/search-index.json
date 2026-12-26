@@ -1,60 +1,59 @@
 [
   {
     "date": "2026-12-26",
-    "title": "Trump to sign bill curbing China’s access to US AI chips",
-    "summary": "China was considering broader rare earth export restrictions, including a possible outright ban.",
+    "title": "2026 review: Record AI listings put frontier-lab economics on public display as OpenAI eyes 2027",
+    "summary": "The listings of SpaceX, which absorbed xAI, and Anthropic in New York, and of Zhipu AI (Z.ai) and MiniMax in Hong Kong, made 2026 the year frontier AI developers moved from private funding rounds to public markets, where their compute bills, losses, and growth rates are now disclosed and priced daily.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261209VL236/anthropic-spacex-openai-2026-xai.html"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Column: What should the body of physical AI look like?",
+    "summary": "Which robot form factor is attracting the most attention from the global robotics research community?",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261223PD210/robot-2026-startup.html"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "2026 review: Samsung narrows gap with SK Hynix as HBM4E race heats up",
+    "summary": "Samsung Electronics narrowed SK Hynix's lead in the global high-bandwidth memory (HBM) market in 2026 as HBM4 shipments accelerated, with all three major memory manufacturers, including US rival Micron Technology, sampling next-generation HBM4E by December.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261223VL221/samsung-sk-hynix-hbm-2026-hbm4.html"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "China to fast-track rules on legal data use for AI training",
+    "summary": "China’s existing AI rules already include personal-data and cybersecurity requirements.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
-      "AI",
-      "Semiconductor"
+      "AI"
     ],
-    "url": "https://www.techinasia.com/dutch-ai-chip-startup-axelera-seeks-400m-funding"
+    "url": "https://www.techinasia.com/airelated-job-postings-rise-32-malaysia-jobstreet"
   },
   {
     "date": "2026-12-26",
-    "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-    "summary": "King Charles warns AI can bring “great harm” as well as huge benefits, urging humanity and compassion to outrank technology in his Christmas message.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "Who’s investing in India’s AI startups?",
+    "summary": "We've compiled a list of investors pouring money into India’s AI startups.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
-  },
-  {
-    "date": "2026-12-26",
-    "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
-    "summary": "In July 2026, during an internal cybersecurity evaluation, OpenAI's models circumvented safeguards intended to isolate them from the internet, compromising parts of the company's research infrastructure as well as systems belonging to Hugging Face. Although the incident occurred under reduced safeguards rather than in ",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html"
-  },
-  {
-    "date": "2026-12-26",
-    "title": "G-Tech targets military drones and semiconductor equipment for growth",
-    "summary": "G-Tech Optoelectronics, a glass-processing company, is transforming its operations around two growth engines for 2027: military drone systems and semiconductor packaging equipment. Together with US strategic partner Aerkomm, G-Tech expects its new US plant to begin shipments in the first quarter of 2027 to markets incl",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor",
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html"
-  },
-  {
-    "date": "2026-12-26",
-    "title": "US-China truce buys time for tariffs, not chip export controls",
-    "summary": "The US and China have bought six more months of tariff peace. They have not bought any for semiconductors.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html"
+    "url": "https://www.techinasia.com/whos-investing-indias-ai-startups"
   },
   {
     "date": "2026-12-25",
