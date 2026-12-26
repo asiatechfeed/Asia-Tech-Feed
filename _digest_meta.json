@@ -1,37 +1,37 @@
 {
-  "date": "2026-12-25",
-  "count": 6,
+  "date": "2026-12-26",
+  "count": 5,
   "sources": [
     "CNA",
     "DigiTimes",
-    "NikkeiAsia"
+    "TechAsia"
   ],
-  "post_file": "2026-12-25-asia-tech-news-digest.md",
+  "post_file": "2026-12-26-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+      "title": "Trump to sign bill curbing China\u2019s access to US AI chips",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/dutch-ai-chip-startup-axelera-seeks-400m-funding"
+    },
+    {
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811"
+      "url": "https://www.channelnewsasia.com/world/king-charles-ai-warning-christmas-message-6737186"
     },
     {
-      "title": "EQT-backed AI services firm Straive files for IPO in India",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781"
-    },
-    {
-      "title": "Networking chip vendors have two growth drivers despite shaky chip demand outlook",
+      "title": "2026 review: As AI gains autonomy, who bears the responsibility for its hidden costs",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD224/2026-demand-growth-market-revenue.html"
+      "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html"
     },
     {
-      "title": "SK Hynix seeks Korean probe card suppliers as HBM demand surges",
+      "title": "G-Tech targets military drones and semiconductor equipment for growth",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL225/sk-hynix-hbm-probe-card-demand-probe.html"
+      "url": "https://www.digitimes.com/news/a20261224PD216/military-g-tech-growth-equipment-2027.html"
     },
     {
-      "title": "Taiwan foundry utilization tops 90%, TSMC and UMC raise prices",
+      "title": "US-China truce buys time for tariffs, not chip export controls",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD225/tsmc-expansion-capacity-umc-taiwan.html"
+      "url": "https://www.digitimes.com/news/a20261224VL222/beijing-wto-2025-equipment.html"
     }
   ],
   "source_stats": [
@@ -48,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
@@ -167,7 +167,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +194,7 @@
       "fetched": 36,
       "relevant": 20,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
