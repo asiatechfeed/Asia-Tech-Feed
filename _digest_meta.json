@@ -1,25 +1,25 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "count": 3,
   "sources": [
     "DigiTimes"
   ],
-  "post_file": "2026-12-26-asia-tech-news-digest.md",
+  "post_file": "2026-12-27-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Analysis: Power, not chips, may be America's next AI bottleneck",
+      "title": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224VL221/infrastructure-industrial-electricity-expansion-demand.html"
+      "url": "https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html"
     },
     {
-      "title": "Samsung, SK Hynix eye Southeast Asia to free up capacity for high-end memory",
+      "title": "Samsung plans 1.4nm pilot line in 2027 to challenge TSMC",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD226/samsung-sk-hynix-asia-capacity-high-end.html"
+      "url": "https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html"
     },
     {
-      "title": "Tsang Yow's Malaysia plant to begin shipments in 1Q27",
+      "title": "AI data centers and EU rules drive new breaker investment",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261224PD203/tsang-yow-plant-shipments-equipment-automotive.html"
+      "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html"
     }
   ],
   "source_stats": [
@@ -116,7 +116,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 10,
+      "fetched": 0,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -153,7 +153,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 5,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
