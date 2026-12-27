@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 27, 2026"
-date: 2026-12-27 08:01:34 +0800
-articles_count: 3
-sources_count: 1
-sources: ["DigiTimes"]
+date: 2026-12-27 13:21:13 +0800
+articles_count: 5
+sources_count: 3
+sources: ["CNA", "DigiTimes", "TechAsia"]
 csv_file: /assets/data/news-2026-12-27.tsv
-featured_title: "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals"
-featured_url: "https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html"
-featured_source: "DigiTimes"
-featured_summary: "As electric vehicles mature and AI computing drives a sharp rise in energy demand, companies entering the battery industry must balance energy density, service life, cost, and safety within existing constraints."
-featured_image: "https://img.digitimes.com/newsshow/20261221pd233_files/1_b.jpg"
+featured_title: "Singapore identifies AI tools behind recent data breaches"
+featured_url: "https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability"
+featured_source: "TechAsia"
+featured_summary: "Police identified people possibly linked to some of the attacks and sought help from foreign law enforcement agencies."
+featured_image: ""
 ---
 
 <table class="news-table">
@@ -27,27 +27,43 @@ featured_image: "https://img.digitimes.com/newsshow/20261221pd233_files/1_b.jpg"
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals</span></td>
-  <td class="col-summary">As electric vehicles mature and AI computing drives a sharp rise in energy demand, companies entering the battery industry must balance energy density, service life, cost, and safety within existing constraints.</td>
+  <td class="col-source"><span class="source-badge">TechAsia</span></td>
+  <td class="col-title"><span class="article-title">Singapore identifies AI tools behind recent data breaches</span></td>
+  <td class="col-summary">Police identified people possibly linked to some of the attacks and sought help from foreign law enforcement agencies.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/endowus-ceo-gregory-van-optimistic-profitability" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung plans 1.4nm pilot line in 2027 to challenge TSMC</span></td>
-  <td class="col-summary">Samsung Electronics is reportedly preparing to build a 1.4nm chip pilot line in 2027 as it targets mass production in 2029 and seeks to narrow its technology gap with Taiwan Semiconductor Manufacturing Company (TSMC) amid growing demand for artificial intelligence (AI) chips.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224VL223/samsung-2027-1.4nm-tsmc-production.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">SK Hynix starts HBM4E chip production as Samsung rivalry intensifies</span></td>
+  <td class="col-summary">SK Hynix said the next-generation high-bandwidth memory (HBM) chips offer major improvements in both performance and power efficiency, enabling AI processors to handle complex workloads faster and more efficiently.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">AI data centers and EU rules drive new breaker investment</span></td>
-  <td class="col-summary">Demand for circuit breakers and switchgear is rising as AI data centers adopt direct-current (DC) power distribution and European Union regulations phase out fluorinated gases in high-voltage equipment. ABB is investing about US$200 million across Europe to expand production of breakers, low-voltage switchgear and unin</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">China's rare earth giants close in on the real chokepoint: separation</span></td>
+  <td class="col-summary">China's two dominant rare earth groups are buying their way through the supply chain, taking control of separation plants and the makers of processing chemicals and magnets. The deals would leave fewer hands on the stages that rivals abroad find hardest to replicate.</td>
+  <td class="col-tags"><span class="tag logis">Logistics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224VL206/supply-chain-2024.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Interview Part 1: Taiwan project for TSMC-donated chip tools delayed to 2031, says NIAR president</span></td>
+  <td class="col-summary">In January 2024, news spread widely among Taiwan's academic community that TSMC would donate two sets of 12-inch chipmaking equipment to the government—the first such donation in Taiwan's history. The government later accepted the donation and launched the TSRI 2.0 plan. It also proposed the broader Taiwan Chip-based I</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261224PD214/taiwan-equipment-2024-tsri-tsmc.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Wah Hong Industrial targets 2027 gains from high-speed PCB and AI thermal materials</span></td>
+  <td class="col-summary">Optoelectronic materials maker Wah Hong Industrial is accelerating its product mix upgrade as rising memory prices and tight supply weigh on consumer electronics demand. The company expects 2027 to show the results of several new product initiatives, including high-speed transmission PCB materials and AI server thermal</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223PD224/materials-2027-wah-hong-pcb-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
