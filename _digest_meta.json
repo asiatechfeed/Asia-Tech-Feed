@@ -1,39 +1,37 @@
 {
   "date": "2026-12-28",
-  "count": 12,
+  "count": 7,
   "sources": [
     "CNA",
     "DigiTimes",
-    "EETAsia",
-    "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-28-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Samsung revamps 2nm design kit to boost mobile chips",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD211/samsung-design-2nm-mobile-development.html"
-    },
-    {
-      "title": "Thailand approves $400 million in new investment by Delta Electronics",
+      "title": "Hollywood inches towards acceptance of AI",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/thailand-approves-400-million-in-new-investment-delta-electronics-6739096"
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231"
     },
     {
-      "title": "Asian chip stocks slide as Trump clears way for US export curbs",
+      "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228VL214/equipment-taiwan-sk-hynix-tsmc.html"
+      "url": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html"
     },
     {
-      "title": "Why AI orders leave Taiwanese contract manufacturers with negative free cash flow, but not North American peers",
+      "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261223VL224/cash-flow-2026-revenue-electronics-wiwynn.html"
+      "url": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html"
     },
     {
-      "title": "China submits draft AI law for first legislative review",
+      "title": "Tesla's first private Cybercab delivery puts asset-light robotaxi model to the test",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html"
+    },
+    {
+      "title": "IFlytek subsidiary takes stake in Chinese AI company",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/ai-ready-asean-train-teachers-students-2028"
+      "url": "https://www.techinasia.com/china-plans-standards-ai-token-pricing-quality"
     }
   ],
   "source_stats": [
@@ -50,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -151,14 +149,14 @@
       "fetched": 10,
       "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 40,
-      "relevant": 32,
+      "fetched": 43,
+      "relevant": 35,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -169,7 +167,7 @@
       "fetched": 50,
       "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -194,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 14,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
