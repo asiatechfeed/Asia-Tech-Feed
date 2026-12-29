@@ -1,39 +1,37 @@
 {
   "date": "2026-12-29",
-  "count": 11,
+  "count": 7,
   "sources": [
-    "CNA",
     "DigiTimes",
-    "EETAsia",
     "NikkeiAsia",
     "TechAsia"
   ],
   "post_file": "2026-12-29-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Global server shipment forecast, 2027 and beyond",
+      "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2"
+      "url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html"
     },
     {
-      "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+      "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html"
+      "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html"
     },
     {
-      "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
+      "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html"
+      "url": "https://www.digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html"
     },
     {
-      "title": "NIKO-SEM Wins EE Award with Compact Motor Driver Design",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/niko-sem-wins-ee-award-with-compact-motor-driver-design/"
-    },
-    {
-      "title": "Chinese robot AI startup Robbyant raises $840m series A",
+      "title": "Tencent buys $322m in AI chips, services from Enflame",
       "source": "TechAsia",
-      "url": "https://www.techinasia.com/ant-group-backs-hong-kong-robotics-startup-daimeng"
+      "url": "https://www.techinasia.com/chinese-chipmaker-ymtc-enters-review-46b-ipo"
+    },
+    {
+      "title": "The year AI went off script: Our best AI stories of 2026",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/year-ai-script-ai-stories-2026"
     }
   ],
   "source_stats": [
@@ -50,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -151,14 +149,14 @@
       "fetched": 10,
       "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 42,
-      "relevant": 36,
+      "fetched": 47,
+      "relevant": 41,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +165,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 1,
       "error": null
     },
     {
