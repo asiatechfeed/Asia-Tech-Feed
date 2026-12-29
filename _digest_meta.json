@@ -1,37 +1,39 @@
 {
-  "date": "2026-12-28",
-  "count": 7,
+  "date": "2026-12-29",
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
+    "EETAsia",
+    "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-28-asia-tech-news-digest.md",
+  "post_file": "2026-12-29-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Hollywood inches towards acceptance of AI",
+      "title": "Artery Technology Expanding MCU Portfolio for Motor Control, Edge AI and Robotics",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/artery-technology-expanding-mcu-portfolio-for-motor-control-edge-ai-and-robotics/"
+    },
+    {
+      "title": "IDC Forecasts Global Chip Revenue to Hit Record $2.9T in 2027",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/"
+    },
+    {
+      "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/ai-acceptance-hollywood-val-kilmer-6739231"
+      "url": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121"
     },
     {
-      "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
+      "title": "Longsys Bringing Low-power, High-bandwidth Memory to Edge AI Devices",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/longsys-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices/"
+    },
+    {
+      "title": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228VL217/sk-hynix-taiwan-tsmc-hbm-development.html"
-    },
-    {
-      "title": "Trump warns new chip control law could lead to war; Acer founder criticizes US 'winner-take-all' mindset",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD224/war-taiwan-donald-trump-stan-shih-chips.html"
-    },
-    {
-      "title": "Tesla's first private Cybercab delivery puts asset-light robotaxi model to the test",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD208/tesla-robotaxi-ceo-elon-musk-austin.html"
-    },
-    {
-      "title": "IFlytek subsidiary takes stake in Chinese AI company",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/china-plans-standards-ai-token-pricing-quality"
+      "url": "https://www.digitimes.com/news/a20261228VL219/chips-supplier-software-industrial-business.html"
     }
   ],
   "source_stats": [
@@ -48,7 +50,7 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 1,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
@@ -147,16 +149,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 1,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 3,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 43,
-      "relevant": 35,
+      "fetched": 48,
+      "relevant": 37,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -165,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 7,
+      "relevant": 6,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -192,9 +194,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 14,
+      "relevant": 13,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
