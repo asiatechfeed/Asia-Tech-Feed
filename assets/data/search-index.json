@@ -1,127 +1,86 @@
 [
   {
     "date": "2026-12-29",
-    "title": "Global server shipment forecast, 2027 and beyond",
-    "summary": "This report presents DIGITIMES' forecast of global AI server shipments in 2027, covering both high-end and general-purpose AI servers. It reviews the demand and supply factors affecting shipments, then examines high-end AI server shipments by XPU form, XP",
+    "title": "Ant Group robotics unit raises CNY6 billion in Series A financing",
+    "summary": "Robbyant's Series A financing highlights China's growing investment in robotics and embodied artificial intelligence (AI), with implications for manufacturers, logistics operators, and service providers worldwide. The Ant Group-backed company plans to use the CNY6 billion (US$896.82 million) raised to develop foundatio",
     "source": "DigiTimes",
     "short": "DigiTimes",
     "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
-    "summary": "AI continues to drive demand for HBM, but South Korea's memory industry may struggle to sustain its long-term competitiveness if it relies solely on its existing mass-production advantages. A new study by the Chey Institute for Advanced Studies urges Samsung Electronics and SK Hynix to co-develop products with customer",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics",
-      "AI",
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
-    "summary": "Taiwan's National Science and Technology Council (NSTC) recently announced the launch of its advanced academic research and development program for sixth-generation (6G) communications technologies.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "NIKO-SEM Wins EE Award with Compact Motor Driver Design",
-    "summary": "NIKO-SEM's recent EE Awards Asia 2026 win highlights its technical capabilities as it expands beyond consumer electronics into the industrial control market. The post NIKO-SEM Wins EE Award with Compact Motor Driver Design appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.eetasia.com/niko-sem-wins-ee-award-with-compact-motor-driver-design/"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Chinese robot AI startup Robbyant raises $840m series A",
-    "summary": "Founded in December 2024, Robbyant aims to build \"one brain for all robots.\"",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
+      "Logistics",
       "AI",
       "Automation"
     ],
-    "url": "https://www.techinasia.com/ant-group-backs-hong-kong-robotics-startup-daimeng"
+    "url": "https://www.digitimes.com/news/a20261229PD226/financing-ant-group-technology-development-data.html"
   },
   {
     "date": "2026-12-29",
-    "title": "US drops Chinese chipmaker CXMT from military blacklist",
-    "summary": "An industry report put CXMT's share of global DRAM revenue at 10%.",
+    "title": "Shanghai's 10-trillion-parameter AI dream runs into China's chip crunch",
+    "summary": "Shanghai wants its artificial intelligence industry to exceed CNY850 billion (about US$127 billion) by 2028 and is backing an effort to develop a foundation model with 10 trillion parameters, several times the size of leading Chinese systems today.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261229VL217/shanghai-2028-training-chips-2025.html"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Analysis: America's AI supply chain now runs through Taiwan, Mexico, and Southeast Asia, not China",
+    "summary": "The latest US Census Bureau data, released on December 8 and covering trade through October, show how far the AI buildout has reshaped what America buys and where it buys it. The hardware comes from a network that stretches from Taiwan and South Korea through Southeast Asia to Mexico. No single country supplies more th",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261229VL208/usa-chips-supply-chain-asia-mexico-taiwan.html"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Tencent buys $322m in AI chips, services from Enflame",
+    "summary": "Enflame must give Tencent more 'cost-effective' pricing than domestic rivals.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/chinese-chipmaker-ymtc-enters-review-46b-ipo"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "The year AI went off script: Our best AI stories of 2026",
+    "summary": "Remember when 2026 was supposed to be the year of enterprise AI? Well, here’s what actually happened.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/year-ai-script-ai-stories-2026"
+  },
+  {
+    "date": "2026-12-29",
+    "title": "Why Mistral is betting on Asia",
+    "summary": "US chip curbs could give France’s Mistral an edge in Asia. Plus, Singapore’s Megaspeed case heats up.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.techinasia.com/chinas-cxmt-posts-record-revenue-ai-boom-ipo"
+    "url": "https://www.techinasia.com/why-mistral-is-betting-on-asia"
   },
   {
     "date": "2026-12-29",
-    "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-    "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "China's Moore Threads unveil new chips for AI model training",
+    "summary": "China's Moore Threads unveil new chips for AI model training",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-    "summary": "Chinese chip designer Alkaidsemi, battery materials maker Kunlun rise in Hong Kong debuts",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
+      "AI",
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/business/chinese-chip-designer-alkaidsemi-battery-materials-maker-kunlun-rise-in-hong-kong-debuts-6740521"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Moore Threads plans new AI hardware as sales remain pending",
-    "summary": "The Beijing-based GPU developer was founded in 2020 by a former Nvidia executive.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/jd-cloud-plans-100000gpu-cluster-moore-threads"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
-    "summary": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Pharmaceutical"
-    ],
-    "url": "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "Japan's Eisai debuts at-home injectable Alzheimer's drug in China",
-    "summary": "Japan's Eisai debuts at-home injectable Alzheimer's drug in China",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Pharmaceutical"
-    ],
-    "url": "https://asia.nikkei.com/business/pharmaceuticals/japan-s-eisai-debuts-at-home-injectable-alzheimer-s-drug-in-china"
+    "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training"
   },
   {
     "date": "2026-12-28",
