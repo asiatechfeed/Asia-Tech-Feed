@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "count": 9,
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -11,29 +11,29 @@
   "post_file": "2026-12-29-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Artery Technology Expanding MCU Portfolio for Motor Control, Edge AI and Robotics",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/artery-technology-expanding-mcu-portfolio-for-motor-control-edge-ai-and-robotics/"
-    },
-    {
-      "title": "IDC Forecasts Global Chip Revenue to Hit Record $2.9T in 2027",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/"
-    },
-    {
-      "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-6740121"
-    },
-    {
-      "title": "Longsys Bringing Low-power, High-bandwidth Memory to Edge AI Devices",
-      "source": "EETAsia",
-      "url": "https://www.eetasia.com/longsys-bringing-low-power-high-bandwidth-memory-to-edge-ai-devices/"
-    },
-    {
-      "title": "Xpeng unveils chip unit Xenith to sell Turing AI chips, targets autonomous heavy-duty transport",
+      "title": "Global server shipment forecast, 2027 and beyond",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228VL219/chips-supplier-software-industrial-business.html"
+      "url": "https://www.digitimes.com/news/a20261222RS400/server-shipments-forecast-2027.html?chid=2"
+    },
+    {
+      "title": "HBM boom may become a trap: Samsung, SK Hynix urged to explore memory foundries",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261228PD213/hbm-sk-hynix-samsung-demand-dram.html"
+    },
+    {
+      "title": "Taiwan outlines three 6G research priorities as networks evolve to serve AI agents",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261229PD217/taiwan-6g-nstc-communications-development.html"
+    },
+    {
+      "title": "NIKO-SEM Wins EE Award with Compact Motor Driver Design",
+      "source": "EETAsia",
+      "url": "https://www.eetasia.com/niko-sem-wins-ee-award-with-compact-motor-driver-design/"
+    },
+    {
+      "title": "Chinese robot AI startup Robbyant raises $840m series A",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/ant-group-backs-hong-kong-robotics-startup-daimeng"
     }
   ],
   "source_stats": [
@@ -50,9 +50,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 1,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -149,16 +149,16 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 4,
+      "relevant": 5,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 48,
-      "relevant": 37,
+      "fetched": 42,
+      "relevant": 36,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,9 +167,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 6,
+      "relevant": 7,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 2,
       "error": null
     },
     {
@@ -194,9 +194,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 20,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
