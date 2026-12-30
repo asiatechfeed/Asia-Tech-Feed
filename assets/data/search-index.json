@@ -1,95 +1,128 @@
 [
   {
     "date": "2026-12-30",
-    "title": "These are Asia’s most active investors in AI",
-    "summary": "We've compiled a list of investors that are pouring money into Asia’s AI startups.",
+    "title": "Samsung, SK hynix shares fall as AI memory outlook weakens",
+    "summary": "The stock is on track for its worst quarterly performance since 2000 as investors questioned how long AI-driven memory profits can last.",
     "source": "Tech in Asia",
     "short": "TechAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://www.techinasia.com/these-are-asias-most-active-investors-in-ai"
+    "url": "https://www.techinasia.com/samsung-electronics-q2-profit-soaring-ai-memory"
   },
   {
     "date": "2026-12-30",
-    "title": "Cadence Advances Agentic AI with Domain-Specialized Models and EDA Tools",
-    "summary": "Cadence is bringing together domain-specific models, AI Super Agents and EDA tools in an Agentic AI framework designed to automate and coordinate key chip design tasks, from RTL generation to verification and debugging. The post Cadence Advances Agentic AI with Domain-Specialized Models and EDA Tools appeared first on ",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Google, AMD challenge Nvidia’s dominance in AI chips",
+    "summary": "Jensen Huang faces scrutiny in Washington as the Senate approved bills to tighten AI chip export controls to China.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
     "tags": [
       "AI",
       "Semiconductor"
     ],
-    "url": "https://www.eetasia.com/cadence-advances-agentic-ai-with-domain-specialized-models-and-eda-tools/"
+    "url": "https://www.techinasia.com/nvidia-shares-slide-jensen-huang-admits-affairs"
   },
   {
     "date": "2026-12-30",
-    "title": "Gartner Projects Smart Robotics Revenue to Reach $54B in 2027",
-    "summary": "Polyfunctional robots are gaining market share as AI advances expand automation applications beyond manufacturing and logistics. The post Gartner Projects Smart Robotics Revenue to Reach $54B in 2027 appeared first on EE Times Asia .",
-    "source": "EE Times Asia",
-    "short": "EETAsia",
+    "title": "Commentary: CXMT's Pentagon reprieve is no US-China chip thaw",
+    "summary": "A court ruling took China's biggest DRAM maker off the 1260H list. Tougher chip-tool controls, a 2027 federal ban and weak HBM yields still stand in its way. ChangXin Memory Technologies (CXMT) has spent two years trying to shed the label of Chinese military company. When the Pentagon finally removed it, the reason had",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
-      "Logistics",
-      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261230VL203/cxmt-dram-hesai-2027.html"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Xpeng expects humanoid robots to out-earn cars in 3-4 years",
+    "summary": "The company plans to start mass production of its IRON humanoid robot in January 2027.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
       "Automation"
     ],
-    "url": "https://www.eetasia.com/gartner-projects-smart-robotics-revenue-to-reach-54b-in-2027/"
+    "url": "https://www.techinasia.com/xpeng-commissions-humanoid-robot-lines-china"
   },
   {
     "date": "2026-12-30",
-    "title": "Moore Threads estimates US-China AI compute gap at 7x, unveils new GPUs",
-    "summary": "Zhang Jianzhong, founder, chairman and CEO of Chinese GPU maker Moore Threads, said at the MUSA Developer Conference in Beijing on December 29, 2026, that the ratio of US-China AI computing power is about 7:1 and that chips are needed to close the gap. He also expects models to need more than 5 trillion parameters to b",
+    "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
+    "summary": "Techman Robot is strengthening its cybersecurity on three fronts as semiconductor and defense customers begin requesting recognized security certifications, the company said.",
     "source": "DigiTimes",
     "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Automation"
+    ],
+    "url": "https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Tokyo Electron, Tokyo Seimitsu ramp up wafer prober capacity as AI drives testing demand",
+    "summary": "Artificial intelligence (AI) is driving semiconductor chips toward greater sophistication and increasing testing requirements, prompting Japanese semiconductor equipment manufacturers to accelerate wafer prober capacity expansion.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261230PD226/wafer-testing-capacity-demand-tokyo-electron.html"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+    "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+    "summary": "Chinese chip designers CVA Innovation, XTX Technology surge in Hong Kong debuts",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.channelnewsasia.com/business/chinese-chip-designers-cva-innovation-xtx-technology-surge-in-hong-kong-debuts-6742276"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Investors turn selective on Japan tech supply chain in volatile AI trading",
+    "summary": "Investors turn selective on Japan tech supply chain in volatile AI trading",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
     "tags": [
       "AI",
-      "Semiconductor"
+      "Logistics"
     ],
-    "url": "https://www.digitimes.com/news/a20261229PD229/moore-threads-gpu-2026.html"
+    "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading"
   },
   {
     "date": "2026-12-30",
-    "title": "Taiwan IC designers face limited exposure to new US chip controls, but China's response poses risks",
-    "summary": "US President Donald Trump recently indicated his willingness to sign the Export Control Modernization Act of 2026 but reversed his position on December 27, saying he would neither sign nor veto the legislation. As a result, the bill is expected to automatically become law in early January 2027.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://www.digitimes.com/news/a20261229PD218/donald-trump-ic-taiwan-2026-equipment.html"
-  },
-  {
-    "date": "2026-12-30",
-    "title": "OpenAI, Anthropic ex-staff allege AI safety failures in sworn statements",
-    "summary": "Attorneys general from four US states have filed civil lawsuits against AI companies, accusing them of disrupting public order and engaging in extremely dangerous activities. They are seeking to block the release of advanced models until their investigations are complete, and have obtained sworn statements from seven A",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261229PD225/openai-anthropic.html"
-  },
-  {
-    "date": "2026-12-30",
-    "title": "JCB, Google Cloud team up to explore AI agent payments",
-    "summary": "JCB also aims to expand the use of its cards through Google Wallet.",
-    "source": "Tech in Asia",
-    "short": "TechAsia",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.techinasia.com/fiuu-brings-apple-tap-to-pay-on-iphone-to-malaysia"
-  },
-  {
-    "date": "2026-12-30",
-    "title": "Japan's AI ambitions run up against an old outsourcing habit",
-    "summary": "Japan's AI ambitions run up against an old outsourcing habit",
+    "title": "Huawei to expand AI market share in 2027 amid geopolitical uncertainty",
+    "summary": "Huawei to expand AI market share in 2027 amid geopolitical uncertainty",
     "source": "Nikkei Asia",
     "short": "NikkeiAsia",
     "tags": [
       "AI"
     ],
-    "url": "https://asia.nikkei.com/opinion/japan-s-ai-ambitions-run-up-against-an-old-outsourcing-habit"
+    "url": "https://asia.nikkei.com/spotlight/huawei-crackdown/huawei-to-expand-ai-market-share-in-2027-amid-geopolitical-uncertainty"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Private credit manager Benefit Street sees no AI bubble contagion risk",
+    "summary": "Private credit manager Benefit Street sees no AI bubble contagion risk",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/private-credit-manager-benefit-street-sees-no-ai-bubble-contagion-risk"
   },
   {
     "date": "2026-12-29",
