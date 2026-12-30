@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "count": 11,
+  "count": 9,
   "sources": [
     "CNA",
     "DigiTimes",
@@ -10,29 +10,29 @@
   "post_file": "2026-12-30-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Samsung, SK hynix shares fall as AI memory outlook weakens",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/samsung-electronics-q2-profit-soaring-ai-memory"
+      "title": "Meta AI chief apologises for using dehumanising slur in \u2018humans are so stupid\u2019 rant",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
     },
     {
-      "title": "Google, AMD challenge Nvidia\u2019s dominance in AI chips",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/nvidia-shares-slide-jensen-huang-admits-affairs"
-    },
-    {
-      "title": "Commentary: CXMT's Pentagon reprieve is no US-China chip thaw",
+      "title": "India's chip packaging push faces risk of limited capacity for new customers in 2027",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261230VL203/cxmt-dram-hesai-2027.html"
+      "url": "https://www.digitimes.com/news/a20261230VL213/india-packaging-capacity-production-2027.html"
     },
     {
-      "title": "Xpeng expects humanoid robots to out-earn cars in 3-4 years",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/xpeng-commissions-humanoid-robot-lines-china"
-    },
-    {
-      "title": "Techman Robot steps up cybersecurity as chip, defense customers seek certifications",
+      "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261230PD231/cybersecurity-techman-certification-management-security.html"
+      "url": "https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html"
+    },
+    {
+      "title": "China blames Taiwan for betraying its own interests over US chip Bill",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+    },
+    {
+      "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
+      "source": "TechAsia",
+      "url": "https://www.techinasia.com/alibabas-ai-chip-unit-thead-files-hong-kong-ipo"
     }
   ],
   "source_stats": [
@@ -129,7 +129,7 @@
     {
       "source": "EW",
       "name": "Electronics Weekly",
-      "fetched": 0,
+      "fetched": 10,
       "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
@@ -156,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 58,
-      "relevant": 43,
+      "fetched": 63,
+      "relevant": 46,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 11,
+      "relevant": 8,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -193,7 +193,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 17,
+      "relevant": 15,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
