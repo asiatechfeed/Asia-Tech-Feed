@@ -1,38 +1,37 @@
 {
   "date": "2026-12-31",
-  "count": 11,
+  "count": 7,
   "sources": [
     "CNA",
     "DigiTimes",
-    "NikkeiAsia",
-    "TechAsia"
+    "NikkeiAsia"
   ],
   "post_file": "2026-12-31-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Taiwan sees openings as auto supply chain profits split in two",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html"
-    },
-    {
-      "title": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html"
-    },
-    {
-      "title": "From auto powerhouse to AI server arsenal: How Mexico is cashing in on the US-China supply chain shift",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261230PD235/mexico-supply-chain-2026-exports-economy.html"
-    },
-    {
-      "title": "Commentary: Can a bit more discipline liberate me in 2027?",
+      "title": "World bids farewell to year of war, AI fears and climate devastation",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811"
+      "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196"
     },
     {
-      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html"
+    },
+    {
+      "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+      "url": "https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151"
+    },
+    {
+      "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html"
+    },
+    {
+      "title": "US chip curbs threaten to disrupt China's fab operations",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html"
     }
   ],
   "source_stats": [
@@ -49,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 2,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -156,8 +155,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 35,
-      "relevant": 26,
+      "fetched": 52,
+      "relevant": 41,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -168,7 +167,7 @@
       "fetched": 50,
       "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 1,
       "error": null
     },
     {
@@ -193,9 +192,9 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 15,
+      "relevant": 14,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {

@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 31, 2026"
-date: 2026-12-31 08:01:35 +0800
-articles_count: 11
-sources_count: 4
-sources: ["CNA", "DigiTimes", "NikkeiAsia", "TechAsia"]
+date: 2026-12-31 13:55:34 +0800
+articles_count: 7
+sources_count: 3
+sources: ["CNA", "DigiTimes", "NikkeiAsia"]
 csv_file: /assets/data/news-2026-12-31.tsv
-featured_title: "Taiwan sees openings as auto supply chain profits split in two"
-featured_url: "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html"
-featured_source: "DigiTimes"
-featured_summary: "Profits in the global auto supply chain are splitting in two. Traditional parts makers are expected to earn an average margin of just 4.5% in 2026, compared with 37.2% for battery, semiconductor, and software suppliers. As vehicles become more electric and software-defined, the divide is creating openings for Taiwan, w"
-featured_image: "https://img.digitimes.com/newsshow/20261231pd207_files/2_b.jpg"
+featured_title: "World bids farewell to year of war, AI fears and climate devastation"
+featured_url: "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196"
+featured_source: "CNA"
+featured_summary: "In 2026, war in the Middle East sent energy prices soaring, AI became part of everyday life and countries grappled with climate-linked disasters from deadly landslides to extreme heat."
+featured_image: "https://dam.mediacorp.sg/image/upload/s--Pq5ZjvT4--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/31/afp-20261230-e3mc79e-v4-highres-topshotvietnamlifestylenewyear.jpg?itok=8hIK1ekp"
 ---
 
 <table class="news-table">
@@ -27,91 +27,59 @@ featured_image: "https://img.digitimes.com/newsshow/20261231pd207_files/2_b.jpg"
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Taiwan sees openings as auto supply chain profits split in two</span></td>
-  <td class="col-summary">Profits in the global auto supply chain are splitting in two. Traditional parts makers are expected to earn an average margin of just 4.5% in 2026, compared with 37.2% for battery, semiconductor, and software suppliers. As vehicles become more electric and software-defined, the divide is creating openings for Taiwan, w</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">World bids farewell to year of war, AI fears and climate devastation</span></td>
+  <td class="col-summary">In 2026, war in the Middle East sent energy prices soaring, AI became part of everyday life and countries grappled with climate-linked disasters from deadly landslides to extreme heat.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains</span></td>
-  <td class="col-summary">Taiwan's economy is forecast to grow 13.28% in 2026, the fastest pace in 48 years, yet few of its smaller companies are part of the high-tech supply chains. Only 5.9% of small and medium-sized enterprises (SMEs) surveyed for a government white paper take part in them, directly or indirectly.</td>
-  <td class="col-tags"><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">SMIC-backed fund invests in former ASML employee's lithography startup</span></td>
+  <td class="col-summary">The US is tightening export controls on semiconductor equipment to China. The Export Controls Modernization Act, passed by Congress and expected to become law on January 1, 2027, would extend restrictions to the servicing of equipment already installed in China. This is adding pressure on Chinese wafer manufacturers to</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">From auto powerhouse to AI server arsenal: How Mexico is cashing in on the US-China supply chain shift</span></td>
-  <td class="col-summary">As the US and China compete for AI supremacy, Mexico has become a textbook case of a country turning the global AI boom to its own advantage. From January to October 2026, Mexico's exports to the US hit a record US$600 billion, up nearly a third from the same period in 2025. A key driver has been local factories assemb</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag logis">Logistics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261230PD235/mexico-supply-chain-2026-exports-economy.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris</span></td>
+  <td class="col-summary">The vehicle mounted a centre divider and fatally struck a 61-year-old woman.</td>
+  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Commentary: Can a bit more discipline liberate me in 2027?</span></td>
-  <td class="col-summary">In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free, says Jemima Kelly for the Financial Times.</td>
-  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Samsung, SK Hynix could gain an edge in the 3D DRAM race</span></td>
+  <td class="col-summary">Samsung Electronics and SK Hynix are ahead in developing oxide transistors that could underpin a new generation of memory chips, with the first 3D DRAM featuring vertically stacked memory cells expected to emerge around 2029, according to Counterpoint Research.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Domyn leads Italy's bid to host EU AI gigafactory</span></td>
-  <td class="col-summary">Domyn leads Italy's bid to host EU AI gigafactory</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">US chip curbs threaten to disrupt China's fab operations</span></td>
+  <td class="col-summary">Chinese chipmakers could face higher production costs, lower yields, and delays to expansion plans as the US moves to restrict access to spare parts and technical support for equipment already installed in their factories.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Indonesia says Nvidia chips stay in domestic data centers</span></td>
-  <td class="col-summary">The statement came after the US this month blacklisted an Indonesian unit of Megaspeed, a Singapore-based cloud company, over alleged chip diversion.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/singapore-charge-cloud-firm-megaspeed-nvidia-chips" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Nvidia deepens Taiwan presence with US$45 million office investment</span></td>
+  <td class="col-summary">Company CEO Jensen Huang previously described Taiwan as the epicentre of the AI revolution, with the chip giant’s annual spending on the island expected to reach US$150 billion.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Why the best AI agents work at human speed</span></td>
-  <td class="col-summary">AI produces work faster than we can check it. Here's why leaders should keep AI agents slow, small, and short before scaling.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/ai-agents-work-human-speed" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">JD.com plans AI agent, robotics hubs, eyes 1 million jobs</span></td>
-  <td class="col-summary">Along with JD.com’s existing customer service and training centers, the new facilities will bring the company’s total in Suqian to six global centers.</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag auto">Automation</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/jdcom-breaks-ground-robobase-guangzhou" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">9</td>
   <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Fujifilm to deploy real-time AI diagnostics in medical imaging</span></td>
-  <td class="col-summary">Fujifilm to deploy real-time AI diagnostics in medical imaging</td>
+  <td class="col-title"><span class="article-title">BYD offers free AI driver assistance upgrade that replaces lidar</span></td>
+  <td class="col-summary">BYD offers free AI driver assistance upgrade that replaces lidar</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/fujifilm-to-deploy-real-time-ai-diagnostics-in-medical-imaging" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">10</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan 'very well positioned' in AI data center optical tech: AWS exec</span></td>
-  <td class="col-summary">Japan 'very well positioned' in AI data center optical tech: AWS exec</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/editor-s-picks/interview/japan-very-well-positioned-in-ai-data-center-optical-tech-aws-exec" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">11</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Japan startup Telexistence opens physical AI data collection hub in Philippines</span></td>
-  <td class="col-summary">Japan startup Telexistence opens physical AI data collection hub in Philippines</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/technology/artificial-intelligence/japan-startup-telexistence-opens-physical-ai-data-collection-hub-in-philippines" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
