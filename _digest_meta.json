@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-30",
-  "count": 9,
+  "date": "2026-12-31",
+  "count": 11,
   "sources": [
     "CNA",
     "DigiTimes",
     "NikkeiAsia",
     "TechAsia"
   ],
-  "post_file": "2026-12-30-asia-tech-news-digest.md",
+  "post_file": "2026-12-31-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Meta AI chief apologises for using dehumanising slur in \u2018humans are so stupid\u2019 rant",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/meta-ai-chief-apologises-using-dehumanising-slur-humans-stupid-6742726"
-    },
-    {
-      "title": "India's chip packaging push faces risk of limited capacity for new customers in 2027",
+      "title": "Taiwan sees openings as auto supply chain profits split in two",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261230VL213/india-packaging-capacity-production-2027.html"
+      "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html"
     },
     {
-      "title": "Hanmi Semiconductor readies hybrid bonder for next-gen HBM",
+      "title": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261230VL211/hanmi-hbm-hybrid-bonding-equipment-development-testing.html"
+      "url": "https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html"
     },
     {
-      "title": "China blames Taiwan for betraying its own interests over US chip Bill",
+      "title": "From auto powerhouse to AI server arsenal: How Mexico is cashing in on the US-China supply chain shift",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261230PD235/mexico-supply-chain-2026-exports-economy.html"
+    },
+    {
+      "title": "Commentary: Can a bit more discipline liberate me in 2027?",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456"
+      "url": "https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811"
     },
     {
-      "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip",
-      "source": "TechAsia",
-      "url": "https://www.techinasia.com/alibabas-ai-chip-unit-thead-files-hong-kong-ipo"
+      "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
     }
   ],
   "source_stats": [
@@ -156,8 +156,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 63,
-      "relevant": 46,
+      "fetched": 35,
+      "relevant": 26,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,9 +166,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 8,
+      "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 3,
       "error": null
     },
     {
