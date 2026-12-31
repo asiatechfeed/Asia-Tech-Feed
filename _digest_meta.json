@@ -1,37 +1,36 @@
 {
   "date": "2026-12-31",
-  "count": 7,
+  "count": 5,
   "sources": [
     "CNA",
-    "DigiTimes",
-    "NikkeiAsia"
+    "DigiTimes"
   ],
   "post_file": "2026-12-31-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "World bids farewell to year of war, AI fears and climate devastation",
+      "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196"
+      "url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
     },
     {
-      "title": "SMIC-backed fund invests in former ASML employee's lithography startup",
+      "title": "Bruce Cheng, who built Delta Electronics into a global power supply leader, dies",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html"
+      "url": "https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html"
     },
     {
-      "title": "Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris",
+      "title": "Civil engineers top list of in-demand professional jobs in Singapore in 2026",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151"
+      "url": "https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296"
     },
     {
-      "title": "Samsung, SK Hynix could gain an edge in the 3D DRAM race",
+      "title": "AWS hikes Nvidia B200 reservation rates by 10%",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html"
+      "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html"
     },
     {
-      "title": "US chip curbs threaten to disrupt China's fab operations",
+      "title": "What our most-read chip stories of 2026 say about 2027",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html"
+      "url": "https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html"
     }
   ],
   "source_stats": [
@@ -48,9 +47,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 4,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 2,
       "error": null
     },
     {
@@ -155,8 +154,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 52,
-      "relevant": 41,
+      "fetched": 54,
+      "relevant": 43,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -167,7 +166,7 @@
       "fetched": 50,
       "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {

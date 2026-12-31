@@ -1,16 +1,16 @@
 ---
 layout: post
 title: "Asia Tech News Digest - December 31, 2026"
-date: 2026-12-31 13:55:34 +0800
-articles_count: 7
-sources_count: 3
-sources: ["CNA", "DigiTimes", "NikkeiAsia"]
+date: 2026-12-31 16:00:44 +0800
+articles_count: 5
+sources_count: 2
+sources: ["CNA", "DigiTimes"]
 csv_file: /assets/data/news-2026-12-31.tsv
-featured_title: "World bids farewell to year of war, AI fears and climate devastation"
-featured_url: "https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196"
+featured_title: "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?"
+featured_url: "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
 featured_source: "CNA"
-featured_summary: "In 2026, war in the Middle East sent energy prices soaring, AI became part of everyday life and countries grappled with climate-linked disasters from deadly landslides to extreme heat."
-featured_image: "https://dam.mediacorp.sg/image/upload/s--Pq5ZjvT4--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/31/afp-20261230-e3mc79e-v4-highres-topshotvietnamlifestylenewyear.jpg?itok=8hIK1ekp"
+featured_summary: "Meta's AI chief Alexandr Wang has apologised for calling humans \"stupid\" and using a derogatory slur. Here's a look at the university dropout who is now leading Meta's push to develop superintelligent AI."
+featured_image: "https://dam.mediacorp.sg/image/upload/s--hNnezuRa--/c_crop,h_1125,w_2000,x_0,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/31/alexandr-wang_mod.jpg?itok=t06S0C_x"
 ---
 
 <table class="news-table">
@@ -28,58 +28,42 @@ featured_image: "https://dam.mediacorp.sg/image/upload/s--Pq5ZjvT4--/c_fill,g_au
 <tr>
   <td class="col-num">1</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">World bids farewell to year of war, AI fears and climate devastation</span></td>
-  <td class="col-summary">In 2026, war in the Middle East sent energy prices soaring, AI became part of everyday life and countries grappled with climate-linked disasters from deadly landslides to extreme heat.</td>
+  <td class="col-title"><span class="article-title">Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?</span></td>
+  <td class="col-summary">Meta's AI chief Alexandr Wang has apologised for calling humans "stupid" and using a derogatory slur. Here's a look at the university dropout who is now leading Meta's push to develop superintelligent AI.</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/world-bids-farewell-2026-war-ai-fears-climate-change-6744196" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">SMIC-backed fund invests in former ASML employee's lithography startup</span></td>
-  <td class="col-summary">The US is tightening export controls on semiconductor equipment to China. The Export Controls Modernization Act, passed by Congress and expected to become law on January 1, 2027, would extend restrictions to the servicing of equipment already installed in China. This is adding pressure on Chinese wafer manufacturers to</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231PD223/equipment-asml-wafer-duv-materials.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Bruce Cheng, who built Delta Electronics into a global power supply leader, dies</span></td>
+  <td class="col-summary">Delta Electronics announced on December 31 that Bruce C.H. Cheng, its founder, honorary chairman and a sitting board director, has died.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Man charged with driving under influence of drugs, killing pedestrian in Pasir Ris</span></td>
-  <td class="col-summary">The vehicle mounted a centre divider and fatally struck a 61-year-old woman.</td>
-  <td class="col-tags"><span class="tag bio">Pharmaceutical</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/man-charged-driving-drugged-killing-pedestrian-pasir-ris-6744151" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">Civil engineers top list of in-demand professional jobs in Singapore in 2026</span></td>
+  <td class="col-summary">Sales and software development roles are also among those with the most vacancies, while experts say workers need to adapt their skills as artificial intelligence reshapes jobs.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">4</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Samsung, SK Hynix could gain an edge in the 3D DRAM race</span></td>
-  <td class="col-summary">Samsung Electronics and SK Hynix are ahead in developing oxide transistors that could underpin a new generation of memory chips, with the first 3D DRAM featuring vertically stacked memory cells expected to emerge around 2029, according to Counterpoint Research.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL219/dram-samsung-sk-hynix-3d-hbm.html" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-title"><span class="article-title">AWS hikes Nvidia B200 reservation rates by 10%</span></td>
+  <td class="col-summary">Amazon Web Services (AWS) will raise the cost of reserving Nvidia's B200 artificial intelligence (AI) chips by about 10% on January 7, 2027, marking the fifth recorded price increase since the instances launched in May 2025. The new rate is nearly double what AWS charged less than two years ago.</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">5</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">US chip curbs threaten to disrupt China's fab operations</span></td>
-  <td class="col-summary">Chinese chipmakers could face higher production costs, lower yields, and delays to expansion plans as the US moves to restrict access to spare parts and technical support for equipment already installed in their factories.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL217/chipmakers-equipment-production-expansion-2026.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Nvidia deepens Taiwan presence with US$45 million office investment</span></td>
-  <td class="col-summary">Company CEO Jensen Huang previously described Taiwan as the epicentre of the AI revolution, with the chip giant’s annual spending on the island expected to reach US$150 billion.</td>
+  <td class="col-title"><span class="article-title">What our most-read chip stories of 2026 say about 2027</span></td>
+  <td class="col-summary">For most of 2026, DIGITIMES readers wanted to know who could build enough AI chips. The year's final weeks raised a harder question for 2027: who will be allowed to buy them, and who will pay?</td>
   <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/nvidia-taiwan-investment-headquarters-office-jensen-huang-6744016" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">BYD offers free AI driver assistance upgrade that replaces lidar</span></td>
-  <td class="col-summary">BYD offers free AI driver assistance upgrade that replaces lidar</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
 </table>
