@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Taiwan sees openings as auto supply chain profits split in two",
+    "summary": "Profits in the global auto supply chain are splitting in two. Traditional parts makers are expected to earn an average margin of just 4.5% in 2026, compared with 37.2% for battery, semiconductor, and software suppliers. As vehicles become more electric and software-defined, the divide is creating openings for Taiwan, w",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261231PD207/supply-chain-automotive-supply-chain-technology-software-automotive.html"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Taiwan heads for fastest growth in 48 years, but only 5.9% of surveyed SMEs are in high-tech supply chains",
+    "summary": "Taiwan's economy is forecast to grow 13.28% in 2026, the fastest pace in 48 years, yet few of its smaller companies are part of the high-tech supply chains. Only 5.9% of small and medium-sized enterprises (SMEs) surveyed for a government white paper take part in them, directly or indirectly.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261231PD204/taiwan-2026-economic-growth-forecast-gdp.html"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "From auto powerhouse to AI server arsenal: How Mexico is cashing in on the US-China supply chain shift",
+    "summary": "As the US and China compete for AI supremacy, Mexico has become a textbook case of a country turning the global AI boom to its own advantage. From January to October 2026, Mexico's exports to the US hit a record US$600 billion, up nearly a third from the same period in 2025. A key driver has been local factories assemb",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261230PD235/mexico-supply-chain-2026-exports-economy.html"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Commentary: Can a bit more discipline liberate me in 2027?",
+    "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free, says Jemima Kelly for the Financial Times.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Pharmaceutical"
+    ],
+    "url": "https://www.channelnewsasia.com/commentary/commentary-can-bit-more-discipline-liberate-me-in-2027-6742811"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Domyn leads Italy's bid to host EU AI gigafactory",
+    "summary": "Domyn leads Italy's bid to host EU AI gigafactory",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Indonesia says Nvidia chips stay in domestic data centers",
+    "summary": "The statement came after the US this month blacklisted an Indonesian unit of Megaspeed, a Singapore-based cloud company, over alleged chip diversion.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "Semiconductor"
+    ],
+    "url": "https://www.techinasia.com/singapore-charge-cloud-firm-megaspeed-nvidia-chips"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Why the best AI agents work at human speed",
+    "summary": "AI produces work faster than we can check it. Here's why leaders should keep AI agents slow, small, and short before scaling.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.techinasia.com/ai-agents-work-human-speed"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "JD.com plans AI agent, robotics hubs, eyes 1 million jobs",
+    "summary": "Along with JD.com’s existing customer service and training centers, the new facilities will bring the company’s total in Suqian to six global centers.",
+    "source": "Tech in Asia",
+    "short": "TechAsia",
+    "tags": [
+      "AI",
+      "Automation"
+    ],
+    "url": "https://www.techinasia.com/jdcom-breaks-ground-robobase-guangzhou"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Fujifilm to deploy real-time AI diagnostics in medical imaging",
+    "summary": "Fujifilm to deploy real-time AI diagnostics in medical imaging",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/fujifilm-to-deploy-real-time-ai-diagnostics-in-medical-imaging"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Japan 'very well positioned' in AI data center optical tech: AWS exec",
+    "summary": "Japan 'very well positioned' in AI data center optical tech: AWS exec",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-very-well-positioned-in-ai-data-center-optical-tech-aws-exec"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Japan startup Telexistence opens physical AI data collection hub in Philippines",
+    "summary": "Japan startup Telexistence opens physical AI data collection hub in Philippines",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-startup-telexistence-opens-physical-ai-data-collection-hub-in-philippines"
+  },
+  {
     "date": "2026-12-30",
     "title": "Meta AI chief apologises for using dehumanising slur in ‘humans are so stupid’ rant",
     "summary": "\"Humans are so stupid. AI is definitely going to be better at building businesses than humans,\" Meta's AI chief Alexandr Wang said during a private meeting with several startup founders.",
