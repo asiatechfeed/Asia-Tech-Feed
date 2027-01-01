@@ -1,37 +1,31 @@
 {
   "date": "2027-01-01",
-  "count": 7,
+  "count": 4,
   "sources": [
-    "CNA",
     "DigiTimes",
     "NikkeiAsia"
   ],
   "post_file": "2027-01-01-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "US stocks stumble to end 2026, down for fourth straight day",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316"
-    },
-    {
-      "title": "K-pop, dancing robots and fireworks at 2027 countdown concerts in Sentosa and Kallang",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/2027-countdown-concerts-sentosa-kallang-taemin-highlight-6744086"
-    },
-    {
-      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
-    },
-    {
-      "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+      "title": "Interview: AI boom may hold up in 2027, but the real test comes in 2028",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html"
+      "url": "https://www.digitimes.com/news/a20261228PD233/nvidia-2027-taiwan-ceo-jensen-huang.html"
     },
     {
-      "title": "Interview: Taiwan\u2019s chip research chief says international cooperation should prioritize results over rankings",
+      "title": "Why China's front-end equipment suppliers fell behind in 3Q26 as global demand surged",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html"
+      "url": "https://www.digitimes.com/news/a20261231VL210/equipment-growth-revenue-demand-sales.html"
+    },
+    {
+      "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231PD233/delta-electronics-chairman-taiwan-taipei-2026.html"
+    },
+    {
+      "title": "Japan opens door to robotaxis, but can they save aging communities?",
+      "source": "NikkeiAsia",
+      "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities"
     }
   ],
   "source_stats": [
@@ -50,7 +44,7 @@
       "fetched": 20,
       "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 3,
+      "published": 0,
       "error": null
     },
     {
@@ -147,7 +141,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
