@@ -1,36 +1,37 @@
 {
-  "date": "2026-12-31",
-  "count": 5,
+  "date": "2027-01-01",
+  "count": 7,
   "sources": [
     "CNA",
-    "DigiTimes"
+    "DigiTimes",
+    "NikkeiAsia"
   ],
-  "post_file": "2026-12-31-asia-tech-news-digest.md",
+  "post_file": "2027-01-01-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
+      "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316"
     },
     {
-      "title": "Bruce Cheng, who built Delta Electronics into a global power supply leader, dies",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL225/delta-electronics-chairman-2024-2012-management.html"
-    },
-    {
-      "title": "Civil engineers top list of in-demand professional jobs in Singapore in 2026",
+      "title": "K-pop, dancing robots and fireworks at 2027 countdown concerts in Sentosa and Kallang",
       "source": "CNA",
-      "url": "https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296"
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/2027-countdown-concerts-sentosa-kallang-taemin-highlight-6744086"
     },
     {
-      "title": "AWS hikes Nvidia B200 reservation rates by 10%",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL220/aws-amazon-nvidia-2027-cost.html"
+      "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
     },
     {
-      "title": "What our most-read chip stories of 2026 say about 2027",
+      "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL218/2026-2027-chips-nvidia.html"
+      "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html"
+    },
+    {
+      "title": "Interview: Taiwan\u2019s chip research chief says international cooperation should prioritize results over rankings",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html"
     }
   ],
   "source_stats": [
@@ -47,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 4,
+      "relevant": 3,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 3,
       "error": null
     },
     {
@@ -146,7 +147,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 6,
+      "relevant": 3,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -154,8 +155,8 @@
     {
       "source": "DigiTimes",
       "name": "DigiTimes",
-      "fetched": 54,
-      "relevant": 43,
+      "fetched": 35,
+      "relevant": 31,
       "sponsored_skipped": 0,
       "published": 3,
       "error": null
@@ -166,7 +167,7 @@
       "fetched": 50,
       "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 1,
       "error": null
     },
     {
@@ -191,7 +192,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 14,
+      "relevant": 13,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null

@@ -1,5 +1,85 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "US stocks stumble to end 2026, down for fourth straight day",
+    "summary": "Much of Wall Street's concern in the latter stages of the year surrounded the durability of the AI boom.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/us-stocks-stumble-end-2026-ai-6745316"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "K-pop, dancing robots and fireworks at 2027 countdown concerts in Sentosa and Kallang",
+    "summary": "Shinee’s Taemin headlined Mediacorp’s Let’s Celebrate 2027 at Siloso Beach, which also featured seven dancing humanoid robots. Meanwhile, K-pop boyband Highlight performed at Stadium Roar.",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "Automation"
+    ],
+    "url": "https://www.channelnewsasia.com/lifestyle/entertainment/2027-countdown-concerts-sentosa-kallang-taemin-highlight-6744086"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+    "summary": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence",
+    "source": "Channel NewsAsia",
+    "short": "CNA",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.channelnewsasia.com/business/faa-finalizes-deal-potential-stake-in-ai-startup-air-space-intelligence-6745221"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+    "summary": "As the artificial intelligence (AI) inference market expands, faster memory access does not necessarily translate into greater energy efficiency. Semiconductor development is moving beyond design-technology co-optimization (DTCO) toward system-technology co-optimization (STCO). Future high-bandwidth memory (HBM) design",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Semiconductor",
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Interview: Taiwan’s chip research chief says international cooperation should prioritize results over rankings",
+    "summary": "The National Institutes of Applied Research (NIAR) is the largest research-oriented legal entity under the National Science and Technology Council (NSTC), in charge of coordinating academic research efforts across Taiwan, with some comparing its status to that of the Interuniversity Microelectronics Centre in Belgium.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "Electronics",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261228PD229/taiwan-legal-development-nstc-talent.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "What keeps Taiwan's AI supply chain growing over 50% through Nvidia's transition?",
+    "summary": "Taiwan's AI supply chain posted record revenue of US$96.4 billion in November 2026, up 58% from a year earlier, as its growth became less dependent on Nvidia's platform schedule.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Logistics"
+    ],
+    "url": "https://www.digitimes.com/news/a20261231VL209/taiwan-revenue-supply-chain-nvidia-growth.html"
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Japan's top banks rethink customer data retention as AI threats grow",
+    "summary": "Japan's top banks rethink customer data retention as AI threats grow",
+    "source": "Nikkei Asia",
+    "short": "NikkeiAsia",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
+  },
+  {
     "date": "2026-12-31",
     "title": "Who is Alexandr Wang, the controversial 29-year-old leading Meta's AI ambitions?",
     "summary": "Meta's AI chief Alexandr Wang has apologised for calling humans \"stupid\" and using a derogatory slur. Here's a look at the university dropout who is now leading Meta's push to develop superintelligent AI.",
