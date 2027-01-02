@@ -1,37 +1,25 @@
 {
   "date": "2027-01-02",
-  "count": 6,
+  "count": 3,
   "sources": [
-    "CNA",
-    "DigiTimes",
-    "NikkeiAsia"
+    "DigiTimes"
   ],
   "post_file": "2027-01-02-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901"
-    },
-    {
-      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-      "source": "CNA",
-      "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061"
-    },
-    {
-      "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+      "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html"
+      "url": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html"
     },
     {
-      "title": "Beyond GPUs, AI's race for computing power opens a new battleground in connectivity",
+      "title": "Taiwan's SMEs still use AI piecemeal as ministry reportedly plans tiered adoption",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html"
+      "url": "https://www.digitimes.com/news/a20261231PD203/adoption-moea-data-digital-transformation-2026.html"
     },
     {
-      "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+      "title": "Analysis: AI's insatiable appetite for chips is creating a financial bottleneck the semiconductor industry cannot ignore",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html"
+      "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html"
     }
   ],
   "source_stats": [
@@ -50,7 +38,7 @@
       "fetched": 20,
       "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 2,
+      "published": 0,
       "error": null
     },
     {
@@ -165,9 +153,9 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 12,
+      "relevant": 11,
       "sponsored_skipped": 0,
-      "published": 1,
+      "published": 0,
       "error": null
     },
     {
@@ -192,7 +180,7 @@
       "source": "TechAsia",
       "name": "Tech in Asia",
       "fetched": 36,
-      "relevant": 13,
+      "relevant": 3,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
