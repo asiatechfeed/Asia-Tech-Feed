@@ -1,31 +1,37 @@
 {
-  "date": "2027-01-01",
-  "count": 4,
+  "date": "2027-01-02",
+  "count": 6,
   "sources": [
+    "CNA",
     "DigiTimes",
     "NikkeiAsia"
   ],
-  "post_file": "2027-01-01-asia-tech-news-digest.md",
+  "post_file": "2027-01-02-asia-tech-news-digest.md",
   "articles": [
     {
-      "title": "Interview: AI boom may hold up in 2027, but the real test comes in 2028",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261228PD233/nvidia-2027-taiwan-ceo-jensen-huang.html"
+      "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901"
     },
     {
-      "title": "Why China's front-end equipment suppliers fell behind in 3Q26 as global demand surged",
-      "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231VL210/equipment-growth-revenue-demand-sales.html"
+      "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+      "source": "CNA",
+      "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061"
     },
     {
-      "title": "From green advocacy to stargazing: Delta founder Bruce Cheng's legacy of giving back",
+      "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
       "source": "DigiTimes",
-      "url": "https://www.digitimes.com/news/a20261231PD233/delta-electronics-chairman-taiwan-taipei-2026.html"
+      "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html"
     },
     {
-      "title": "Japan opens door to robotaxis, but can they save aging communities?",
-      "source": "NikkeiAsia",
-      "url": "https://asia.nikkei.com/business/automobiles/japan-opens-door-to-robotaxis-but-can-they-save-aging-communities"
+      "title": "Beyond GPUs, AI's race for computing power opens a new battleground in connectivity",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html"
+    },
+    {
+      "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
+      "source": "DigiTimes",
+      "url": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html"
     }
   ],
   "source_stats": [
@@ -42,9 +48,9 @@
       "source": "CNA",
       "name": "Channel NewsAsia",
       "fetched": 20,
-      "relevant": 3,
+      "relevant": 2,
       "sponsored_skipped": 0,
-      "published": 0,
+      "published": 2,
       "error": null
     },
     {
@@ -141,7 +147,7 @@
       "source": "EETAsia",
       "name": "EE Times Asia",
       "fetched": 10,
-      "relevant": 2,
+      "relevant": 0,
       "sponsored_skipped": 0,
       "published": 0,
       "error": null
@@ -159,7 +165,7 @@
       "source": "NikkeiAsia",
       "name": "Nikkei Asia",
       "fetched": 50,
-      "relevant": 11,
+      "relevant": 12,
       "sponsored_skipped": 0,
       "published": 1,
       "error": null
