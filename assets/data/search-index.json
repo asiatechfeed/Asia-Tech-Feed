@@ -1,69 +1,37 @@
 [
   {
     "date": "2027-01-02",
-    "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-    "summary": "The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
+    "title": "South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps",
+    "summary": "A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware. Yet the companies' materials leave open two questions that matter to customers: how the design relates to Nvidia's CUDA software, and what a claimed 33",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI",
+      "Semiconductor"
+    ],
+    "url": "https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Taiwan's SMEs still use AI piecemeal as ministry reportedly plans tiered adoption",
+    "summary": "Small and medium-sized enterprises (SMEs) in Taiwan are using AI mostly in scattered, employee-led trials rather than as part of a company-wide system, according to a government white paper. The Ministry of Economic Affairs (MOEA) will reportedly promote AI adoption in tiers, based on each business's size and digital c",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
+    "tags": [
+      "AI"
+    ],
+    "url": "https://www.digitimes.com/news/a20261231PD203/adoption-moea-data-digital-transformation-2026.html"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "Analysis: AI's insatiable appetite for chips is creating a financial bottleneck the semiconductor industry cannot ignore",
+    "summary": "One of the more concerning developments accompanying the semiconductor industry's growth in 2026 lies not necessarily in how far technology has advanced amid the relentless pursuit of computing power, but in how deeply financing has become intertwined with the technological foundations sustaining that growth.",
+    "source": "DigiTimes",
+    "short": "DigiTimes",
     "tags": [
       "Semiconductor"
     ],
-    "url": "https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-    "summary": "Incoming US House speaker Jeffries urges AI pause, FT reports",
-    "source": "Channel NewsAsia",
-    "short": "CNA",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
-    "summary": "Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "Electronics"
-    ],
-    "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "Beyond GPUs, AI's race for computing power opens a new battleground in connectivity",
-    "summary": "The AI infrastructure expansion of 2026 has brought the significance of networking into sharper focus as the industry pushes ahead with increasingly ambitious computing projects.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "SK Hynix targets memory cheaper than DRAM, faster than NAND",
-    "summary": "SK Hynix is working to increase the density of cross-point memory, a technology that could bridge the cost and performance gap between DRAM and NAND flash as data center operators seek to contain the cost of artificial intelligence (AI) inference.",
-    "source": "DigiTimes",
-    "short": "DigiTimes",
-    "tags": [
-      "AI"
-    ],
-    "url": "https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
-    "summary": "Sony, Hitachi, others join to nurture Japanese chip design engineers",
-    "source": "Nikkei Asia",
-    "short": "NikkeiAsia",
-    "tags": [
-      "Semiconductor"
-    ],
-    "url": "https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers"
+    "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html"
   },
   {
     "date": "2027-01-01",

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2027-01-02T00:08:28+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - January 02, 2027</title><link href="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 02, 2027" /><published>2027-01-02T00:07:57+00:00</published><updated>2027-01-02T00:07:57+00:00</updated><id>https://asiatechfeed.com/2027/01/02/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2027-01-02T05:46:23+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - January 02, 2027</title><link href="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 02, 2027" /><published>2027-01-02T05:45:51+00:00</published><updated>2027-01-02T05:45:51+00:00</updated><id>https://asiatechfeed.com/2027/01/02/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -12,54 +12,30 @@
 <tbody>
 <tr>
   <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">US chip curbs on China set to become law, risking renewed trade tensions</span></td>
-  <td class="col-summary">The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps</span></td>
+  <td class="col-summary">A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware. Yet the companies' materials leave open two questions that matter to customers: how the design relates to Nvidia's CUDA software, and what a claimed 33</td>
+  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261230VL210/ai-chip-cuda-design-efficiency-hardware.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">Incoming US House speaker Jeffries urges AI pause, FT reports</span></td>
-  <td class="col-summary">Incoming US House speaker Jeffries urges AI pause, FT reports</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Taiwan's SMEs still use AI piecemeal as ministry reportedly plans tiered adoption</span></td>
+  <td class="col-summary">Small and medium-sized enterprises (SMEs) in Taiwan are using AI mostly in scattered, employee-led trials rather than as part of a company-wide system, according to a government white paper. The Ministry of Economic Affairs (MOEA) will reportedly promote AI adoption in tiers, based on each business's size and digital c</td>
   <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231PD203/adoption-moea-data-digital-transformation-2026.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 <tr>
   <td class="col-num">3</td>
   <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says</span></td>
-  <td class="col-summary">Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027.</td>
-  <td class="col-tags"><span class="tag semi">Electronics</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Beyond GPUs, AI's race for computing power opens a new battleground in connectivity</span></td>
-  <td class="col-summary">The AI infrastructure expansion of 2026 has brought the significance of networking into sharper focus as the industry pushes ahead with increasingly ambitious computing projects.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">SK Hynix targets memory cheaper than DRAM, faster than NAND</span></td>
-  <td class="col-summary">SK Hynix is working to increase the density of cross-point memory, a technology that could bridge the cost and performance gap between DRAM and NAND flash as data center operators seek to contain the cost of artificial intelligence (AI) inference.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
-  <td class="col-title"><span class="article-title">Sony, Hitachi, others join to nurture Japanese chip design engineers</span></td>
-  <td class="col-summary">Sony, Hitachi, others join to nurture Japanese chip design engineers</td>
+  <td class="col-title"><span class="article-title">Analysis: AI's insatiable appetite for chips is creating a financial bottleneck the semiconductor industry cannot ignore</span></td>
+  <td class="col-summary">One of the more concerning developments accompanying the semiconductor industry's growth in 2026 lies not necessarily in how far technology has advanced amid the relentless pursuit of computing power, but in how deeply financing has become intertwined with the technological foundations sustaining that growth.</td>
   <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers" target="_blank" rel="noopener">Read</a></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA US chip curbs on China set to become law, risking renewed trade tensions The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies. Semiconductor Read 2 CNA Incoming US House speaker Jeffries urges AI pause, FT reports Incoming US House speaker Jeffries urges AI pause, FT reports AI Read 3 DigiTimes Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027. Electronics Read 4 DigiTimes Beyond GPUs, AI's race for computing power opens a new battleground in connectivity The AI infrastructure expansion of 2026 has brought the significance of networking into sharper focus as the industry pushes ahead with increasingly ambitious computing projects. AI Read 5 DigiTimes SK Hynix targets memory cheaper than DRAM, faster than NAND SK Hynix is working to increase the density of cross-point memory, a technology that could bridge the cost and performance gap between DRAM and NAND flash as data center operators seek to contain the cost of artificial intelligence (AI) inference. AI Read 6 NikkeiAsia Sony, Hitachi, others join to nurture Japanese chip design engineers Sony, Hitachi, others join to nurture Japanese chip design engineers Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - January 01, 2027</title><link href="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 01, 2027" /><published>2027-01-01T06:21:38+00:00</published><updated>2027-01-01T06:21:38+00:00</updated><id>https://asiatechfeed.com/2027/01/01/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 DigiTimes South Korean trio demos hybrid AI chip design, but CUDA, efficiency claims leave gaps A South Korean attempt to build an edge artificial intelligence (AI) chip that can keep up with fast-changing models has moved from simulation to working test hardware. Yet the companies' materials leave open two questions that matter to customers: how the design relates to Nvidia's CUDA software, and what a claimed 33 AISemiconductor Read 2 DigiTimes Taiwan's SMEs still use AI piecemeal as ministry reportedly plans tiered adoption Small and medium-sized enterprises (SMEs) in Taiwan are using AI mostly in scattered, employee-led trials rather than as part of a company-wide system, according to a government white paper. The Ministry of Economic Affairs (MOEA) will reportedly promote AI adoption in tiers, based on each business's size and digital c AI Read 3 DigiTimes Analysis: AI's insatiable appetite for chips is creating a financial bottleneck the semiconductor industry cannot ignore One of the more concerning developments accompanying the semiconductor industry's growth in 2026 lies not necessarily in how far technology has advanced amid the relentless pursuit of computing power, but in how deeply financing has become intertwined with the technological foundations sustaining that growth. Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - January 01, 2027</title><link href="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 01, 2027" /><published>2027-01-01T06:21:38+00:00</published><updated>2027-01-01T06:21:38+00:00</updated><id>https://asiatechfeed.com/2027/01/01/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
