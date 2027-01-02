@@ -1,4 +1,65 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2027-01-01T06:22:06+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - January 01, 2027</title><link href="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 01, 2027" /><published>2027-01-01T06:21:38+00:00</published><updated>2027-01-01T06:21:38+00:00</updated><id>https://asiatechfeed.com/2027/01/01/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://asiatechfeed.com/feed.xml" rel="self" type="application/atom+xml" /><link href="https://asiatechfeed.com/" rel="alternate" type="text/html" /><updated>2027-01-02T00:08:28+00:00</updated><id>https://asiatechfeed.com/feed.xml</id><title type="html">Asia Tech Feed</title><subtitle>Daily Asia tech news digest covering semiconductors, electronics, logistics, pharma, biotech, AI &amp; automation</subtitle><entry><title type="html">Asia Tech News Digest - January 02, 2027</title><link href="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 02, 2027" /><published>2027-01-02T00:07:57+00:00</published><updated>2027-01-02T00:07:57+00:00</updated><id>https://asiatechfeed.com/2027/01/02/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/02/asia-tech-news-digest/"><![CDATA[<table class="news-table">
+<thead>
+<tr>
+  <th class="col-num">#</th>
+  <th class="col-source">Source</th>
+  <th class="col-title">Title</th>
+  <th class="col-summary">Summary</th>
+  <th class="col-tags">Topics</th>
+  <th class="col-link">Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td class="col-num">1</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">US chip curbs on China set to become law, risking renewed trade tensions</span></td>
+  <td class="col-summary">The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies.</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/world/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-6745901" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">2</td>
+  <td class="col-source"><span class="source-badge">CNA</span></td>
+  <td class="col-title"><span class="article-title">Incoming US House speaker Jeffries urges AI pause, FT reports</span></td>
+  <td class="col-summary">Incoming US House speaker Jeffries urges AI pause, FT reports</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">3</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says</span></td>
+  <td class="col-summary">Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027.</td>
+  <td class="col-tags"><span class="tag semi">Electronics</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">4</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">Beyond GPUs, AI's race for computing power opens a new battleground in connectivity</span></td>
+  <td class="col-summary">The AI infrastructure expansion of 2026 has brought the significance of networking into sharper focus as the industry pushes ahead with increasingly ambitious computing projects.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL223/infrastructure-2026-expansion-processor-revenue.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">5</td>
+  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
+  <td class="col-title"><span class="article-title">SK Hynix targets memory cheaper than DRAM, faster than NAND</span></td>
+  <td class="col-summary">SK Hynix is working to increase the density of cross-point memory, a technology that could bridge the cost and performance gap between DRAM and NAND flash as data center operators seek to contain the cost of artificial intelligence (AI) inference.</td>
+  <td class="col-tags"><span class="tag ai">AI</span></td>
+  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261231VL229/sk-hynix-dram-nand-technology-cost.html" target="_blank" rel="noopener">Read</a></td>
+</tr>
+<tr>
+  <td class="col-num">6</td>
+  <td class="col-source"><span class="source-badge">NikkeiAsia</span></td>
+  <td class="col-title"><span class="article-title">Sony, Hitachi, others join to nurture Japanese chip design engineers</span></td>
+  <td class="col-summary">Sony, Hitachi, others join to nurture Japanese chip design engineers</td>
+  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
+  <td class="col-link"><a class="btn-link" href="https://asia.nikkei.com/business/electronics/sony-hitachi-others-join-to-nurture-japanese-chip-design-engineers" target="_blank" rel="noopener">Read</a></td>
+</tr>
+</tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA US chip curbs on China set to become law, risking renewed trade tensions The legislation would require companies to ⁠track chips to prevent smuggling and tighten restrictions on exports of chipmaking equipment to China by US allies. Semiconductor Read 2 CNA Incoming US House speaker Jeffries urges AI pause, FT reports Incoming US House speaker Jeffries urges AI pause, FT reports AI Read 3 DigiTimes Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says Apple has accepted Samsung Electronics' request to raise memory prices by about 30%, according to market research firm Sigmaintell, which expects mobile DRAM contract prices to return to double-digit growth in the first quarter of 2027. Electronics Read 4 DigiTimes Beyond GPUs, AI's race for computing power opens a new battleground in connectivity The AI infrastructure expansion of 2026 has brought the significance of networking into sharper focus as the industry pushes ahead with increasingly ambitious computing projects. AI Read 5 DigiTimes SK Hynix targets memory cheaper than DRAM, faster than NAND SK Hynix is working to increase the density of cross-point memory, a technology that could bridge the cost and performance gap between DRAM and NAND flash as data center operators seek to contain the cost of artificial intelligence (AI) inference. AI Read 6 NikkeiAsia Sony, Hitachi, others join to nurture Japanese chip design engineers Sony, Hitachi, others join to nurture Japanese chip design engineers Semiconductor Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - January 01, 2027</title><link href="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - January 01, 2027" /><published>2027-01-01T06:21:38+00:00</published><updated>2027-01-01T06:21:38+00:00</updated><id>https://asiatechfeed.com/2027/01/01/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2027/01/01/asia-tech-news-digest/"><![CDATA[<table class="news-table">
 <thead>
 <tr>
   <th class="col-num">#</th>
@@ -547,81 +608,4 @@
   <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/panmnesia-amd-explore-cxl-memory-expansion-for-ai-data-centers/" target="_blank" rel="noopener">Read</a></td>
 </tr>
 </tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Renesas and robotics startup Atom agree to develop humanoid robot chips Renesas and robotics startup Atom agree to develop humanoid robot chips SemiconductorAutomation Read 2 TechAsia Xpeng vice chairman sells 2 million shares worth $10.1m The sale came amid market speculation that Xpeng may spin off its in-house Turing AI chip unit to bring in outside investors. AISemiconductor Read 3 TechAsia Series SEA: Who’s investing in the region’s biotech startups? We've compiled a list of investors that are pouring money into Southeast Asia’s biotech startups. Biotechnology Read 4 DigiTimes AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing The AI supply chain is facing a turbulent period after the US Bureau of Industry and Security (BIS) named Taiwan networking giant Accton Technology as an alias of a logistics company newly added to its Entity List, a reference Accton says is mistaken. The listing of Accton, a key supplier of Amazon Web Services (AWS) T LogisticsAI Read 5 DigiTimes Injoinic's US$97mn bet on the optical chips China still lacks Injoinic Technology is moving beyond power management chips and into high-speed optical communications. The Chinese chip designer plans to pay CNY648 million (about US$97 million) for a 65% stake in Xiamen Yixinyuan Semiconductor Technology (Eochip), whose receiver chips help convert light signals into usable data. Semiconductor Read 6 DigiTimes Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck Growing constraints on terrestrial AI data centers have prompted the industry to explore orbital computing. While the approach promises abundant solar energy and expanded computing capacity, it presents a new set of engineering challenges in deploying hardware capable of withstanding the space environment. AI Read 7 TechAsia Singapore to charge cloud firm Megaspeed over Nvidia chips Singapore’s senior minister for national security, K. Shanmugam, said on December 21 that there were legal grounds for further action. Semiconductor Read 8 EETAsia Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus The Hsinchu expansion will add manufacturing capacity, cleanrooms and R&amp;D facilities for advanced chips and packaging materials. The post Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus appeared first on EE Times Asia . Semiconductor Read 9 EETAsia Panmnesia, AMD Explore CXL Memory Expansion for AI Data Centers Collaboration will examine PCIe 6.4-CXL 3.2 switching and EPYC processors for scaling shared memory across multiple racks. The post Panmnesia, AMD Explore CXL Memory Expansion for AI Data Centers appeared first on EE Times Asia . AI Read]]></summary></entry><entry><title type="html">Asia Tech News Digest - December 23, 2026</title><link href="https://asiatechfeed.com/2026/12/23/asia-tech-news-digest/" rel="alternate" type="text/html" title="Asia Tech News Digest - December 23, 2026" /><published>2026-12-23T08:00:46+00:00</published><updated>2026-12-23T08:00:46+00:00</updated><id>https://asiatechfeed.com/2026/12/23/asia-tech-news-digest</id><content type="html" xml:base="https://asiatechfeed.com/2026/12/23/asia-tech-news-digest/"><![CDATA[<table class="news-table">
-<thead>
-<tr>
-  <th class="col-num">#</th>
-  <th class="col-source">Source</th>
-  <th class="col-title">Title</th>
-  <th class="col-summary">Summary</th>
-  <th class="col-tags">Topics</th>
-  <th class="col-link">Link</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td class="col-num">1</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Wearable AI sensors tracking physical therapy progress</span></td>
-  <td class="col-summary">With over US$550k in revenue from prosthetic users, Vulcan Augmetics is bringing its smart sensor technology to musculoskeletal rehabilitation.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/wearable-ai-sensors-tracking-physical-therapy-progress" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">2</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">AMD to team with S Korea’s Panmnesia on AI memory pooling</span></td>
-  <td class="col-summary">Panmnesia's Fusion Switch is currently available only as pre-release silicon.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/intel-korea-teams-chip-startup-panmnesia-ai-memory" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">3</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">US Department of Defense widens trusted chip network as six firms vie for US$500 million contract</span></td>
-  <td class="col-summary">The US Department of Defense (DOD) has selected six companies, including Intel Federal, SkyWater Technology, and HRL Laboratories, for its Rapid Assured Access (R2A) contract. The contract will help the military and intelligence agencies obtain commercial semiconductors made at trusted facilities in the US. It runs for</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223PD225/production-chips-intel-skywater-military.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">4</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one</span></td>
-  <td class="col-summary">Electricity now helps decide how fast AI data centers can bring computing capacity online. Once treated as supporting infrastructure, power and energy have become a strategic business in their own right, and suppliers are reorganising to match, according to DIGITIMES Intelligence .</td>
-  <td class="col-tags"><span class="tag ai">AI</span><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223PD230/data-center-infrastructure-electricity-business-digitimes-2026.html?chid=12" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">5</td>
-  <td class="col-source"><span class="source-badge">DigiTimes</span></td>
-  <td class="col-title"><span class="article-title">Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet</span></td>
-  <td class="col-summary">Sensor manufacturer Finetek revealed that orders for AI server liquid cooling sensors from Taiwanese original design manufacturers (ODMs) and system manufacturers have remained subdued. In contrast, demand from Chinese customers has strengthened significantly, with shipments concentrated in the first quarter of 2027, p</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.digitimes.com/news/a20261223PD211/liquid-cooling-demand-taiwan-2027-2026.html" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">6</td>
-  <td class="col-source"><span class="source-badge">CNA</span></td>
-  <td class="col-title"><span class="article-title">AI toys win hearts in China despite safety concerns</span></td>
-  <td class="col-summary">China's AI toy market was worth nearly 25 billion yuan (US$3.7 billion) in 2024, according to the Ministry of Industry and Information Technology.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.channelnewsasia.com/east-asia/china-ai-toys-safety-concerns-6733521" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">7</td>
-  <td class="col-source"><span class="source-badge">TechAsia</span></td>
-  <td class="col-title"><span class="article-title">Samsung, Intel bring AI features to commercial networks</span></td>
-  <td class="col-summary">The companies said operators could train AI models on the same servers during off-peak hours.</td>
-  <td class="col-tags"><span class="tag ai">AI</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.techinasia.com/samsung-sds-lg-cns-target-ai-data-center-growth-asia" target="_blank" rel="noopener">Read</a></td>
-</tr>
-<tr>
-  <td class="col-num">8</td>
-  <td class="col-source"><span class="source-badge">EETAsia</span></td>
-  <td class="col-title"><span class="article-title">SK Hynix Drops $45B US NAND Fab Plan Amid Market and Trade Uncertainty</span></td>
-  <td class="col-summary">Export restrictions, uncertain NAND demand and higher manufacturing costs have undermined SK Hynix’s planned American expansion. The post SK Hynix Drops $45B US NAND Fab Plan Amid Market and Trade Uncertainty appeared first on EE Times Asia .</td>
-  <td class="col-tags"><span class="tag semi">Semiconductor</span></td>
-  <td class="col-link"><a class="btn-link" href="https://www.eetasia.com/sk-hynix-drops-45b-us-nand-fab-plan-amid-market-and-trade-uncertainty/" target="_blank" rel="noopener">Read</a></td>
-</tr>
-</tbody>
-</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 TechAsia Wearable AI sensors tracking physical therapy progress With over US$550k in revenue from prosthetic users, Vulcan Augmetics is bringing its smart sensor technology to musculoskeletal rehabilitation. AI Read 2 TechAsia AMD to team with S Korea’s Panmnesia on AI memory pooling Panmnesia's Fusion Switch is currently available only as pre-release silicon. AI Read 3 DigiTimes US Department of Defense widens trusted chip network as six firms vie for US$500 million contract The US Department of Defense (DOD) has selected six companies, including Intel Federal, SkyWater Technology, and HRL Laboratories, for its Rapid Assured Access (R2A) contract. The contract will help the military and intelligence agencies obtain commercial semiconductors made at trusted facilities in the US. It runs for Semiconductor Read 4 DigiTimes DIGITIMES Insight: AI data center power suppliers are splitting up to sell grid-to-chip as one Electricity now helps decide how fast AI data centers can bring computing capacity online. Once treated as supporting infrastructure, power and energy have become a strategic business in their own right, and suppliers are reorganising to match, according to DIGITIMES Intelligence . AISemiconductor Read 5 DigiTimes Finetek sees diverging AI liquid cooling demand as China orders surge, Taiwan ODMs stay quiet Sensor manufacturer Finetek revealed that orders for AI server liquid cooling sensors from Taiwanese original design manufacturers (ODMs) and system manufacturers have remained subdued. In contrast, demand from Chinese customers has strengthened significantly, with shipments concentrated in the first quarter of 2027, p AI Read 6 CNA AI toys win hearts in China despite safety concerns China's AI toy market was worth nearly 25 billion yuan (US$3.7 billion) in 2024, according to the Ministry of Industry and Information Technology. AI Read 7 TechAsia Samsung, Intel bring AI features to commercial networks The companies said operators could train AI models on the same servers during off-peak hours. AI Read 8 EETAsia SK Hynix Drops $45B US NAND Fab Plan Amid Market and Trade Uncertainty Export restrictions, uncertain NAND demand and higher manufacturing costs have undermined SK Hynix’s planned American expansion. The post SK Hynix Drops $45B US NAND Fab Plan Amid Market and Trade Uncertainty appeared first on EE Times Asia . Semiconductor Read]]></summary></entry></feed>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[# Source Title Summary Topics Link 1 CNA Renesas and robotics startup Atom agree to develop humanoid robot chips Renesas and robotics startup Atom agree to develop humanoid robot chips SemiconductorAutomation Read 2 TechAsia Xpeng vice chairman sells 2 million shares worth $10.1m The sale came amid market speculation that Xpeng may spin off its in-house Turing AI chip unit to bring in outside investors. AISemiconductor Read 3 TechAsia Series SEA: Who’s investing in the region’s biotech startups? We've compiled a list of investors that are pouring money into Southeast Asia’s biotech startups. Biotechnology Read 4 DigiTimes AWS Trainium 3 supply chain reports normal shipments despite Accton name appearing in BIS listing The AI supply chain is facing a turbulent period after the US Bureau of Industry and Security (BIS) named Taiwan networking giant Accton Technology as an alias of a logistics company newly added to its Entity List, a reference Accton says is mistaken. The listing of Accton, a key supplier of Amazon Web Services (AWS) T LogisticsAI Read 5 DigiTimes Injoinic's US$97mn bet on the optical chips China still lacks Injoinic Technology is moving beyond power management chips and into high-speed optical communications. The Chinese chip designer plans to pay CNY648 million (about US$97 million) for a 65% stake in Xiamen Yixinyuan Semiconductor Technology (Eochip), whose receiver chips help convert light signals into usable data. Semiconductor Read 6 DigiTimes Kioxia takes NAND flash into orbit, space-based AI exposes a new hardware bottleneck Growing constraints on terrestrial AI data centers have prompted the industry to explore orbital computing. While the approach promises abundant solar energy and expanded computing capacity, it presents a new set of engineering challenges in deploying hardware capable of withstanding the space environment. AI Read 7 TechAsia Singapore to charge cloud firm Megaspeed over Nvidia chips Singapore’s senior minister for national security, K. Shanmugam, said on December 21 that there were legal grounds for further action. Semiconductor Read 8 EETAsia Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus The Hsinchu expansion will add manufacturing capacity, cleanrooms and R&amp;D facilities for advanced chips and packaging materials. The post Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus appeared first on EE Times Asia . Semiconductor Read 9 EETAsia Panmnesia, AMD Explore CXL Memory Expansion for AI Data Centers Collaboration will examine PCIe 6.4-CXL 3.2 switching and EPYC processors for scaling shared memory across multiple racks. The post Panmnesia, AMD Explore CXL Memory Expansion for AI Data Centers appeared first on EE Times Asia . AI Read]]></summary></entry></feed>
